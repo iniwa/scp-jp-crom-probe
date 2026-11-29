@@ -1,9 +1,708 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-28T03:16:13.004615+00:00",
-  "generated_at_jst": "2026-11-28T12:16:13.004615+09:00",
+  "generated_at_utc": "2026-11-29T02:01:17.336233+00:00",
+  "generated_at_jst": "2026-11-29T11:01:17.336233+09:00",
   "window_days": 30,
   "articles": [
+    {
+      "wikidot_id": "1470111083",
+      "page_name": "art:the-hard-to-destroy-anole",
+      "url": "https://scp-jp.wikidot.com/art:the-hard-to-destroy-anole",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "不死身のアーノル",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "The Hard to Destroy Anole",
+      "original_url": "https://scp-wiki.wikidot.com/art:the-hard-to-destroy-anole#%23",
+      "original_authors": [
+        "woilef"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-11-29T01:33:14.000Z",
+      "created_at_jst": "2026-11-29T10:33:14+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "SCP-682、ただしアノールです。\n鉛筆と色鉛筆で紙に描きました。うん…タイトルのとおりです。",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アートワーク",
+        "不死身の爬虫類"
+      ],
+      "rating": 1,
+      "vote_count": 1,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:da249fbe4709ce9207c8a350dcfabaf80ed06f10861c9a20abc308d8f407e2cd",
+      "has_text_content": true,
+      "text_content_length": 252,
+      "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470111083"
+    },
+    {
+      "wikidot_id": "1470109085",
+      "page_name": "art:the-doctor-is-in",
+      "url": "https://scp-jp.wikidot.com/art:the-doctor-is-in",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "ドクター登場！",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "The doctor is in!",
+      "original_url": "https://scp-wiki.wikidot.com/art:the-doctor-is-in",
+      "original_authors": [
+        "Phoboy"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-11-28T14:16:15.000Z",
+      "created_at_jst": "2026-11-28T23:16:15+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "phoboy\n\nこのイラスト、気に入っていただけましたか？ ぜひ私の他の作品もご覧ください！ [https://scp-wiki.wikidot.com/phobys-pho-shop]！\n\nやあ！049のちょっとしたイラストをどうぞ！他の作品もぜひ見てね！\n\n‎ ‎ ドクター登場！！\n\nすまないドクター。今日は病気じゃないんだ！",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アートワーク",
+        "ペスト医師"
+      ],
+      "rating": 8,
+      "vote_count": 8,
+      "revision_count": 6,
+      "comment_count": 1,
+      "content_hash": "sha256:2b431b1a5264002398970f4e2918fdbf582c1a8a8ee9a6d19224e955fd8b2a43",
+      "has_text_content": true,
+      "text_content_length": 360,
+      "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470109085"
+    },
+    {
+      "wikidot_id": "1470109078",
+      "page_name": "kyougoku08-the-tower",
+      "url": "https://scp-jp.wikidot.com/kyougoku08-the-tower",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "Tale",
+      "article_title": "崩れる象牙の塔で",
+      "subtitle": null,
+      "authors": [
+        "kyougoku08"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-11-28T14:13:11.000Z",
+      "created_at_jst": "2026-11-28T23:13:11+09:00",
+      "created_by": "kyougoku08",
+      "content_warnings": [],
+      "summary_basis": "図書館が、崩れていく。\n\n儚い、とは思わない。老朽化した建物には、どうにもそういう表現は向かないように思う。すすけ、くずれ、くすんだ建物には、もっと直接的でいっとう悪意の籠った言葉が求められるじゃないか。よほど長い年月を過ぎた氷山の崩落には、美辞麗句を並べ哀切の情を訴えるにもかかわらず、人間と同じような年月しか経ていない建物には、まるで関心すら寄せようともしない。いや、分からなくはないんだ。およそ人を見るのと同じ目線で建物は見られている。整えられていれば修繕されるし、小汚ければそのように扱う。そういうことなんだろうと分かってはいるんだが。\nどうにも、情が湧きすぎてるんだ、この図書館には。あなたもそうだろう、遠野くん。\n「いや、僕は特に。訪れているのは仕事だからですし、ここは特に雨漏りや冷暖房の効きの悪さなんかもあるので」\nシビアだな。分かんなくもないが、ここに住んでる人間に言うことじゃないだろ。いや、人間かどうかってのは一旦横に置いておこう。オブジェクト認定されていないとはいえ、自分が人間ではないかもと思うことは、精神衛生上よくない。正直なところな。……いや、やっぱり撤回するよ、人間じゃないんだろうなあ。ああ、違うよ、判断をあなたに任せようとしているんじゃない。そうだな、うん、そう、自問自答、自問自答してるだけ。だけだから。\n「今更。財団には人間じゃない人もたくさんいますから。僕が知っている限り3ケタ以上はいますよ」\nそうか、あなたが言うならそうなんだろうな、確かに来館者の実感はそれくらいだけど、具体的な数も出せるんだろ？　いやいや、違う違う、具体的な数を聞きたいわけじゃないから。何でも覚えてるってのは便利だねって話をしたいだけだ。もっとも、この図書館のことなら殆ど完璧に覚えてるんだが。なんせ時間だけはあった。\n「最初に発生してから53年7か月と21日でしたね。最後の方は除架の判断を任されるようになったと聞きましたよ」\n選書の判断もしてたよ。ここは理数系は強いんだが人文系が弱くてね。一応サイトの中心図書館なんだから。遠野くんの第七大図書館の話を聞くとやっぱり羨ましくなってしまう。こっちはあなたがさっき言った通り、雨漏りに電気の不備に埃と黴だ。それはもう、不都合と判断されて移転するのもやむを得ないというものだろう。一般的な自治体と違って統合されてハイ終わり、でないだけマシなんだろうけど。\nそこで最初の話に戻ってしまう。この場所が無くなるのは仕方ない、ただ、それが古い建物で、どこにでもあるものだと、なんだかほら、あれさ、哀しむよりも、安堵、……そう、ほっとする気持ちの方がある気がする。それが自分の資産とか、土地とは関係のないものだとなおさらに。その当たり前が、どうにも不均衡に思えてきてしまったんだよね、いざ、図書館が無くなるとなってしまっては。\n「それはご自身の可能性に」\n待ってくれ。お願いだから断言しないでくれ。\n\n……ごめん、少し語気が強くなった。自分は、自分のはずなんだ。あなたが言う53年7か月と21日前、何故か図書館から出られなくなってしまったあの日。あの日から連続している、他の何者かに置き換わった、そんなことはないはず。ない。ないんだよ。検査の結果は人間だ、どう見たって人間なんだ！　同様の報告書は読んだ、時空間異常に閉じ込められた一個人、異常性によって閉じ込められ、永劫を過ごす羽目になった一般人。その話を聞くたびに、怖かった、それになっちゃったのかって、毎日、眠れなかった、でも、死ぬことはできなかったんだ。何故か分かるかい。\n「……精神状況が芳しくないのであれば、一旦中断しますか？」\nは？　精神状態？　あ、ああ、すまない。少し捲し立ててしまったかな、本当にすまない、興奮していたんだ、許してくれ、精神状態は良好、問題ないとも。だから、お願いだ、話を、話を聞いていてくれ。あなただけが、頼り、あ、ああ、それは、……う、嘘だ、あなた以外の全員に同じことを言っている。あなただけが、あなたしかいない、あなたに話を聞いてほしい。\n図書館が壊されると聞いてから、ここに閉じ込められたアノマリーのことなど考えることもないのだと気付いたときから。\nそう、そうだ、図書館と同じように、図書館に紐づいたように、この身体は、老いたんだ。白髪が生えた、排水が上…",
+      "summary_basis_type": "opening",
+      "tags": [
+        "jp",
+        "tale"
+      ],
+      "rating": 8,
+      "vote_count": 10,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:bc13d3bff52f069e776b1c0c165b3234e761d80abbcb0fc5548acffc56ff3dc1",
+      "has_text_content": true,
+      "text_content_length": 5240,
+      "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470109078"
+    },
+    {
+      "wikidot_id": "1470109044",
+      "page_name": "art:scp-131-eyepods",
+      "url": "https://scp-jp.wikidot.com/art:scp-131-eyepods",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "SCP-131: アイポッド",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "SCP-131: Eyepods",
+      "original_url": "https://scp-wiki.wikidot.com/art:scp-131-eyepods",
+      "original_authors": [
+        "EveOfAutumn"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-11-28T13:55:19.000Z",
+      "created_at_jst": "2026-11-28T22:55:19+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "SCP-131-AとB。Blender 5.0を使用して約2日間で作成しました。",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アイポッド",
+        "アートワーク"
+      ],
+      "rating": 11,
+      "vote_count": 11,
+      "revision_count": 3,
+      "comment_count": 2,
+      "content_hash": "sha256:6e3653e379dd2383809a09aaf0b35613b214bba9c74c67e3139d0f67d32ac1d2",
+      "has_text_content": true,
+      "text_content_length": 236,
+      "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470109044"
+    },
+    {
+      "wikidot_id": "1470108900",
+      "page_name": "art:scp2521-the-goat",
+      "url": "https://scp-jp.wikidot.com/art:scp2521-the-goat",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "SCP-2521の落書き？いろいろ",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "SCP-2521 doodles? various things",
+      "original_url": "https://scp-wiki.wikidot.com/art:scp2521-the-goat",
+      "original_authors": [
+        "carcharchinrs"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-11-28T13:17:42.000Z",
+      "created_at_jst": "2026-11-28T22:17:42+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "≡\n\n個人的にはこいつをかなりお気に入りなんだ。特別なお気に入りというか、ただこいつが好きなんだよね。",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "scp-2521",
+        "アートワーク"
+      ],
+      "rating": 11,
+      "vote_count": 11,
+      "revision_count": 3,
+      "comment_count": 1,
+      "content_hash": "sha256:b3ac01136dc37698e873e15fee0cc48ed3e07de7e204190e33e74c3d34e61827",
+      "has_text_content": true,
+      "text_content_length": 281,
+      "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470108900"
+    },
+    {
+      "wikidot_id": "1470108485",
+      "page_name": "scp-2237-jp",
+      "url": "https://scp-jp.wikidot.com/scp-2237-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "8月32日",
+      "subtitle": "[アクセス拒否]",
+      "authors": [
+        "ryonn1114"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-11-28T11:54:57.000Z",
+      "created_at_jst": "2026-11-28T20:54:57+09:00",
+      "created_by": "ryonn1114",
+      "content_warnings": [],
+      "summary_basis": "SCP-2237-JP\nオブジェクトクラス:Euclid\n特別収容プロトコル\n毎年8月31日から9月2日にかけて、世界各地の学校における学生の行方不明事案、および日時情報に関する異常を監視してください。\nSCP-2237-JPの影響を受けた可能性がある人物を確認した場合、直ちに対象者の所在を確認し、経過観察を実施してください。\nSCP-2237-JPから帰還した対象者は、財団施設に移送し、身体検査および精神状態の検査を実施してください。その後、異常に関する記憶を消去するため、Bクラス記憶処理を実施してください。\nSCP-2237-JPによる行方不明者については、通常の捜索活動を継続するとともに、関連する異常事象の調査を実施してください。\n説明\nSCP-2237-JPは、毎年8月31日終了後に発生する時間・空間異常です。\n本現象は、小学生から大学生まで、学校教育機関に在籍する学生を対象に発生します。\n発生条件は現在も不明ですが、夏休みに対する満足度が関係している可能性が指摘されています。\nSCP-2237-JPの影響を受けた対象者は、翌朝、通常の9月1日ではなく「8月32日」を迎えます。\n対象者の周囲には、普段の生活環境や記憶を基に構築された独立した異常空間が形成されます。この空間は対象者本人にしか認識できず、他者には通常の日常生活が続いているように見えます。\n対象者が異常空間について他者に説明しようとしても、相手はその情報を認識できません。文字や音声などによる伝達も同様に不可能です。\n1.日付の進行と空間異常\n対象者が夏休みに満足しないまま日付を迎えると、日付は8月33日、8月34日と進行します。\n日付の進行に伴い、異常空間は急速に崩壊していきます。\n\n日付\n異常の進行\n\n8月32日\n時計や標識などに軽微な異常が発生\n\n8月33日\n建物や道路の形状が変化\n\n8月34日\n建造物や人物の一部が消失\n\n8月35日\n空間の連続性が急速に崩壊\n\n8月36日以降\n周囲の世界が大規模に変質\n\n記憶由来の人物\n異常空間内には、対象者の記憶を基に形成された人物が出現します。\nこれらの人物は、対象者の家族、友人、教師などを模倣しており、外見や声、過去の会話なども再現します。\nしかし、日付が進むにつれて対象者への敵意が強くなります。\nこれらの人物によって対象者が殺害された場合、対象者は現実世界でも死亡すると考えられています。\n死亡した対象者の身体は現実世界から消失し、遺体や物証は発見されません。対象者は行方不明者として扱われ、その後も帰還しません。\n異常の終了条件\n対象者が夏休みに心から満足した場合、SCP-2237-JPの影響は即座に終了します。\n異常空間は消失し、対象者は何事もなかったかのように通常の9月1日へ戻ります。\n帰還した対象者は異常空間での出来事を記憶していますが、その記憶は時間の経過とともに徐々に薄れていきます。\n財団は帰還者に対してBクラス記憶処理を実施し、異常に関する情報の拡散を防止しています。\n発見経緯\nSCP-2237-JPは、毎年9月1日以降に複数の学校で学生の行方不明事案が報告されたことをきっかけに発見されました。\n調査の結果、行方不明者はいずれも8月31日夜まで通常の生活を送っていたことが判明しました。\nその後、財団は以下の異常を確認しました。\n• 8月32日以降の日付を表示するカレンダーが世界各地で発見された。\n• 一部の学生がSNS上に「8月32日」に関する投稿を行っていた。\n• 投稿者の多くは、その後行方不明となっていた。\n• カレンダーの製造元や流通経路は特定されていない。\n発見されたSNS投稿\n匿名ユーザー\n現在も行方不明\n投稿日時：8月32日 18:42\nなんか今日ずっと8月32日なんだけど\nしかもさっきから家の周りがおかしい\n友達に聞いても何も変わってないって言われる\nこれいつ終わるの？\n補遺2237-JP-1：インタビュー記録\n対象： SCP-2237-JPから帰還した学生\nインタビュアー： 財団職員\n備考： 対象者は8月34日まで異常空間に滞在した後、異常が終了し帰還しました。\nインタビュー記録\n職員： 異常が始まったとき、最初に何か気づいたことは？\n対象者： 朝起きたら、スマホの日付が8月32日になってたんです。最初はバグかと思いました。\n職員： 周囲の様子に変化はありましたか？\n対象者： 家の向かいの家が変だったんです。窓が2つだったはずなのに、いつの間にか5つになっていて。\n職員： 他には？\n対象者： 近所の人がいなくなりました。家も道路も、少しずつ知らない場所みたいになっていって……。\n職員： その後はどうなりましたか？\n対象者： 母がいたんです。でも、母じゃなかった。顔も声も母なのに、ずっとこっちを見ていて……。\n職員： それから？\n対象者： 逃げました。もう少しで捕まるところでした。でも、夏休みのことを考えていたら、急に9月1日になっていました。\n職員： 夏休みについて、何を考えたのですか？\n対象者： 楽しかったことです。友達と遊んだこととか、家族で出かけたこととか。もっと楽しめばよかったって思っていたんですけど……本当は、十分楽しかったんだって気づいたんです。\n職員： 分かりまし…",
+      "summary_basis_type": "opening",
+      "tags": [
+        "euclid",
+        "jp",
+        "scp",
+        "削除通知"
+      ],
+      "rating": -19,
+      "vote_count": 19,
+      "revision_count": 6,
+      "comment_count": 2,
+      "content_hash": "sha256:79fe9a163d764710c31b2ebdcae4640668bbbb5444c04cebb1bfe0fa757e1ce5",
+      "has_text_content": true,
+      "text_content_length": 2429,
+      "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470108485"
+    },
+    {
+      "wikidot_id": "1470107378",
+      "page_name": "scp-1106-ko",
+      "url": "https://scp-jp.wikidot.com/scp-1106-ko",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "KO",
+      "source_branch_basis": "original_url",
+      "genre": "SCP報告書",
+      "article_title": "SCP-1106-KO",
+      "subtitle": "span class=\"ruby\"곰span class=\"rt\"熊/span/spanspan class=\"ruby\"문span class=\"rt\"扉/span/spanspan class=\"ruby\"곰span class=\"rt\"熊/span/spanspan class=\"ruby\"문span class=\"rt\"扉/span/spanspan class=\"ruby\"곰span class=\"rt\"熊/span/spanspan class=\"ruby\"문span class=\"rt\"扉/span/span",
+      "authors": [],
+      "original_title": "SCP-1106-KO - 곰문곰문곰문",
+      "original_url": "https://scpko.wikidot.com/scp-1106-ko",
+      "original_authors": [
+        "quilt"
+      ],
+      "original_year": "2023",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "walksoldi"
+      ],
+      "translators": [
+        "walksoldi"
+      ],
+      "created_at_utc": "2026-11-28T10:36:09.000Z",
+      "created_at_jst": "2026-11-28T19:36:09+09:00",
+      "created_by": "walksoldi",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-1106-KOはクマ科動物にのみ伝播する異常なミームです。SCP-1106-KOの影響を受けたクマ (곰) を逆さに吊るした状態で1一定時間が経過すると、当該個体は扉 (문) に変化します。クマから扉への変化に掛かる時間は、個体によって大きなばらつきがあります。SCP-1106-KOによって扉に変化した経験のあるクマは2分以内に扉に変化しますが、そうでないクマであれば、3時間以上逆さに吊るしても扉に変化しない場合もあります。SCP-1106-KOによって扉に変化したクマは、再び3分以上逆さに吊るす2ことで元のクマの姿に戻すことが可能です。扉から再びクマへと変化した個体は、冬眠から覚めた時と同様の無気力状態にありますが、大型哺乳類に特有の力と凶暴性は依然として残っています。\nSCP-1106-KOを繰り返し適用することで、1頭の個体が「扉➡クマ➡扉」もしくは「クマ➡扉➡クマ」へと変化することも可能です。この場合、クマから変化した扉が再び元のクマに戻っても、扉に変化する前のクマの物質的・非物質的特徴が全て保持されます。一方で、クマがどの扉に変化するかはやや流動的です。たいていの場合、逆さにしたクマは付近の建物で実際に用いられている扉に変化するため、SCP-1106-KOを繰り返し適用すると、1頭のクマが様々な種類の扉に変化することもあります。",
+      "summary_basis_type": "description",
+      "tags": [
+        "euclid",
+        "ko",
+        "scp",
+        "クマ",
+        "サムデチョン",
+        "ミーム",
+        "動物",
+        "変容"
+      ],
+      "rating": 11,
+      "vote_count": 11,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:99f4128352a71228d2d58e8c99b871cb903c625be85357a8a91d544de533f02c",
+      "has_text_content": true,
+      "text_content_length": 2137,
+      "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470107378"
+    },
+    {
+      "wikidot_id": "1470106311",
+      "page_name": "art:my-079-design",
+      "url": "https://scp-jp.wikidot.com/art:my-079-design",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "私のSCP-079のデザイン",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "my 079 design",
+      "original_url": "https://scp-wiki.wikidot.com/art:my-079-design",
+      "original_authors": [
+        "qxiv"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-11-28T07:17:06.000Z",
+      "created_at_jst": "2026-11-28T16:17:06+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "これは、SCP-079に体があったとしたら、という設定でさっと描いたスケッチです。気に入ってもらえたら嬉しいです！\nあと、ページがすごくシンプルでごめんなさい！",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アートワーク",
+        "オールドai"
+      ],
+      "rating": 9,
+      "vote_count": 11,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:3d1134ae0cc074216d3d7b1dbfad6cd6b8fbc3ff61d4dd570bd5b29a434bd0f1",
+      "has_text_content": true,
+      "text_content_length": 266,
+      "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470106311"
+    },
+    {
+      "wikidot_id": "1470106190",
+      "page_name": "art:a-fool-3999",
+      "url": "https://scp-jp.wikidot.com/art:a-fool-3999",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "愚者(3999)",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "A fool (3999)",
+      "original_url": "https://scp-wiki.wikidot.com/art:a-fool-3999",
+      "original_authors": [
+        "qxiv"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-11-28T06:46:16.000Z",
+      "created_at_jst": "2026-11-28T15:46:16+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "パパイヤとマンゴーのサラダのイラスト\n(これは私なりのSCP-3999の解釈を描きました)",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アートワーク"
+      ],
+      "rating": 9,
+      "vote_count": 11,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:b367dc6a9db72db55db4a8049737b7eb92ace33d72b2fea7c4276ad3b8594d9b",
+      "has_text_content": true,
+      "text_content_length": 221,
+      "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470106190"
+    },
+    {
+      "wikidot_id": "1470105067",
+      "page_name": "scp-que13-126",
+      "url": "https://scp-jp.wikidot.com/scp-que13-126",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "Tale",
+      "article_title": "SCP-QUE13-126",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "SCP-QUE13-126 - Blank Pursuer",
+      "original_url": "https://scp-wiki.wikidot.com/scp-que13-126",
+      "original_authors": [
+        "Felixou"
+      ],
+      "original_year": "2024",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "radian462"
+      ],
+      "translators": [
+        "radian462"
+      ],
+      "created_at_utc": "2026-11-28T05:36:21.000Z",
+      "created_at_jst": "2026-11-28T14:36:21+09:00",
+      "created_by": "radian462",
+      "content_warnings": [],
+      "summary_basis": "真っ黒の中に白が見える。\n\nSCP-QUE13-126 - 空白の追跡者\n\nSCP-QUE13-126 - 空白の追跡者\nFelixouのページはこちら\n\n部門ID: SCP-QUE13\nオブジェクト番号: 126\n脅威タイプ: 追跡者/特殊\n脅威レベル: ●●\n封じ込め手順: 「何もないところから足跡が現れた」もしくは類似する出来事を目撃したと主張する人物に対しては、夜明けまでにインタビューを実施しなければなりません。実体の移動速度は遅いため、建物の中や車内、公共交通機関などの雪のない場所にまで逃げ込むことは極めて容易であり、推奨されます。外に一人でいる場合は、近くで足音がしないか注意を払わなければなりません。\nローカル手順: そろそろ冬が来るので、また実体と遭遇したら、何か実験ができればと思っています。2023年に押し寄せる大規模な吹雪の日程を印刷して、基地に貼り付けてあります。これらの日を見落とさないでください。直接接触は避けつつ、実体の限界を探る予定です。\n\n2022年12月にカロル・パクレットが発見した126。\n\n説明: 126は、標的となった人物を追いかける不可視の実体です。標的となった人物は、しばしば単独で行動しています。雪に残っていた足跡から、27.1センチメートルの靴を履いていることが確認されており、実体は人型であると考えられています。足以外には、目に見える実体の特徴は他に見つかっていません。\n126は、地面に足跡が残る程度に新雪が積もっている夜にのみ出現するようです。また、実体の動きはかなり遅く、標的となった人物に向かってゆっくりと歩いて近づくことしかできません。\n126が標的に追いついたときに何をするか、そもそも何かをするかすら分かっていません。夜間に、透明なやつが自分に向かって歩いてくる、という通報が何件かありましたが、通報者は実体が追いつく前に逃げ出しました。パクレットは、実際にあれと遭遇した最初の人物でした。彼女は写真を撮って、その場を離れましたが、それはおそらく賢明な判断だったのでしょう。\n更新 2023/01/14: 遭遇と実験。\nデュロワがまたあれを見つけました。午前1時に、ラシェル通りの歩道で彼に向かってくるのを見つけたようです。彼はすぐに部門の緊急ホットラインに電話して、応援を要請しました。パクレットと私は仕事を早めに切り上げて、私のトラックでできるだけ早く向かいました。デュロワは円を描くように歩き、126と終わらない鬼ごっこをしながら、私たちを辛抱強く待っていました。私たち3人が揃っても、126はジョンばかりを追っていました。パクレットは126が前よりもさらにゆっくりと歩いていることに気付きました。\n私たちは実体を調べるために、いくつかの物を持ってきました。まず、毛布を投げかけ、輪郭を浮かび上がらせて、実体がどんな姿をしているかを確かめようとしました。しかし、毛布は雪の上にぺたりと落下しました。126は反応すらせず、毛布の下から物音が聞こえ、足跡がジョンに向かって続いていることが分かりました。赤外線カメラで撮影しようとしたのですが、何も写っていませんでした。また、バケツいっぱいの黄色いペンキを投げつけてみたり、私のトラックを進路に置いてみたりしたのですが、全部通り抜けてしまいました。まるで存在しないかのようで、こちらの現実が認識しているのは、新雪にかかるその重みだけのようでした。パクレットは、126は雪がないときも誰にも見えないまま存在していて、雪が積もってるときにだけ誰かを「狩ろう」とするのではないか、という考えを示しました。もしかしたら、私たちが126を見ているときのように、126からも他の存在の足跡しか見えていないのかもしれません。しかし、これを証明する方法はありませんでした。\nデュロワは馬鹿なだけあって、126が標的に追いついたら何が起こるのか実験しようというとんでもない名案を出しました。私たちはダメだと言いました。そんなことをすれば、彼がひどい目に遭うかもしれませんし、そんなリスクは冒せないからです。彼は実体が出現することはめったにないし、何が起こるのか分からなければ、実体の攻撃を防げないかもしれないと主張しました。それでも、私たちはダメだと言い、イカれたアイデアを言うのをやめろと告げ…",
+      "summary_basis_type": "opening",
+      "tags": [
+        "en",
+        "spook-nico-2024-unofficial",
+        "tale",
+        "サイコホラー",
+        "ホラー",
+        "報告書形式",
+        "太陽が沈む時",
+        "殺人モンスター",
+        "追走劇",
+        "音声添付"
+      ],
+      "rating": 7,
+      "vote_count": 7,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:022f4ff94a1f49e2cb23da87c975a132f2614674f04cc5459bed5fe4a9d3a7d8",
+      "has_text_content": true,
+      "text_content_length": 6641,
+      "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470105067"
+    },
+    {
+      "wikidot_id": "1470104451",
+      "page_name": "art:termination-failure",
+      "url": "https://scp-jp.wikidot.com/art:termination-failure",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "終了失敗",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "TERMINATION FAILURE",
+      "original_url": "https://scp-wiki.wikidot.com/art:termination-failure",
+      "original_authors": [
+        "nxcnibiru"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-11-28T05:17:10.000Z",
+      "created_at_jst": "2026-11-28T14:17:10+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "コンテンツ注意: 動物虐待を示唆する描写が含まれています\n\nアイテム番号: 4/6820\nオブジェクトクラス: Thaumiel Apollyon\n目撃者\n\n+ 画像を見る\n\n- 画像を隠す",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アートワーク",
+        "不死身の爬虫類",
+        "深淵目録"
+      ],
+      "rating": 5,
+      "vote_count": 11,
+      "revision_count": 4,
+      "comment_count": 3,
+      "content_hash": "sha256:284df361cdc50878a0529c98774f003f8a7ce0ba61970ad32c21b33f9bee94c6",
+      "has_text_content": true,
+      "text_content_length": 288,
+      "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470104451"
+    },
+    {
+      "wikidot_id": "1470104243",
+      "page_name": "art:scp-6467-fanart",
+      "url": "https://scp-jp.wikidot.com/art:scp-6467-fanart",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "ゴブリンのボブリンのおやつ",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "Boblin the Goblin's Snack",
+      "original_url": "https://scp-wiki.wikidot.com/art:scp-6467-fanart",
+      "original_authors": [
+        "Ludmere"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "C-Dives"
+      ],
+      "translators": [
+        "C-Dives"
+      ],
+      "created_at_utc": "2026-11-28T05:10:57.000Z",
+      "created_at_jst": "2026-11-28T14:10:57+09:00",
+      "created_by": "C-Dives",
+      "content_warnings": [],
+      "summary_basis": "≡\n\nLudmere\n\nゴブリンのボブリンのおやつ — ファンアート by Ludmere\n\nどうも、皆さん！ こちらは、SCP Wikiの中でも特に風変わりなお気に入りの作品の1つ、SCP-6467に登場する“ゴブリンのボブリン”の自作ファンアートです。私が本作を楽しめたのは、所属するTRPGグループが度々このSCPに悩まされているのも一因かもしれませんね…\nSCP-6467 は Uncle Nicolini、Rakkran、fairydoctorの著作です。",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アートワーク"
+      ],
+      "rating": 8,
+      "vote_count": 8,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:ba4c29392552bec607e6b93b50873f92efef7506ae68e07776cdc990baf70e2e",
+      "has_text_content": true,
+      "text_content_length": 449,
+      "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470104243"
+    },
+    {
+      "wikidot_id": "1470102305",
+      "page_name": "art:scp-079fanart",
+      "url": "https://scp-jp.wikidot.com/art:scp-079fanart",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "SCP-079のアートワーク",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "SCP-079",
+      "original_url": "https://scp-wiki.wikidot.com/art:scp-079fanart",
+      "original_authors": [
+        "MyKtR(アカウント削除済)"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-11-28T03:33:29.000Z",
+      "created_at_jst": "2026-11-28T12:33:29+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "アートワーク",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アートワーク",
+        "オールドai"
+      ],
+      "rating": 7,
+      "vote_count": 7,
+      "revision_count": 4,
+      "comment_count": 1,
+      "content_hash": "sha256:2e15f1bed7e7342aeb3039c1cb30ce3c7d381f1bb5dbe0e156fc33e9b766c12e",
+      "has_text_content": true,
+      "text_content_length": 194,
+      "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470102305"
+    },
     {
       "wikidot_id": "1470096294",
       "page_name": "this-is-des-frog-samoyedkamen",
@@ -36,19 +735,18 @@
       "summary_basis_type": "opening",
       "tags": [
         "jp",
-        "tale",
-        "削除通知"
+        "tale"
       ],
-      "rating": -3,
-      "vote_count": 31,
-      "revision_count": 7,
-      "comment_count": 3,
+      "rating": -2,
+      "vote_count": 54,
+      "revision_count": 12,
+      "comment_count": 10,
       "content_hash": "sha256:4997b8920cf0fe18cceb933954526db28275c59f008e50307e307cc0098659e7",
       "has_text_content": true,
       "text_content_length": 3893,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470096294"
     },
     {
@@ -92,15 +790,15 @@
         "_イベント1"
       ],
       "rating": -1,
-      "vote_count": 9,
-      "revision_count": 1,
-      "comment_count": 1,
-      "content_hash": "sha256:e032c581bd247d92df120b767a36f63e2bb3af0e796ed961fa556ca9b046cbf5",
+      "vote_count": 17,
+      "revision_count": 3,
+      "comment_count": 2,
+      "content_hash": "sha256:6ee29f9e27b1270ae32062f5ef6dd87de68bd603c7949d6ef82019ca69a780a0",
       "has_text_content": true,
-      "text_content_length": 7172,
+      "text_content_length": 7179,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470096131"
     },
     {
@@ -156,16 +854,16 @@
         "歴史",
         "精神影響"
       ],
-      "rating": 4,
-      "vote_count": 6,
+      "rating": 7,
+      "vote_count": 11,
       "revision_count": 2,
-      "comment_count": 3,
+      "comment_count": 5,
       "content_hash": "sha256:d6ef25966ba330ba5cd209ded887459dc54b4054ea712e8a10d15051298bdd15",
       "has_text_content": true,
       "text_content_length": 10538,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470096087"
     },
     {
@@ -207,8 +905,8 @@
         "生殖",
         "精神影響"
       ],
-      "rating": 11,
-      "vote_count": 15,
+      "rating": 21,
+      "vote_count": 25,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:10f2f45220637c632699eb496f637385bf5917b352120d5dec8cb1f7acc30b4d",
@@ -216,7 +914,7 @@
       "text_content_length": 3646,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470096055"
     },
     {
@@ -271,7 +969,7 @@
       "text_content_length": 662,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470096045"
     },
     {
@@ -331,7 +1029,7 @@
       "text_content_length": 3509,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470095901"
     },
     {
@@ -387,16 +1085,16 @@
         "認識災害",
         "貨幣"
       ],
-      "rating": 1,
-      "vote_count": 1,
-      "revision_count": 1,
-      "comment_count": 2,
+      "rating": 2,
+      "vote_count": 2,
+      "revision_count": 2,
+      "comment_count": 3,
       "content_hash": "sha256:04aa45a5225bae2313cef405ab566dee98eddf0a7705e45c0690c72861dd68f3",
       "has_text_content": true,
       "text_content_length": 4729,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470095801"
     },
     {
@@ -441,8 +1139,8 @@
         "記憶影響",
         "非実体"
       ],
-      "rating": 2,
-      "vote_count": 10,
+      "rating": 4,
+      "vote_count": 14,
       "revision_count": 3,
       "comment_count": 0,
       "content_hash": "sha256:ba4f907c7d57a1929d0fecd65487ce9a273c279ef9c60a9ae87a618d502c4dba",
@@ -450,7 +1148,7 @@
       "text_content_length": 33823,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470095452"
     },
     {
@@ -511,7 +1209,7 @@
       "text_content_length": 2339,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470094569"
     },
     {
@@ -566,7 +1264,7 @@
       "text_content_length": 5424,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470093837"
     },
     {
@@ -612,16 +1310,16 @@
         "ウィルソンズ・ワイルドライフ",
         "日常系"
       ],
-      "rating": 2,
-      "vote_count": 2,
-      "revision_count": 1,
-      "comment_count": 0,
-      "content_hash": "sha256:b1d9612e3126322f10a2a11b27c6d7715766520fb370aaa0df837c94e857446c",
+      "rating": 4,
+      "vote_count": 4,
+      "revision_count": 2,
+      "comment_count": 2,
+      "content_hash": "sha256:8b5a9eeaf71ac192c358b6d34626d0f34cf2848b32000c83b6e7f54a8dfd779c",
       "has_text_content": true,
-      "text_content_length": 12302,
+      "text_content_length": 12293,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470093827"
     },
     {
@@ -674,8 +1372,8 @@
         "電子デバイス",
         "crom:series-4"
       ],
-      "rating": 2,
-      "vote_count": 2,
+      "rating": 3,
+      "vote_count": 3,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:2f4673c43cb5e3b6cb961500cb0ba1ebd29f780af9380ec51b194cdfb955269f",
@@ -683,7 +1381,7 @@
       "text_content_length": 17141,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470093742"
     },
     {
@@ -745,7 +1443,7 @@
       "text_content_length": 4353,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470091138"
     },
     {
@@ -803,7 +1501,7 @@
       "text_content_length": 1876,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470090947"
     },
     {
@@ -868,7 +1566,7 @@
       "text_content_length": 8141,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470088246"
     },
     {
@@ -917,8 +1615,8 @@
         "知性",
         "神経"
       ],
-      "rating": 8,
-      "vote_count": 12,
+      "rating": 10,
+      "vote_count": 14,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:1adb7ada5dbc4cdff51a8b005c7a277d0267945318e4d167cac0cdae91fbd859",
@@ -963,8 +1661,8 @@
         "jp",
         "アートワーク"
       ],
-      "rating": 59,
-      "vote_count": 63,
+      "rating": 64,
+      "vote_count": 68,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:99916ee33134201f2e622bb1bc980d39387e866b1d7bffcb39c3812b87c243bb",
@@ -1015,8 +1713,8 @@
         "記憶影響",
         "認識災害"
       ],
-      "rating": -15,
-      "vote_count": 15,
+      "rating": -16,
+      "vote_count": 16,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:55df9972240df17fbda60f9f787f9e5113936de26ba3867af1d3a9f6fe85d837",
@@ -1079,8 +1777,8 @@
         "魚類",
         "鳥類"
       ],
-      "rating": 5,
-      "vote_count": 5,
+      "rating": 6,
+      "vote_count": 6,
       "revision_count": 3,
       "comment_count": 2,
       "content_hash": "sha256:76d7ee582ac76ff71a92e14aed8965f4f3becfb8ec9247f11b7c8accdd3f3de1",
@@ -1257,8 +1955,8 @@
         "_イベント2",
         "_イベント3"
       ],
-      "rating": 4,
-      "vote_count": 26,
+      "rating": 5,
+      "vote_count": 27,
       "revision_count": 2,
       "comment_count": 4,
       "content_hash": "sha256:d0b36f79af1f6dc3acd0d8381580ed520fb432b4af8b062d688ace777c12c08f",
@@ -1720,8 +2418,8 @@
         "夜行性",
         "_イベント4"
       ],
-      "rating": 39,
-      "vote_count": 39,
+      "rating": 41,
+      "vote_count": 41,
       "revision_count": 3,
       "comment_count": 1,
       "content_hash": "sha256:04d33ed7ab8da4162088108dcc1ed6af123f27e801ce12f863bb7792eed30e32",
@@ -2051,8 +2749,8 @@
         "報告書形式",
         "詩的文学"
       ],
-      "rating": 51,
-      "vote_count": 67,
+      "rating": 52,
+      "vote_count": 68,
       "revision_count": 2,
       "comment_count": 2,
       "content_hash": "sha256:572da838b33a9bd0794a02e5aa307000f17d68e6965438721372b59d6d9bccfc",
@@ -2157,8 +2855,8 @@
         "肉食",
         "_イベント1"
       ],
-      "rating": 30,
-      "vote_count": 32,
+      "rating": 29,
+      "vote_count": 33,
       "revision_count": 3,
       "comment_count": 4,
       "content_hash": "sha256:ccd619e3b3fcd363a0f67c66bab1e52b5b12a525c82c34387c7136c1b1f9b210",
@@ -2452,8 +3150,8 @@
         "定命種エミュレータ事例集",
         "_イベント3"
       ],
-      "rating": 18,
-      "vote_count": 38,
+      "rating": 19,
+      "vote_count": 39,
       "revision_count": 3,
       "comment_count": 3,
       "content_hash": "sha256:5b50879877bd27792435ff4c284ce9ccf96d152094b0b2b61ceae20b80af0efc",
@@ -2855,8 +3553,8 @@
         "書簡体",
         "非対話"
       ],
-      "rating": 10,
-      "vote_count": 10,
+      "rating": 11,
+      "vote_count": 11,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:2d3e6ee4f15762a145989d7bf014b447009938aa760e64861ddd887c2d0ef635",
@@ -3273,8 +3971,8 @@
         "強制力",
         "精神影響"
       ],
-      "rating": 12,
-      "vote_count": 34,
+      "rating": 13,
+      "vote_count": 35,
       "revision_count": 4,
       "comment_count": 1,
       "content_hash": "sha256:672e4df754ee900403a77e5ef89fc86a335b6428734bed2ced48ac59de144643",
@@ -3440,8 +4138,8 @@
         "xmas2026",
         "_イベント3"
       ],
-      "rating": 17,
-      "vote_count": 51,
+      "rating": 19,
+      "vote_count": 53,
       "revision_count": 7,
       "comment_count": 3,
       "content_hash": "sha256:39eb8964b96159c12735a2e5f0be55b72d76829eb32b1f68d51e454822d12c23",
@@ -3665,8 +4363,8 @@
         "非実体",
         "crom:series-3"
       ],
-      "rating": 12,
-      "vote_count": 12,
+      "rating": 13,
+      "vote_count": 13,
       "revision_count": 6,
       "comment_count": 3,
       "content_hash": "sha256:dbe99eb31bfd743e75488f84597fb4a3f2b2b47762fb9d76de0220f22acee793",
@@ -3717,8 +4415,8 @@
         "精神影響",
         "認識災害"
       ],
-      "rating": 5,
-      "vote_count": 35,
+      "rating": 4,
+      "vote_count": 36,
       "revision_count": 5,
       "comment_count": 4,
       "content_hash": "sha256:01f901456013a4736df278df0886a91d4c7badd6dc149971f6f41692623609de",
@@ -3887,8 +4585,8 @@
         "_イベント2",
         "_イベント3"
       ],
-      "rating": 46,
-      "vote_count": 52,
+      "rating": 48,
+      "vote_count": 54,
       "revision_count": 7,
       "comment_count": 2,
       "content_hash": "sha256:366642e2e1f8da318eb1a337eb7a9d8a83c7e888a40485fc09ca126b033bf573",
@@ -4413,8 +5111,8 @@
         "集団意識",
         "鳥類"
       ],
-      "rating": 7,
-      "vote_count": 7,
+      "rating": 8,
+      "vote_count": 8,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:51187ee642735930d5ab8706e51ce02d0d96f2335462335bd18f1e34e41fbefe",
@@ -4992,8 +5690,8 @@
         "聴覚",
         "_イベント3"
       ],
-      "rating": 41,
-      "vote_count": 59,
+      "rating": 44,
+      "vote_count": 62,
       "revision_count": 2,
       "comment_count": 2,
       "content_hash": "sha256:ed1f3748957a7f7a0b470893fb4a23667b3baf9a9cabf0e2246425b34d8b1278",
@@ -7800,237 +8498,6 @@
       "baseline": false,
       "is_new_this_run": false,
       "notification_id": "1469756970"
-    },
-    {
-      "wikidot_id": "1469754708",
-      "page_name": "lockdown-procedures",
-      "url": "https://scp-jp.wikidot.com/lockdown-procedures",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "Tale",
-      "article_title": "ロックダウン手順",
-      "subtitle": null,
-      "authors": [],
-      "original_title": "Lockdown Procedures",
-      "original_url": "https://scp-wiki.wikidot.com/lockdown-procedures",
-      "original_authors": [
-        "Blibby_Blobfish"
-      ],
-      "original_year": "2017",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "AyuMashi"
-      ],
-      "translators": [
-        "AyuMashi"
-      ],
-      "created_at_utc": "2026-10-30T00:25:34.000Z",
-      "created_at_jst": "2026-10-30T09:25:34+09:00",
-      "created_by": "AyuMashi",
-      "content_warnings": [],
-      "summary_basis": "財団標準オリエンテーションマニュアル\nロックダウン手順\n\n改訂3.9 [サイト-81]　電子版\n--------------------\n財団記録データベースに登録済み。保存文書。\n2017年3月15日現在、全ての現場職員および財団職員には、本マニュアルのクリアランス別写しが配布されている。複製・再配布を禁止する。\n--------------------\n\n使用:\n本書は、セキュリティまたは収容体制の侵害を受けてサイト内でロックダウンが実施された際に、職員が従うべき基本的な手順を周知することを目的とする。関係職員向けの再収容プロトコル・マニュアルを含む詳細版の文書については、直属の上司に申請することで閲覧することができる。\n本マニュアルを最も信頼性の高い情報源として参照すること。ロックダウン手順は、その実効性を確保するため迅速に実施しなければならない。敵対勢力の脅威に対して速度を優位性として活用すること。基本的な規定を誤って理解することは、あなた自身および共に勤務する全ての職員を危険にさらす可能性がある。このため、サイト管理部門は全職員が本マニュアルの内容を熟知していることを求める。\n配布:\n別途指示がない限り、職員は本マニュアルの内容が厳秘扱いであり、文脈上、サイト固有の情報として扱われることに留意すること。サイト間での配布はタイプ3a違反に該当する。別の職員に配布された写しを交換または閲覧することも禁止する。\n本規定への違反が疑われる場合、直ちに管理部門へ連絡すること。\n\n-----------------------------------------\n\n序文\n\n長年にわたり、私たちは、内部勢力と外部勢力の双方から等しく防護された、完全に安全な施設というものを実現することは不可能であると認めるようになってきた。これこそが、ロックダウンが我々財団のシステムに組み込まれた不可欠な要素となっている理由である。完全な統制を目的とする思考に陥ることは、徒労に終わる。常に、物事が正しく進む可能性よりも、誤った方向へ進む可能性の方が多いことを考慮しなければならない。このような手順に頼らないことは、起こり得る誤りを完全に否定することに等しい。財団は無知ではなく、受容を基盤として築かれている。無知であってはならない。\n- サイト安全管理・収容規程委員会 委員長　サワー博士\n概要\nロックダウンとは、収容違反またはセキュリティの侵害に対応して実施される、状況に応じた緊急手順を指す。ロックダウンはロックダウン対応コード（LRC）を用いて要請され、O4通信グループによって発令される。評価完了後、ロックダウンは「ロックダウン度」に基づいて分類され、必要に応じてAMTF（Armed Mobile Task Force／武装機動部隊）や自動対応イニシアチブ（ARI）を展開するなど、確認された脅威を鎮圧するための適切な対応について、あらかじめ定められた指針が適用される。\n背景\nロックダウンは、1931年3月12日に発生した収容違反、および財団職員、物資、重要資産に甚大な損失をもたらした複数のサイト内事故を受け、正式な標準規定として採用された。それ以降、財団はサイト内部の不安定要因をより安全かつ確実、信頼性の高い方法で抑制するため、各種手段の再導入に多大な努力を払ってきた。財団全体で収容される異常存在の増加に対処するため、イプシロン-11など、一部の初期のMTF（機動部隊）が編成され、脅威への対応任務に投入された。\n「深海期」と呼ばれる数年間、財団では、対立勢力からの干渉、収容基準の低下、および財団職員による命令違反などを原因として、収容違反と重要資産の侵害が常態化していた。その中には1928年のカオス・インサージェンシーの結成も含まれる。当時の財団における倫理観の低下が一部隊を無断離脱へと駆り立て、その後、極めて敵対的な分派組織として再編されるに至ったものである。収容違反への対応は、最終的に1935年、O5評議会によって再検討され、改定された。\n1980年代に複数のKeterクラス異常存在が収容されたことを契機として、一部の財団施設では収容違反の深刻度および発生頻度が著しく増大した。これら新たな脅威の再収容および鎮圧を支援するため、ニュー-7やイータ-5などの…",
-      "summary_basis_type": "opening",
-      "tags": [
-        "en",
-        "tale",
-        "世界観構築",
-        "財団文書"
-      ],
-      "rating": 10,
-      "vote_count": 12,
-      "revision_count": 3,
-      "comment_count": 4,
-      "content_hash": "sha256:f1b50afb3fd52178e24decf8a174982b9c411c53a64c8e60e59c731fd716f078",
-      "has_text_content": true,
-      "text_content_length": 13401,
-      "first_seen_at_jst": "2026-10-30T09:56:42.397426+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1469754708"
-    },
-    {
-      "wikidot_id": "1469754699",
-      "page_name": "ethics-committee-class-d-housing-regulations",
-      "url": "https://scp-jp.wikidot.com/ethics-committee-class-d-housing-regulations",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "Tale",
-      "article_title": "倫理委員会 Dクラス宿舎運用規定",
-      "subtitle": null,
-      "authors": [],
-      "original_title": "Ethics Committee Class-D Housing Regulations",
-      "original_url": "https://scp-wiki.wikidot.com/ethics-committee-class-d-housing-regulations",
-      "original_authors": [
-        "ihatesnakes"
-      ],
-      "original_year": "2022",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "AyuMashi"
-      ],
-      "translators": [
-        "AyuMashi"
-      ],
-      "created_at_utc": "2026-10-30T00:15:20.000Z",
-      "created_at_jst": "2026-10-30T09:15:20+09:00",
-      "created_by": "AyuMashi",
-      "content_warnings": [],
-      "summary_basis": "財団標準サイト運営・行動マニュアル\nDクラス宿舎規定\n\n改訂5.1　電子版\n--------------------\n財団記録データベースに登録済み。本ファイルは倫理委員会により変更可能。\n1996年3月15日現在、全ての現場職員および財団職員には、本マニュアルのクリアランス別／サイト別写しが配布されている。現在閲覧しているのは、人道倫理小委員会文書 ECD01265 の電子版である。複製・再配布を禁止する。\n--------------------\n\nはじめに\nDクラス宿舎を必要とする全てのサイトは、本書を通読し、本書に定める全ての基準が遵守されていることを確認すること。これに従わない場合、予算の削減や追加の処分が科される可能性がある。Dクラス宿舎区域の変更には困難が伴うため、本書が改訂される可能性は低いものとする。\n\nI: Dクラス宿舎一般区域\n本項では、クラスIVを除き、区分の別を問わず、Dクラス収容区域内に設置されなければならない区域について定める。また、設置可能な区域および設置を禁止される区域について、その制限および規定を定める。対象となる区域は以下の通り。\n\nDクラス個室: 壁面に固定された小型テーブル、床面にボルトで固定されたベッド（枕1個付き）、洗面台および便器を備えること。\n浴室: シャワー設備を備え、温水および冷水の双方を使用可能とすること。\n\nクラスIVを上回る上位のDクラスには、以下を設置する。\n\n食堂\n図書室\n娯楽区域: 屋内または屋外のいいずれかとする。\n\nクラスII相当以上のDクラス職員については、以下の利用を認める場合がある。\n\nサイトの裁量により設置される追加設備\nより広い個室: 1～3台の寝台を備え、他のDクラス職員と同一の居住区域に配置すること。\n\nII: Dクラス下位分類\n一部のDクラス職員は、過去の行動および研究上の価値に基づき、下位区分に分類される。各区分は以下の表に示す通り。\nなお、分類は固定されたものではなく、研究上の価値の増減に応じて変更されることがあり、実際に変更されるのが通例である。通常、クラスIおよびクラスIIの区分は一時的なものである。\n\n分類\n価値区分\n判断基準\n要件／許可事項\n\nI\n極めて高い価値\n当該Dクラスが異常な特性を有する場合、SCP対象の継続的な試験1、収容、または無力化に必要とされる場合、あるいは極めて有用な身体的・精神的資質を有する場合。\nDクラスは多くの追加的な優遇措置を利用することが認められる。ただし、夜間は他のDクラスと共に割り当てられたベッド区画で就寝しなければならない。日中、クラスIは監督下にある娯楽区域や図書室等の優遇区域を継続して利用することができる。クラスIは、クラスIII以下のDクラスと接触させてはならない。\n\nII\n高い価値\n当該Dクラスが、研究上有用な希少な身体的・精神的資質を有する場合、または財団の研究活動に対して継続的かつ恒常的な服従・協力を示している場合。\nクラスIIは、図書室や娯楽区域等の追加的な優遇設備を、通常より広範に利用することが認められる。\n\nIII\n標準\n当該Dクラスが超常的な特性を有しておらず、かつ命令違反または危険行動の記録を有していない場合。\nクラスIIIは限定的な優遇設備を利用することが認められ、サイト内の標準的な日課および行動規範に従うものとする。適切なクラスIV Dクラスが存在しない場合、高リスク試験または異常存在の再収容には、クラスIIIを代替要員として使用することができる。\n\nIV\n高リスク\n当該Dクラスが極めて危険であり、継続的な命令違反および危険行為の経歴を有する場合。\nクラスIVにはいかなる優遇設備の利用も、他の職員との接触も認めない。また、高リスクのSCP対象2に対する試験または再収容を行う場合に限り、収容区域から移送するものとする。\n\nIII: Dクラス収容区域の維持管理\n原則として、Dクラス収容区域は適時に修繕および清掃を行うものとする。Dクラスには、一定の範囲内で、追加的な優遇措置と引き換えに清掃・衛生管理業務を割り当てることができる。Dクラス収容区域について重要な修繕が必要となった場合、保守要員は、武装警備員2名以上の護衛を伴う場合に限り当該区域へ立ち入ることができる。\n\nIV: Dクラス…",
-      "summary_basis_type": "opening",
-      "tags": [
-        "en",
-        "tale",
-        "ダーク",
-        "世界観構築",
-        "倫理委員会",
-        "財団文書"
-      ],
-      "rating": 9,
-      "vote_count": 9,
-      "revision_count": 5,
-      "comment_count": 0,
-      "content_hash": "sha256:fd3d6494b6a756d6a783d856bbdd3df20e012dc9e803d05fc55105f9164da0b9",
-      "has_text_content": true,
-      "text_content_length": 4696,
-      "first_seen_at_jst": "2026-10-31T09:44:08.166844+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1469754699"
-    },
-    {
-      "wikidot_id": "1469752478",
-      "page_name": "scp-2330",
-      "url": "https://scp-jp.wikidot.com/scp-2330",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "SCP報告書",
-      "article_title": "SCP-2330",
-      "subtitle": "説得力あるホワイトボード",
-      "authors": [],
-      "original_title": "SCP-2330 - A Convincing Whiteboard",
-      "original_url": "https://scp-wiki.wikidot.com/scp-2330",
-      "original_authors": [
-        "TyGently"
-      ],
-      "original_year": "2015",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "C-Dives"
-      ],
-      "translators": [
-        "C-Dives"
-      ],
-      "created_at_utc": "2026-10-29T14:53:04.000Z",
-      "created_at_jst": "2026-10-29T23:53:04+09:00",
-      "created_by": "C-Dives",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-2330は乾拭き式ホワイトボードです。SCP-2330の筆記面は白色で、明確にそれと分かるマークはありません。ブランド名はSCP-2330の表面のどこにも記載されていません。SCP-2330の表面に付着したあらゆる粉末や液体 (インク、黒鉛、絵具を含むがそれらのみに限定されない) は、摩擦や流水によって、ホワイトボードに永続的な痕跡を残すことなく容易に除去可能です。SCP-2330の化学分析で特異性は確認されませんでしたが、分析結果によると、その表面は通常予想されるよりも著しく平坦であり、平面度は0.1ピコメートル未満です。\n明確かつ断定的な声明がSCP-2330の筆記面に判読可能な形式で記される時、その声明はミーム的な影響力を発揮します。声明を直接視認し、理解した覚醒状態の人間は、その内容が真実であり、自身はSCP-2330に曝露する以前から常にその声明を信じていたという確信を即座に抱き、SCP-2330-1個体となります。最初の感染の記憶が精神に残存している限り、いかなる手段でもSCP-2330-1個体にこの声明の誤りを納得させることはできません。声明への信念を撤回させる目的で試験された全ての手段 (尋問、論理的証明、心理的再プログラミングを含むがそれらのみに限定されない) は、既知のあらゆる事例において効力が認められませんでした。SCP-2330-1個体は自身の信念とSCP-2330の異常性を関連付ける能力を持たないことが判明しています。\nSCP-2330-1個体が、手書きのメッセージや音声など、受け手が理解可能な任意の手段で問題の声明を伝達すると (以下、汚染された媒体をSCP-2330-2とする) 、受け手は新たなSCP-2330-1個体となるため、SCP-2330-1感染は極めて伝染力の強い認識災害です。SCP-2330-1個体は声明を拡散する強迫観念を示しませんが、偶発的な感染は珍しくなく、SCP-2330-1個体に信念を撤回させる試みは、記録された事例の94%において説得者側への感染拡大を招いています。\n記述形式のSCP-2330-2実例は写真や映像として視認すると異常性を示しませんが、言語形式のSCP-2330-2実例は録音や音声配信として聴取した場合でも感染力を発揮します。従って、活性状態のSCP-2330-1個体への対応には防音装備が不可欠となります。\nSCP-2330に筆記された声明が消去されると、記述形式SCP-2330-2実例は感染力を喪失します。しかしながら、言語形式実例の感染力は保たれ、SCP-2330-1個体は声明への信念と言語形式SCP-2330-2実例の生成能力を保持し続けます。\n\n異常性誘発声明についての更なる知見\n\n異常性誘発声明についての更なる知見\n\n広範な試験を通して、SCP-2330の特性の限界は確立されています。記号や図像はSCP-2330のミーム効果を誘発しません。支離滅裂な単語の羅列はSCP-2330のミーム効果を誘発しません。質問文や断片的な文はSCP-2330のミーム効果を誘発しません。命令文はSCP-2330のミーム効果を誘発しませんが、読者に言及する断定文は効果を誘発します。\n例として、“あなたの左手を挙げろ”は誘発声明ではありませんが、“あなたは左手を挙げるべきである”は誘発声明となります。しかしながら、この声明は読者に対して“左手を挙げるのは望ましい行動である”という印象を与えるだけであり、強制的に左手を挙げさせる効果はありません。また、“あなたは左手を挙げるであろう”という声明は、読者に対して“自分は将来のいつかの時点で左手を挙げる”と確信させますが、実際にそうする動機を付与しません。“あなたは10秒後に左手を挙げるであろう”という声明もやはり行動を強制することはなく、読者はどれだけ時間が経過しても“自分は今から正確に10秒後に左手を挙げる”という認識だけを持ち続けます。SCP-2330の効果を意図的に利用して命令を発する場合は、その行動を実行しなければ深刻な事態が出来するかのような文言を用いることが推奨されます。\n二人称 (“あなた”等) を用いて表現された声明は、各SCP-2330-1個体から自分自身への言及であると解釈され、最初のSCP-2330…",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "euclid",
-        "k-クラスシナリオ",
-        "scp",
-        "ミーム",
-        "精神影響",
-        "視覚",
-        "記憶影響",
-        "認識災害",
-        "道具",
-        "crom:series-3"
-      ],
-      "rating": 1,
-      "vote_count": 3,
-      "revision_count": 2,
-      "comment_count": 1,
-      "content_hash": "sha256:c73210fba60f9b4bfe51bd2573342e3015af5887ee3faf22a9b9afd59d9fe295",
-      "has_text_content": true,
-      "text_content_length": 6190,
-      "first_seen_at_jst": "2026-10-30T09:56:42.397426+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1469752478"
-    },
-    {
-      "wikidot_id": "1469749631",
-      "page_name": "aleph-hub",
-      "url": "https://scp-jp.wikidot.com/aleph-hub",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "ハブ",
-      "article_title": "ALEPH ハブ",
-      "subtitle": null,
-      "authors": [],
-      "original_title": "ALEPH HUB",
-      "original_url": "https://scp-wiki.wikidot.com/aleph-hub",
-      "original_authors": [
-        "TroutMaskReplica",
-        "popsioak"
-      ],
-      "original_year": "2026",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "Tetsu1"
-      ],
-      "translators": [
-        "Tetsu1"
-      ],
-      "created_at_utc": "2026-10-29T09:03:15.000Z",
-      "created_at_jst": "2026-10-29T18:03:15+09:00",
-      "created_by": "Tetsu1",
-      "content_warnings": [],
-      "summary_basis": "これをSCiPNETサーバーに受け入れさせるのに少し時間がかかったが、どうにかアップロードして動作させられたらしい。\n\nこれは神の真の姿を写した画像だ。\n他にも数十回撮ろうとしたんだが、どれも無意味な霧とメタデータになってしまった。上の画像も最低でも40回はこのページにアップロードしようとしたが、毎回削除されてしまった。しかし幸いにも、画像を完全にロックしてこの現実から切り離したことで、合理的な方法でどうにか削除してやろうなんてことは誰にもできなくなった。これを書き終えたら、私はアカウントを削除して銃弾を眉間に撃ち込む。そうすれば、神は私に何もできない。\n神の真の姿が私の脳を徹底的にぐちゃぐちゃにしてくれたから、もう長くは生きられない。ここ16日、全部ちゃんと読めるようにと願いながらこのページに張り付いてきた。神が今の私を不満に思っているのは確かだろうが、こうやって画像を不明瞭にすれば、君はそう簡単には見つからなくなるだろう。\nようやく、サーバーの奥深くに眠る神の情報を全てリストにできたと思う。神の影響が広範囲に轟き回っている以上、あくまでも不完全だが、私が合理的に神と関連付けられるものは全てここにある。それ以上でもそれ以下でもない。\n\n001: Weed Problem (LOCKED)\n002: He Is Not Dead, but Sleepeth\n003: Eleven Floors Down\n004: Reasoning in State Hospital\n005: A Lovely Pear\n006: The Myth of Dinosaurs\n007: Reptilian Takeover\n008: 二つの庭を隔てる壁\n009: First Our Pleasures Die\n010: A White Surveillance Van\n011: Spacewalking Your New Way Home\n012: Timeship 2012\n013: Elsa, Are You in There?\n014: Upon One Pair of English Legs\n015: Sun Ritual\n016: Get Tree Body (Brainwash Solution)\n017: Its Bones Are Soft\n018: Candles Green, Heads and Skulls\n019: Hypnosis, Drugs, and Mind Control (The Beginning: A Touch)\n020: Legend of Degree\n021: 一連の綿密な予防措置\n022: Man-Lizards, Masters of Venus\n023: Odd Things, Brick Buildings\n024: Some Vast Unknown\n025: Tale of an Earth Man\n026: A Curious Picture You See With Your Eyes Closed\n027: Spirits Clad in Veils\n028: Even to the Edge of Doom\n029: Lions on a Banner\n030: In That Shadow Lurks a Smile\n031: Babylonian Mathematics\n032: There Is Nothing Hidden That Will Not Be Revealed Pt. 1\n033: There Is Nothing Hidden That Will Not Be Revealed Pt. 2\n034: There Is Nothing Hidden That Will Not Be Revealed Pt. 3\n035: There Is Nothing Hidden That Will Not Be Revealed Pt. 4\n036: As Two From Ten Thousand Pt. 1\n037: As Two From Ten Thousand Pt. 2\n038: A Foot in Place of a Foot\n039: Become Smaller and Smaller\n040: A Beautiful Dog\n041: By What Eternal Streams\n042: Pre-Human Spawn of Cthulhu\n043: He Is Cruel and Moves With Great Cunning\n044: A Corpse in My Arms on Awakening\n045: The Wicked Cease From Struggling\n046: In All Creatures Are Lust and Hunger\n047: At One With Their Antagonists\n048: Foreign Ideas, Alien Philosophies\n049: The Abyss of the Human Species\n050: Far From the Black Ocean\n051: Our Light Is a Voice\n052: Without Hope, a Mute Offender\n053: La tristesse durera toujours\n054: Guns, Girls, Psychoactive Drugs (Birth and Redeath)\n055: A Killer's Apology Rebuffed (The Destroyer)\n056: Return of Ghost Sheriff (Werewolves Are Chasing Me)\n057: Narcolepsy: An Introduction\n058: Narcolepsy: Dreamtime Collapsing\n059: Narcolepsy: Four Thousand BC\n060: Narcolepsy: Melting\n061: Inflame Thyself in Praying Pt. 1\n062: Inflame Thyself in Praying Pt. 2\n063: Inflame Thyself in Praying Pt. 3\n064: Inflame Thyself in Praying Pt. 4\n065: Inflame Thyself in Praying Pt. 5\n066: Inflame Thyse…",
-      "summary_basis_type": "overview",
-      "tags": [
-        "alephシリーズ",
-        "en",
-        "ハブ",
-        "共著",
-        "合作"
-      ],
-      "rating": 14,
-      "vote_count": 14,
-      "revision_count": 4,
-      "comment_count": 1,
-      "content_hash": "sha256:25db21c2c5e24c53a4320669a12faf25255f739895f6dfc687c0952fca9d77e8",
-      "has_text_content": true,
-      "text_content_length": 15090,
-      "first_seen_at_jst": "2026-10-30T09:56:42.397426+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1469749631"
     }
   ]
 }
