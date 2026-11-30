@@ -1,24 +1,447 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-29T02:01:17.336233+00:00",
-  "generated_at_jst": "2026-11-29T11:01:17.336233+09:00",
+  "generated_at_utc": "2026-11-30T02:40:52.253807+00:00",
+  "generated_at_jst": "2026-11-30T11:40:52.253807+09:00",
   "retention_hours": 168,
   "new_this_run_ids": [
-    "1470102305",
-    "1470104243",
-    "1470104451",
-    "1470105067",
-    "1470106190",
-    "1470106311",
-    "1470107378",
-    "1470108485",
-    "1470108900",
-    "1470109044",
-    "1470109078",
-    "1470109085",
-    "1470111083"
+    "1470126612",
+    "1470127529",
+    "1470127540",
+    "1470127552",
+    "1470127728",
+    "1470127890",
+    "1470128005",
+    "1470128153"
   ],
   "articles": [
+    {
+      "wikidot_id": "1470128153",
+      "page_name": "art:miku-106-sketch",
+      "url": "https://scp-jp.wikidot.com/art:miku-106-sketch",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "ミク106(スケッチ)",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "Miku 106 (sketch)",
+      "original_url": "https://scp-wiki.wikidot.com/art:miku-106-sketch",
+      "original_authors": [
+        "MasonFlores"
+      ],
+      "original_year": "2025",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-11-29T15:14:09.000Z",
+      "created_at_jst": "2026-11-30T00:14:09+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "ミク2、これはスケッチだよ。急に姿を消してごめん、ちょっと休憩してただけ（笑）\n\n→ 私のアートページでさらに見てください。←",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アートワーク",
+        "オールドマン"
+      ],
+      "rating": -6,
+      "vote_count": 8,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:1f583fd87df77dc4ab16bfc87f3fdac8bfe801500a61e2859e38d6d1eb562e7f",
+      "has_text_content": true,
+      "text_content_length": 260,
+      "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470128153"
+    },
+    {
+      "wikidot_id": "1470128005",
+      "page_name": "scp-4014-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4014-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-4014-JP",
+      "subtitle": "頭の中に死神が",
+      "authors": [
+        "wavekey"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-11-29T15:00:08.000Z",
+      "created_at_jst": "2026-11-30T00:00:08+09:00",
+      "created_by": "wavekey",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-4014-JPは、20██/██/██に死亡した青内 天斗氏です。\nSCP-4014-JPの死亡には、大脳鎌と呼ばれる組織が深く関係しています。大脳鎌とは右脳と左脳を隔てるように位置している硬膜組織であり、鎌の刃に類似した形状をとります(刃の内側に相当する部分が下側に位置しています)。\nSCP-4014-JPの大脳鎌は、突如として脳の硬膜から分離し、下方への移動を開始しました。この大脳鎌は、SCP-4014-JPの骨を含む体組織を切断しつつ下行しました。一般的に大脳鎌は強靭ですが、骨を切断可能なほどの強度は有していないため、SCP-4014-JPの大脳鎌の性質が変容していた可能性が指摘されています。\n監視カメラの映像より、SCP-4014-JPの大脳鎌は、同氏の脳梁から股間までを約2秒をかけて切断したことが判明しています。頭頂部を除く全ての部位が両断されたため、SCP-4014-JPは即死しました。なお、財団による発見時には、SCP-4014-JPおよびその大脳鎌には異常性が確認されませんでした。\nSCP-4014-JPの死亡は、埼玉県に位置する██駅前で突如として発生しました。SCP-4014-JPの死体を目撃した人物は200名程度存在しており、その全員に記憶処理が実施されました。また、死体等の処理の際には、カバーストーリー「自殺」が流布されました。\n特筆すべき点として、SCP-4014-JPが死亡する瞬間を目撃した13名は、「男性的な高笑いの声」「関節が鳴るような音」を認識したと供述していることが挙げられます。\nまた、この13名は、このような凄惨な死体に対して恐怖感や不快感を訴えていませんでした。一方で、共通して「自身もSCP-4014-JPと同様の機序で死亡するかもしれない」旨を述べており、そのことに対しての強い恐怖や不安を主張しました。",
+      "summary_basis_type": "description",
+      "tags": [
+        "jp",
+        "neutralized",
+        "scp",
+        "人間型",
+        "削除通知",
+        "変容",
+        "武器",
+        "死体",
+        "生物学"
+      ],
+      "rating": -6,
+      "vote_count": 14,
+      "revision_count": 5,
+      "comment_count": 1,
+      "content_hash": "sha256:ed5b68d979ccc61c7402afab69af4a7a59d09707152989a2f5411b979c49a778",
+      "has_text_content": true,
+      "text_content_length": 1012,
+      "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470128005"
+    },
+    {
+      "wikidot_id": "1470127890",
+      "page_name": "art:one-man-two-lives",
+      "url": "https://scp-jp.wikidot.com/art:one-man-two-lives",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "一人の男、二つの生活",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "One Man, Two Lives",
+      "original_url": "https://scp-wiki.wikidot.com/art:one-man-two-lives",
+      "original_authors": [
+        "TheSoapster"
+      ],
+      "original_year": "2025",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-11-29T14:12:06.000Z",
+      "created_at_jst": "2026-11-29T23:12:06+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "誰もが仕事とプライベートを分けようとするもので、ケイドも精一杯がんばったけれど、財団はいつも嗅ぎつける。",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アートワーク"
+      ],
+      "rating": 3,
+      "vote_count": 7,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:476e2208e4f9a76021faf1d205912831dfc4bedba9b133dfa766300234334c73",
+      "has_text_content": true,
+      "text_content_length": 247,
+      "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470127890"
+    },
+    {
+      "wikidot_id": "1470127728",
+      "page_name": "art:scp-7601-fanart",
+      "url": "https://scp-jp.wikidot.com/art:scp-7601-fanart",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "SCP-7601のファンアート",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "SCP-7601 fanart",
+      "original_url": "https://scp-wiki.wikidot.com/art:scp-7601-fanart",
+      "original_authors": [
+        "DappledDaspletosaur"
+      ],
+      "original_year": "2025",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-11-29T13:46:13.000Z",
+      "created_at_jst": "2026-11-29T22:46:13+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "魚に関する豆知識その2: 肺魚は、他の魚類よりも、このアヒルや、おそらくあなたを含む四足動物とのほうが関係が近い。\n\nお車の延長保証について、何度もご連絡を差し上げております。",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アートワーク"
+      ],
+      "rating": 4,
+      "vote_count": 4,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:e8b1c145a8e25ae5bdf85043c8ccc4e93821e32ccdc45509a481fcb0256f04de",
+      "has_text_content": true,
+      "text_content_length": 293,
+      "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470127728"
+    },
+    {
+      "wikidot_id": "1470127552",
+      "page_name": "art:art-rowa",
+      "url": "https://scp-jp.wikidot.com/art:art-rowa",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "SCP-096のアートワーク",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "SCP-096",
+      "original_url": "https://scp-wiki.wikidot.com/art:art-rowa",
+      "original_authors": [
+        "8for8"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-11-29T12:08:32.000Z",
+      "created_at_jst": "2026-11-29T21:08:32+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "+ show block\n\n– hide block\n\nシャイガイ",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アートワーク"
+      ],
+      "rating": 10,
+      "vote_count": 10,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:b76bc1f6e65ee1e139c43b09090c594d84a89c71c886679f41d31345ab009e18",
+      "has_text_content": true,
+      "text_content_length": 207,
+      "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470127552"
+    },
+    {
+      "wikidot_id": "1470127540",
+      "page_name": "art:scp-2845",
+      "url": "https://scp-jp.wikidot.com/art:scp-2845",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "SCP-2845のアートワーク",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "SCP-2845",
+      "original_url": "https://scp-wiki.wikidot.com/art:scp-2845",
+      "original_authors": [
+        "8for8"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-11-29T11:56:05.000Z",
+      "created_at_jst": "2026-11-29T20:56:05+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "+ show block\n\n– hide block",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アートワーク"
+      ],
+      "rating": 0,
+      "vote_count": 6,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:c7157519802a72361e45112ec42630fc85e6069fca6773549eac41332fa7f171",
+      "has_text_content": true,
+      "text_content_length": 201,
+      "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470127540"
+    },
+    {
+      "wikidot_id": "1470127529",
+      "page_name": "art:scp-3008-2",
+      "url": "https://scp-jp.wikidot.com/art:scp-3008-2",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "SCP-3008-2個体",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "SCP 3008-2 instance",
+      "original_url": "https://scp-wiki.wikidot.com/art:scp-3008-2",
+      "original_authors": [
+        "8for8"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-11-29T11:46:19.000Z",
+      "created_at_jst": "2026-11-29T20:46:19+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "+ show block\n\n– hide block\n\nたぶん、私の作品の中で最悪のものの一つかもしれない",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アートワーク",
+        "無限の家具店"
+      ],
+      "rating": 4,
+      "vote_count": 6,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:e7f08ece845b716efffdb0f343531545dc53c0344e2cc7d855acf560a6b7d6a5",
+      "has_text_content": true,
+      "text_content_length": 238,
+      "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470127529"
+    },
+    {
+      "wikidot_id": "1470126612",
+      "page_name": "s-r-3473",
+      "url": "https://scp-jp.wikidot.com/s-r-3473",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "CN",
+      "source_branch_basis": "original_url",
+      "genre": "GoIフォーマット",
+      "article_title": "シ-R-3473 \"毛生やしクリーム\"販売カタログ",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "シ-R-3473 “生发乳霜”贩卖信息",
+      "original_url": "https://scp-wiki-cn.wikidot.com/s-r-3473",
+      "original_authors": [
+        "NiaGba"
+      ],
+      "original_year": "2025",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "kudorei"
+      ],
+      "translators": [
+        "kudorei"
+      ],
+      "created_at_utc": "2026-11-29T07:38:43.000Z",
+      "created_at_jst": "2026-11-29T16:38:43+09:00",
+      "created_by": "kudorei",
+      "content_warnings": [],
+      "summary_basis": "抜け毛に希望！薄毛に朗報！\n\n写真1はL-01α（黒髪ショートタイプ）1個。\n\n毛生やしクリーム\n\n品番\n型番\n個数\n価格\n\nシ-R-3473\nL-01α\n1個\n¥ 799\n\nシ-R-3473\nL-01β\n1個\n¥ 1299\n\nシ-R-3473\nL-01ω\n1個\n¥ 2099 ~\n\n特徴\n\n塗るだけ簡単、効き目は神速！\n一度使えば、一生美髪！\n多様なタイプに、オーダーメイドも！\nアフター保証で、処理もラクラク！\n\n仕様\n\n本製品は1個だけで、一般的な成人の全頭脱毛患者の発毛に必要な量を満たします。\n最新のバイオテクノロジーを採用。天然素材100%で、化学的毒性や環境への悪影響はありません。\nお好みに応じて、生える髪の長さをお選びいただけます。\nさらに個別のご要望がある場合は、オーダーメイドタイプもご購入いただけます。当社がお客様のために特別に調製いたします。\n\n説明書: シ-R-3473 \"毛生やしクリーム\"は、当社が最新のバイオテクノロジーを駆使して開発した発毛製品です。円形脱毛症や全頭脱毛症にお悩みの方々の問題を解決します。\n規格: 20mL入り樹脂製小瓶（外装は型番によって異なります）。\n性状: 白色または淡桃色のクリーム状。スクラブ粒子を含み、ほのかな香り付きです。\n保存方法: 乾燥した涼しい場所で、直射日光を避けて保存してください（重要！）。\n使用方法: 頭皮を清潔に洗浄した後、本製品を脱毛部位に均一に塗布し、自然に吸収されるまでお待ちください。毛髪が完全に生え揃うまでは、洗髪や直射日光への曝露を避け、できる限り頭皮を涼しい日陰に保ってください。\n効果: 型番によって異なりますが、本製品の使用後1～3日以内に新しい毛髪が完全に生え揃います。光が弱いほど成長速度は速くなります。一度生えた毛髪は、不測の事態がない限り、生涯にわたって抜け落ちることはありません。\n副作用: 使用者の体質によっては、毛髪の成長過程でかゆみ、頭皮の発赤、フケの増加などが生じる場合があります。これらは正常な反応ですので、できる限り頭皮を強く掻かないようにしてください。重度のアレルギー反応が現れた場合は、速やかに当社までご連絡ください。\n\nL-01α: 黒髪ショートタイプ。使用後、長さ約2～3cmの黒い短髪が生え揃います。\nL-01β: 黒髪ロングタイプ。使用後、長さ約50～70cmの黒い長髪が生え揃います。\nL-01ω: オーダーメイドタイプ。色、長さ、髪質、香りを自由に指定できます。詳細はカスタマーサービスまでお問い合わせください。\n\n切断禁止\n本製品の使用後は、絶対にご自身の判断で新しい毛髪を切らないでください。新しい毛髪にご満足いただけない場合は、当社までご連絡ください。重ねて警告いたします。絶対にご自身で処理しないでください！不要なトラブルを避けるため、L-01ω型番のご注文を強く推奨いたします。\n\n高温洗浄禁止\n新たに生えた毛髪を熱いお湯で洗わないでください。新しい毛髪が乾燥し、失活する原因となります。誤って熱傷や物理的損傷が生じた場合も、当社までご連絡ください。\n\n研究者コメント\n今日、世界中で十数億人もの人々が脱毛症に悩まされています。私もその一人でした。遺伝子編集技術を駆使し、私たちはついにシ-R-3473の開発に成功しました。これにより、脱毛症によって様々な恥ずかしい思いをすることはなくなるでしょう。実は製品の第0号被験者でもある私自身が、自らイメージキャラクターを務めさせていただきます。かつての私は20代にして頭頂部の見晴らしがよくなる一方でしたが、今では黒々とした豊かな短髪を手に入れています。これは私の最高傑作です。\n\n――海外部門中国区 昆虫研究室主任 白峰\n\n≪白峰研究員の経歴紹介≫\n2017年 - 中山大学博士課程を修了し、日本生類創研中国区に入所。\n2019年 - シ-R-3473プロトタイプを開発。第0号被験者として、自ら人体実験を実施。\n2020年 - 中国区昆虫研究室主任に就任。\n2023年 - シ-R-3473の本格生産を開始。\nお客様の声:\n\n以前うちの課にいた若造どもは、表向きは愛想良くしてきたくせに、裏では私の頭頂部を何度笑いものにしてきたやら！これで陰口を叩かれずに済みます。ニッソに感謝です。――45歳 男性 会社員\n使ってみたら、髪がドゥア〜ンッ！2真っ黒で、ツヤツヤで、柔らかくて、まるで特殊効果を加えたみたいです。――38歳 男性 俳優\n皆さん聞いてください！これ頭皮以外の場所に塗っても毛が生えてきますよ！うちの女房はいつも、私に毛が生えていないことを笑いものにしていました。女房が私の濃密な森林を見たときのあの表情は、皆さんには全く想像できないでしょうね(笑)――33歳 男性 商人\nママは病院で病気をなおしてて、かみの毛が全部ぬけちゃいました。わたしはためたお小づかいでママにこれを買ってあげました。ママのかみの毛がもどってくるといいなと思います。黒くて長いかみの毛のママはとてもきれいです。 ――8歳 女性 学生\n\n+ 訳注を開く\n\n- 訳注を閉じる\n\nFootnotes\n1. 訳注: 翻訳責任者の判断によりトップ画像の差し替えを行っている。\n2. 訳注: 原文では「duang」。ジャッキー…",
+      "summary_basis_type": "opening",
+      "tags": [
+        "cn",
+        "goi-format",
+        "日本生類創研",
+        "_日本生類創研"
+      ],
+      "rating": 2,
+      "vote_count": 10,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:bdc33d8d3c6d73a3daf5717eaa88dffcdf5ec4b7d314f66a40dadd1ab28d9136",
+      "has_text_content": true,
+      "text_content_length": 2718,
+      "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470126612"
+    },
     {
       "wikidot_id": "1470111083",
       "page_name": "art:the-hard-to-destroy-anole",
@@ -34,7 +457,7 @@
       "source_branch": "EN",
       "source_branch_basis": "original_url",
       "genre": "アートワーク",
-      "article_title": "不死身のアーノル",
+      "article_title": "不死身のアノール",
       "subtitle": null,
       "authors": [],
       "original_title": "The Hard to Destroy Anole",
@@ -61,16 +484,16 @@
         "アートワーク",
         "不死身の爬虫類"
       ],
-      "rating": 1,
-      "vote_count": 1,
-      "revision_count": 1,
+      "rating": -7,
+      "vote_count": 11,
+      "revision_count": 3,
       "comment_count": 1,
-      "content_hash": "sha256:da249fbe4709ce9207c8a350dcfabaf80ed06f10861c9a20abc308d8f407e2cd",
+      "content_hash": "sha256:af3cd5b8a6be308afbc4c694642a1358aaaae41b445726063bfde9769e6c64bb",
       "has_text_content": true,
       "text_content_length": 252,
       "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470111083"
     },
     {
@@ -115,8 +538,8 @@
         "アートワーク",
         "ペスト医師"
       ],
-      "rating": 8,
-      "vote_count": 8,
+      "rating": 12,
+      "vote_count": 12,
       "revision_count": 6,
       "comment_count": 1,
       "content_hash": "sha256:2b431b1a5264002398970f4e2918fdbf582c1a8a8ee9a6d19224e955fd8b2a43",
@@ -124,7 +547,7 @@
       "text_content_length": 360,
       "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470109085"
     },
     {
@@ -161,8 +584,8 @@
         "jp",
         "tale"
       ],
-      "rating": 8,
-      "vote_count": 10,
+      "rating": 16,
+      "vote_count": 18,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:bc13d3bff52f069e776b1c0c165b3234e761d80abbcb0fc5548acffc56ff3dc1",
@@ -170,7 +593,7 @@
       "text_content_length": 5240,
       "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470109078"
     },
     {
@@ -215,8 +638,8 @@
         "アイポッド",
         "アートワーク"
       ],
-      "rating": 11,
-      "vote_count": 11,
+      "rating": 17,
+      "vote_count": 17,
       "revision_count": 3,
       "comment_count": 2,
       "content_hash": "sha256:6e3653e379dd2383809a09aaf0b35613b214bba9c74c67e3139d0f67d32ac1d2",
@@ -224,7 +647,7 @@
       "text_content_length": 236,
       "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470109044"
     },
     {
@@ -269,8 +692,8 @@
         "scp-2521",
         "アートワーク"
       ],
-      "rating": 11,
-      "vote_count": 11,
+      "rating": 15,
+      "vote_count": 15,
       "revision_count": 3,
       "comment_count": 1,
       "content_hash": "sha256:b3ac01136dc37698e873e15fee0cc48ed3e07de7e204190e33e74c3d34e61827",
@@ -278,7 +701,7 @@
       "text_content_length": 281,
       "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470108900"
     },
     {
@@ -317,8 +740,8 @@
         "scp",
         "削除通知"
       ],
-      "rating": -19,
-      "vote_count": 19,
+      "rating": -31,
+      "vote_count": 31,
       "revision_count": 6,
       "comment_count": 2,
       "content_hash": "sha256:79fe9a163d764710c31b2ebdcae4640668bbbb5444c04cebb1bfe0fa757e1ce5",
@@ -326,7 +749,7 @@
       "text_content_length": 2429,
       "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470108485"
     },
     {
@@ -376,8 +799,8 @@
         "動物",
         "変容"
       ],
-      "rating": 11,
-      "vote_count": 11,
+      "rating": 12,
+      "vote_count": 12,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:99f4128352a71228d2d58e8c99b871cb903c625be85357a8a91d544de533f02c",
@@ -385,7 +808,7 @@
       "text_content_length": 2137,
       "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470107378"
     },
     {
@@ -430,8 +853,8 @@
         "アートワーク",
         "オールドai"
       ],
-      "rating": 9,
-      "vote_count": 11,
+      "rating": 12,
+      "vote_count": 14,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:3d1134ae0cc074216d3d7b1dbfad6cd6b8fbc3ff61d4dd570bd5b29a434bd0f1",
@@ -439,7 +862,7 @@
       "text_content_length": 266,
       "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470106311"
     },
     {
@@ -484,7 +907,7 @@
         "アートワーク"
       ],
       "rating": 9,
-      "vote_count": 11,
+      "vote_count": 13,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:b367dc6a9db72db55db4a8049737b7eb92ace33d72b2fea7c4276ad3b8594d9b",
@@ -492,7 +915,7 @@
       "text_content_length": 221,
       "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470106190"
     },
     {
@@ -544,8 +967,8 @@
         "追走劇",
         "音声添付"
       ],
-      "rating": 7,
-      "vote_count": 7,
+      "rating": 9,
+      "vote_count": 11,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:022f4ff94a1f49e2cb23da87c975a132f2614674f04cc5459bed5fe4a9d3a7d8",
@@ -553,7 +976,7 @@
       "text_content_length": 6641,
       "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470105067"
     },
     {
@@ -600,7 +1023,7 @@
         "深淵目録"
       ],
       "rating": 5,
-      "vote_count": 11,
+      "vote_count": 13,
       "revision_count": 4,
       "comment_count": 3,
       "content_hash": "sha256:284df361cdc50878a0529c98774f003f8a7ce0ba61970ad32c21b33f9bee94c6",
@@ -608,7 +1031,7 @@
       "text_content_length": 288,
       "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470104451"
     },
     {
@@ -652,8 +1075,8 @@
         "en",
         "アートワーク"
       ],
-      "rating": 8,
-      "vote_count": 8,
+      "rating": 9,
+      "vote_count": 9,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:ba4c29392552bec607e6b93b50873f92efef7506ae68e07776cdc990baf70e2e",
@@ -661,7 +1084,7 @@
       "text_content_length": 449,
       "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470104243"
     },
     {
@@ -707,7 +1130,7 @@
         "オールドai"
       ],
       "rating": 7,
-      "vote_count": 7,
+      "vote_count": 9,
       "revision_count": 4,
       "comment_count": 1,
       "content_hash": "sha256:2e15f1bed7e7342aeb3039c1cb30ce3c7d381f1bb5dbe0e156fc33e9b766c12e",
@@ -715,7 +1138,7 @@
       "text_content_length": 194,
       "first_seen_at_jst": "2026-11-29T11:01:17.336233+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470102305"
     },
     {
@@ -746,19 +1169,19 @@
       "created_at_jst": "2026-11-28T01:19:36+09:00",
       "created_by": "samoyedkamen",
       "content_warnings": [],
-      "summary_basis": "デスガエル\n\nメタタイトル: デスガエル\nアイテム番号: SCP-XXXX-JP\nオブジェクトクラス: Euclid\n特別収容プロトコル: 担当職員は手袋を着用して、つかんで鉄の箱に入れてください。\n説明: SCP-XXXX-JPはワープ能力を持つヤドクガエルです。体長は4ｍで、主食としてDクラス職員を1日1人食べます。\nSCP-XXXX-JPは山梨県の水田で200匹が発見されました。同時に発見された卵は直径1mで1000個、オタマジャクシは3mで600匹です。\nSCP-XXXX-JPのワープ距離は、最大6000kmまで観測されています。行き先は自在です。\nSCP-XXXX-JPの体表には王水より強い毒成分が分泌されており、金属を溶かします。また、SCP-XXXX-JPが3匹集まると、鳴き声が共鳴して物理破壊能力を持ちます。\n実験記録1: SCP-XXXX-JPを核シェルターに入れて閉じ込めたところ、壁を溶かして出てきました。\n実験記録2: SCP-XXXX-JPに塩の塊50kgを食べさせたら死にました。\n付与予定タグ: scp jp euclid 生命 捕食 肉食 両生類 音波 瞬間移動 殺人モンスター\nスポイラー: 恐ろしいカエルの存在を、淡々と書いてみました。怖さをうまく伝えるコツを知りたいです！\n\n本当に200匹も必要だったか？\nしかも卵1000個にオタマジャクシ600匹いるんだろ\n全部育ったら1800匹か\n絶対取り逃してるって、山梨県逃げて\n「全部回収してありますので、山梨県には残ってません」\nどうやったんだよ、そこを書いてくれ\n捕まえたそばから全部逃げるって、金属溶かしてワープするんだから\n核シェルター実験、カエル側が空気読んで壁溶かしてくれてるだろ\nそんなことよりなんの実験だったんだ塩\n「死因は窒息です」\nじゃあマジでなんの実験だったんだよ塩\n手袋どころか防護服用意してやれ、職員をなんだと思ってる\nそもそも生身で近づかせるな、音響破壊あるんだぞこいつら\n餌でDクラス職員を毎日200人用意できるか？\nしかもたぶん増えるんだよなこいつら\n収容前は何食ってたんだよ\nつかんで箱に入れてください、のサイズじゃねえ、4cmの見間違いかと思ったわ\nたとえ4cmでも手作業で200匹は正気じゃない\n手袋が溶けないならその素材で箱作ればいいだろ、そもそも金属溶かすカエルに金属箱を使うな\n「ありがとうございます、手袋はデスガエル専用に作った1upゴム製で溶けません。箱も同じ材質にします」\n1upゴムは何者だよ\n回答のたびに謎を増やすな\n1回あきらめよう、「なぜか溶けない」「なぜか残機が増える」素材でもういいだろ、話を進めたい\n「なぜか溶けない」はいいとして、なんで余計な1upを足したのか\n「収容作業はとても危険なので、命を落としてもリカバリーできるように万全の備えを意識しました」\n職員が死ぬ前提で備品を作るな\n言うほど1機増えてなんとかなる相手か？\n「両手にはめるので2機増えます」\n言うほど2機増えてなんとかなる相手か？\n1up箱でカエルの残機が増えたら塩食わされたやつも生還するだろ\n「カエルがかわいそうなので塩実験のあと箱に戻したら復活したことにします！」\nむしろその箱で記事を書け\nそういえばワープが無法だから文句なしでKeterだろ\n忘れてた、説明欄のヤドクガエルには学名をイタリックでつけてください\nいま気づいたんだけど殺人モンスターってジャンルタグだからJP記事に使えないんじゃなかったっけ\nお前ら現実から逃げるな、学名なんか後でいいからもっとデスガエルと向き合え\n怖くしたいのならもっといくらでもやりようあっただろ、毎秒不正解を選ぶな笑うから\n「メタタイトルを「恐怖！怖すぎガエル！！」にして怖さを前面に押し出します！」\nよりにもよってそっちに寄せるな\nデスはそっちの意味だったのか\nどの意味だよ\n話を戻すけど、なんで6000kmワープできるカエル軍団が全員山梨にいるんだよ\nすごい、全然話が戻った気がしない\nこんなん200匹もシャバにいてたまるか、しかも水田ってことは人里だよな\n「山梨はおばあちゃんの家があって、果樹園をやっててりんごがおいしいんです。収容前は村人を食べていたので、今はDクラス職員を餌にしています」\nおばあちゃん逃げて\nりんご…",
+      "summary_basis": "デスガエル\n\nメタタイトル: デスガエル\nアイテム番号: SCP-XXXX-JP\nオブジェクトクラス: Euclid\n特別収容プロトコル: 担当職員は手袋を着用して、つかんで鉄の箱に入れてください。\n説明: SCP-XXXX-JPはワープ能力を持つヤドクガエルです。体長は4ｍで、主食としてDクラス職員を1日1人食べます。\nSCP-XXXX-JPは山梨県の水田で200匹が発見されました。同時に発見された卵は直径1mで1000個、オタマジャクシは3mで600匹です。\nSCP-XXXX-JPのワープ距離は、最大6000kmまで観測されています。行き先は自在です。\nSCP-XXXX-JPの体表には王水より強い毒成分が分泌されており、金属を溶かします。また、SCP-XXXX-JPが3匹集まると、鳴き声が共鳴して物理破壊能力を持ちます。\n実験記録1: SCP-XXXX-JPを核シェルターに入れて閉じ込めたところ、壁を溶かして出てきました。\n実験記録2: SCP-XXXX-JPに塩の塊50kgを食べさせたら死にました。\n付与予定タグ: scp jp euclid 生命 捕食 肉食 両生類 音波 瞬間移動 殺人モンスター\nスポイラー: 恐ろしいカエルの存在を、淡々と書いてみました。怖さをうまく伝えるコツを知りたいです！\n\n200匹いる設定なんなんだよ\nしかも卵1000個にオタマジャクシ600匹いるんだろ\n全部育ったら1800匹か\n絶対取り逃してるって、山梨県逃げて\n\n「全部回収してありますので、山梨県には残ってません」\n\nどうやったんだよ、そこを書いてくれ\n捕まえたそばから全部逃げるって、金属溶かしてワープするんだから\n核シェルター実験、カエル側が空気読んで壁溶かしてくれてるだろ\nそんなことよりなんの実験だったんだ塩\n\n「死因は窒息です」\n\nじゃあマジでなんの実験だったんだよ塩\n手袋どころか防護服用意してやれ、職員をなんだと思ってる\nそもそも生身で近づかせるな、音響破壊あるんだぞこいつら\n餌でDクラス職員を毎日200人用意できるか？\nしかもたぶん増えるんだよなこいつら\n収容前は何食ってたんだよ\nつかんで箱に入れてください、のサイズじゃねえ、4cmの見間違いかと思ったわ\nたとえ4cmでも手作業で200匹は正気じゃない\n手袋が溶けないならその素材で箱作ればいいだろ、そもそも金属溶かすカエルに金属箱を使うな\n\n「ありがとうございます、手袋はデスガエル専用に作った1upゴム製で溶けません。箱も同じ材質にします」\n\n1upゴムは何者だよ\n回答のたびに謎を増やすな\n1回あきらめよう、「なぜか溶けない」「なぜか残機が増える」素材でもういいだろ、話を進めたい\n「なぜか溶けない」はいいとして、なんで余計な1upを足したのか\n\n「収容作業はとても危険なので、命を落としてもリカバリーできるように万全の備えを意識しました」\n\n職員が死ぬ前提で備品を作るな\n言うほど1機増えてなんとかなる相手か？\n\n「両手にはめるので2機増えます」\n\n言うほど2機増えてなんとかなる相手か？\n1up箱でカエルの残機が増えたら塩食わされたやつも生還するだろ\n\n「カエルがかわいそうなので塩実験のあと箱に戻したら復活したことにします！」\n\nむしろその箱で記事を書け\nそういえばワープが無法だから文句なしでKeterだろ\n忘れてた、説明欄のヤドクガエルには学名をイタリックでつけてください\nいま気づいたんだけど殺人モンスターってジャンルタグだからJP記事に使えないんじゃなかったっけ\nお前ら現実から逃げるな、学名なんか後でいいからもっとデスガエルと向き合え\n怖くしたいのならもっといくらでもやりようあっただろ、毎秒不正解を選ぶな笑うから\n\n「メタタイトルを「恐怖！怖すぎガエル！！」にして怖さを前面に押し出します！」\n\nよりにもよってそっちに寄せるな\nデスはそっちの意味だったのか\nどの意味だよ\n話を戻すけど、なんで6000kmワープできるカエル軍団が全員山梨にいるんだよ\nすごい、全然話が戻った気がしない\nこんなん200匹もシャバにいてたまるか、しかも水田ってことは人里だよな\n\n「山梨はおばあちゃんの家があって、果樹園をやっててりんごがおいしいんです。収容前は村人を食べていたので、今はDクラス職員を餌にしています」…",
       "summary_basis_type": "opening",
       "tags": [
         "jp",
         "tale"
       ],
-      "rating": -2,
-      "vote_count": 54,
-      "revision_count": 12,
-      "comment_count": 10,
-      "content_hash": "sha256:4997b8920cf0fe18cceb933954526db28275c59f008e50307e307cc0098659e7",
+      "rating": 2,
+      "vote_count": 86,
+      "revision_count": 20,
+      "comment_count": 22,
+      "content_hash": "sha256:9cbd9ed1afbdeb0caa5b5d5b7cd34f2c5c2301d14bcd3203b04436edc90e57bf",
       "has_text_content": true,
-      "text_content_length": 3893,
+      "text_content_length": 3913,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
       "is_new_this_run": false,
@@ -804,8 +1227,8 @@
         "変容",
         "_イベント1"
       ],
-      "rating": -1,
-      "vote_count": 17,
+      "rating": 1,
+      "vote_count": 23,
       "revision_count": 3,
       "comment_count": 2,
       "content_hash": "sha256:6ee29f9e27b1270ae32062f5ef6dd87de68bd603c7949d6ef82019ca69a780a0",
@@ -869,8 +1292,8 @@
         "歴史",
         "精神影響"
       ],
-      "rating": 7,
-      "vote_count": 11,
+      "rating": 8,
+      "vote_count": 12,
       "revision_count": 2,
       "comment_count": 5,
       "content_hash": "sha256:d6ef25966ba330ba5cd209ded887459dc54b4054ea712e8a10d15051298bdd15",
@@ -920,8 +1343,8 @@
         "生殖",
         "精神影響"
       ],
-      "rating": 21,
-      "vote_count": 25,
+      "rating": 27,
+      "vote_count": 31,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:10f2f45220637c632699eb496f637385bf5917b352120d5dec8cb1f7acc30b4d",
@@ -975,8 +1398,8 @@
         "壊れた神の教会",
         "聖ヘドウィグ"
       ],
-      "rating": 6,
-      "vote_count": 6,
+      "rating": 7,
+      "vote_count": 7,
       "revision_count": 4,
       "comment_count": 3,
       "content_hash": "sha256:399b95af9fbb4df61e7af0e613fbc050b90024ef8b862924069cf6f7185792be",
@@ -1035,8 +1458,8 @@
         "観測",
         "認識災害"
       ],
-      "rating": 3,
-      "vote_count": 3,
+      "rating": 4,
+      "vote_count": 4,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:5006113aeb1ebded467cf912c5c44a8720378913d01deebbecdc29df14f07a8a",
@@ -1100,8 +1523,8 @@
         "認識災害",
         "貨幣"
       ],
-      "rating": 2,
-      "vote_count": 2,
+      "rating": 3,
+      "vote_count": 3,
       "revision_count": 2,
       "comment_count": 3,
       "content_hash": "sha256:04aa45a5225bae2313cef405ab566dee98eddf0a7705e45c0690c72861dd68f3",
@@ -1155,7 +1578,7 @@
         "非実体"
       ],
       "rating": 4,
-      "vote_count": 14,
+      "vote_count": 16,
       "revision_count": 3,
       "comment_count": 0,
       "content_hash": "sha256:ba4f907c7d57a1929d0fecd65487ce9a273c279ef9c60a9ae87a618d502c4dba",
@@ -1215,8 +1638,8 @@
         "種族",
         "crom:series-7"
       ],
-      "rating": 4,
-      "vote_count": 4,
+      "rating": 5,
+      "vote_count": 5,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:0c3e6e507e33c75656c9863217149b3a85feec01384bdf12357a151a1fa7d427",
@@ -1270,8 +1693,8 @@
         "ウィルソンズ・ワイルドライフ",
         "フェオウィン・ウィルソン"
       ],
-      "rating": 2,
-      "vote_count": 2,
+      "rating": 3,
+      "vote_count": 3,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:fa64ec9f9dc172bc0db965a9cafde886eb543fbde8f2f8ea63d65a4b5749f8ea",
@@ -1325,8 +1748,8 @@
         "ウィルソンズ・ワイルドライフ",
         "日常系"
       ],
-      "rating": 4,
-      "vote_count": 4,
+      "rating": 5,
+      "vote_count": 5,
       "revision_count": 2,
       "comment_count": 2,
       "content_hash": "sha256:8b5a9eeaf71ac192c358b6d34626d0f34cf2848b32000c83b6e7f54a8dfd779c",
@@ -1387,8 +1810,8 @@
         "電子デバイス",
         "crom:series-4"
       ],
-      "rating": 3,
-      "vote_count": 3,
+      "rating": 4,
+      "vote_count": 4,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:2f4673c43cb5e3b6cb961500cb0ba1ebd29f780af9380ec51b194cdfb955269f",
@@ -1449,8 +1872,8 @@
         "電気",
         "crom:series-10"
       ],
-      "rating": 2,
-      "vote_count": 6,
+      "rating": 3,
+      "vote_count": 7,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:7960b82c4d82a900025d01f9ddf99678dea79a97de76b27b40c82f28f9272506",
@@ -1572,8 +1995,8 @@
         "認識災害",
         "crom:series-6"
       ],
-      "rating": 2,
-      "vote_count": 2,
+      "rating": 3,
+      "vote_count": 3,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:9e99375502c1dd6b0dac77fcf1528ec099dd1b6fa0deceee42c3f812b222fff3",
@@ -1630,8 +2053,8 @@
         "知性",
         "神経"
       ],
-      "rating": 10,
-      "vote_count": 14,
+      "rating": 11,
+      "vote_count": 15,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:1adb7ada5dbc4cdff51a8b005c7a277d0267945318e4d167cac0cdae91fbd859",
@@ -1676,8 +2099,8 @@
         "jp",
         "アートワーク"
       ],
-      "rating": 64,
-      "vote_count": 68,
+      "rating": 67,
+      "vote_count": 71,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:99916ee33134201f2e622bb1bc980d39387e866b1d7bffcb39c3812b87c243bb",
@@ -1792,8 +2215,8 @@
         "魚類",
         "鳥類"
       ],
-      "rating": 6,
-      "vote_count": 6,
+      "rating": 7,
+      "vote_count": 7,
       "revision_count": 3,
       "comment_count": 2,
       "content_hash": "sha256:76d7ee582ac76ff71a92e14aed8965f4f3becfb8ec9247f11b7c8accdd3f3de1",
@@ -1970,8 +2393,8 @@
         "_イベント2",
         "_イベント3"
       ],
-      "rating": 5,
-      "vote_count": 27,
+      "rating": 4,
+      "vote_count": 30,
       "revision_count": 2,
       "comment_count": 4,
       "content_hash": "sha256:d0b36f79af1f6dc3acd0d8381580ed520fb432b4af8b062d688ace777c12c08f",
@@ -2386,8 +2809,8 @@
         "精神影響",
         "_イベント4"
       ],
-      "rating": 22,
-      "vote_count": 28,
+      "rating": 25,
+      "vote_count": 31,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:a959c5260e18edaf0099748610c5a43268592366859cb03e19e1578f2991c298",
@@ -2489,15 +2912,16 @@
         "オンライン",
         "ゲーマーズアゲインストウィード",
         "地球外",
+        "挿絵添付",
         "crom:series-10"
       ],
       "rating": 21,
       "vote_count": 23,
-      "revision_count": 1,
+      "revision_count": 2,
       "comment_count": 1,
-      "content_hash": "sha256:42146f2cf3f451a27b203785a8e055a8009f1d32d97c19151065fd0d8c872e7c",
+      "content_hash": "sha256:1d2bfb2392b63bd35a1d0a1ab6098db16d19482eae62ab1f445d2d34305c64cf",
       "has_text_content": true,
-      "text_content_length": 2745,
+      "text_content_length": 2738,
       "first_seen_at_jst": "2026-11-25T11:01:14.672547+09:00",
       "baseline": false,
       "is_new_this_run": false,
@@ -2557,384 +2981,6 @@
       "baseline": false,
       "is_new_this_run": false,
       "notification_id": "1470062020"
-    },
-    {
-      "wikidot_id": "1470056907",
-      "page_name": "scp-4526-jp",
-      "url": "https://scp-jp.wikidot.com/scp-4526-jp",
-      "edition": "jp_original",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "jp_tag"
-      ],
-      "source_branch": "JP",
-      "source_branch_basis": "jp_tag",
-      "genre": "SCP報告書",
-      "article_title": "SCP-4526-JP",
-      "subtitle": "月見の爬虫類",
-      "authors": [
-        "taiyousun"
-      ],
-      "original_title": null,
-      "original_url": null,
-      "original_authors": [],
-      "original_year": null,
-      "translation_year": null,
-      "translation_responsible": [],
-      "translators": [],
-      "created_at_utc": "2026-11-23T00:49:56.000Z",
-      "created_at_jst": "2026-11-23T09:49:56+09:00",
-      "created_by": "taiyousun",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-4526-JPは自身の身体を膨張させることが可能なスッポン(Pelodiscus japonicus)です。体長などに相違点があるものの、外見的特徴は非異常の個体と概ね同様です。長野県██山に存在する湖沼に生息しており、報告書執筆時点で67個体存在することが確認されています(各個体に1〜67のナンバリング済み)。\nSCP-4526-JPは周囲の空気を吸引し肺を膨張させることが可能です。その際、SCP-4526-JPの身体は一定の弾性を獲得し、本来可能な範疇を超過して球状に膨張することが可能です。現在、最大で直径60mほどまで膨張した例が確認されています。\nまた、膨張に伴いSCP-4526-JPは鉛直方向に上昇します。上昇速度は概ね膨張率に比例します。装置によって外力を加えることで上昇を阻害することは可能です。しかし、上昇中もSCP-4526-JPは膨張を続けるため、多くの場合、膨張した身体または増加した上昇速度によって装置が破壊されます。\n多くの場合、SCP-4526-JPは当該膨張能力を後述する上昇イベントの際に使用します。上昇イベントの詳細については補遺-1を参照してください。\nSCP-4526-JPには声帯がないにもかかわらず、発声を行い会話することが可能です。会話内容から、SCP-4526-JPは平均的な日本人と同程度の言語把握能力および情報処理能力を有すると推定されています。詳細は補遺-2のインタビュー記録を参照してください。\n補遺-1: 上昇イベント\nSCP-4526-JPは以下の条件を満たした際、上昇イベントを行います。\n\n満月である。\n雲がなく、月が十分に視認できる状態である。\n\n上昇イベントではSCP-4526-JPのうち、最も体格の大きい個体が対象となります。対象となるSCP-4526-JP(以下、対象)については、事前にSCP-4526-JP間での議論により決定しているようです。\n上昇イベントの際、対象は膨張を開始します。膨張により、対象の上昇が開始すると他の個体は対象へと賞賛や声援を送ります。その後も対象は膨張し続け、上昇し続けます。\n高度約2000〜3000mにおいて、対象の直径は30〜40m、上昇速度は約100m/sになります。しかしながら、SCP-4526-JPの弾性限界のためか、当該高度で対象は破裂・死亡します。対象の死亡をもって上昇イベントは終了し、次に条件が満たされるまでイベントは行われません。\n補遺-2: 初期収容\n「喋る亀が居る」という旨の通報が警察になされたことで、財団はSCP-4526-JPの存在を把握しました。その後、財団は継続的な観察を行うことで、当該実体が██山周辺で報告されていた未確認飛行実体と同様の実体であることを特定しました。\n当初、財団はSCP-4526-JPの膨張能力は上昇イベント時にのみ活性化するものと推測し、SCP-4526-JPの2個体のサイト-8102への輸送を試みました。しかしながら、輸送途中にSCP-4526-JPが膨張したことで、輸送トラック1台が破壊されました。\nその後、サイトでの収容は困難であると判断され、現地収容を行うことが決定されました。現在ではSCP-4526-JPとの交渉により、保護を条件にSCP-4526-JPに対する非侵襲的な試験を行うことが許可されています。\n以下は交渉後に行われた、SCP-4526-JPに対するインタビューです。\n\nインタビュー記録4526-JP-1\nインタビュアー: 澤田博士\n対象: SCP-4526-JP-5、初期収容時に確保した個体の1体。\n\n<ログ開始>\n澤田博士: SCP-4526-JP-5、気分はどうですか？\nSCP-4526-JP-5: ひどい目にあったけど、まあ悪くないよ。\n澤田博士: その節は申し訳ありません。\nSCP-4526-JP-5: ……なにか聞きたいことがあるんじゃないの。\n澤田博士: ええ、そうですね。では、なぜあなたたちは上昇イベント……満月へ向かって上昇をするのでしょうか？\nSCP-4526-JP-5: 月に行くためだよ。\n澤田博士: どうして月に？\nSCP-4526-JP-5: うーん、あなたは月が綺麗だと思う？\n澤田博士: ええ、まあ。\nSCP-4526-JP-5: 僕たち…",
-      "summary_basis_type": "description",
-      "tags": [
-        "euclid",
-        "jp",
-        "scp",
-        "動物",
-        "変容",
-        "月",
-        "爬虫類",
-        "生命",
-        "知性",
-        "種族"
-      ],
-      "rating": 15,
-      "vote_count": 29,
-      "revision_count": 1,
-      "comment_count": 1,
-      "content_hash": "sha256:784afc3555d31f18cba67ce7e23ead70693aa52afad6543ae59281b4a64ba041",
-      "has_text_content": true,
-      "text_content_length": 3584,
-      "first_seen_at_jst": "2026-11-23T10:37:50.010633+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470056907"
-    },
-    {
-      "wikidot_id": "1470056812",
-      "page_name": "scp-4051-jp",
-      "url": "https://scp-jp.wikidot.com/scp-4051-jp",
-      "edition": "jp_original",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "jp_tag"
-      ],
-      "source_branch": "JP",
-      "source_branch_basis": "jp_tag",
-      "genre": "SCP報告書",
-      "article_title": "SCP-4051-JP",
-      "subtitle": "SITE-81KK",
-      "authors": [
-        "p51"
-      ],
-      "original_title": null,
-      "original_url": null,
-      "original_authors": [],
-      "original_year": null,
-      "translation_year": null,
-      "translation_responsible": [],
-      "translators": [],
-      "created_at_utc": "2026-11-22T23:57:53.000Z",
-      "created_at_jst": "2026-11-23T08:57:53+09:00",
-      "created_by": "p51",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-4051-JPは対象世帯の住居に包装紙とリボンによって装飾された箱(以降、SCP-4051-JP-1と呼称)が出現する現象です。以下の条件を満たす場合に対象となることが確認されています。\n\n夫婦と児童1人以上の世帯\n児童の誕生日が12月25日\n児童の年齢は5歳以上、10歳以下\n近畿地方で生活している\n居住する建造物内に家庭用クリスマスツリーが存在する\n児童に関する問題1が生じている\n\nSCP-4051-JPは毎年12月25日の午前0時から1時の間に発生すると推測されています。期間中、対象世帯の居住する建造物内に設置された録画機器は原因不明の不具合により機能不全に陥り、録音機器には「ジングルベル」と「あわてんぼうのサンタクロース」をマッシュアップしたノイズ混じりの楽曲のみが記録されます。目視での観測を試みた場合、観測要員は開始時刻の10分前に強い眠気を報告し、その後5分以内に終了時刻まで継続する睡眠状態に陥ることが確認されています。\nSCP-4051-JP発生後、対象世帯において前述した問題の解消が確認されています。児童への検査で異常性が検出されなかったことから、これは児童の性格の変化に伴う自然な経過であり、SCP-4051-JPの影響によるものではないと見なされています。\nSCP-4051-JP-1は家庭用クリスマスツリーの付近に出現します。以下はSCP-4051-JP-1から回収された内容物の一覧です。各物品は出現経緯を除いて特筆すべき異常性を示しません。\n\n備長炭の消臭剤\n白樺の肩叩き棒\nジャガイモのソテー\n加熱調理済みの牛レバー\n\n巷説部門は、SCP-4051-JP-1の内容物についてクネヒト・ループレヒト、クランプス、より一般的にブラックサンタクロースとも呼称される、いわゆる\"悪い子供に罰を与えるサンタクロースの同伴者\"にまつわる伝承との関連性を指摘しています。\n発見: SCP-4051-JPは、SCP-2823-JPの収容権限がサイト-81KKへ移管後、SCP-2823-JPと類似するものの複数の相違点を有する異常存在の報告を切っ掛けに発見されました。研究・収容セクションはSCP-4051-JPについて、財団による発見以前から存在していたものの、類似の異常性を有するSCP-2823-JPの存在により発覚が遅れたとする説を支持しています。",
-      "summary_basis_type": "description",
-      "tags": [
-        "euclid",
-        "jp",
-        "scp",
-        "xmas2026",
-        "サイト-81kk",
-        "交換",
-        "人間型",
-        "夜行性",
-        "_イベント4"
-      ],
-      "rating": 41,
-      "vote_count": 41,
-      "revision_count": 3,
-      "comment_count": 1,
-      "content_hash": "sha256:04d33ed7ab8da4162088108dcc1ed6af123f27e801ce12f863bb7792eed30e32",
-      "has_text_content": true,
-      "text_content_length": 2833,
-      "first_seen_at_jst": "2026-11-23T10:37:50.010633+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470056812"
-    },
-    {
-      "wikidot_id": "1470054563",
-      "page_name": "scp-4463-jp",
-      "url": "https://scp-jp.wikidot.com/scp-4463-jp",
-      "edition": "jp_original",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "jp_tag"
-      ],
-      "source_branch": "JP",
-      "source_branch_basis": "jp_tag",
-      "genre": "SCP報告書",
-      "article_title": "SCP-4463-JP",
-      "subtitle": "あなたの耳の中にいるキモい虫 〜ダンゴムシの巻〜",
-      "authors": [
-        "terukami"
-      ],
-      "original_title": null,
-      "original_url": null,
-      "original_authors": [],
-      "original_year": null,
-      "translation_year": null,
-      "translation_responsible": [],
-      "translators": [],
-      "created_at_utc": "2026-11-22T12:35:21.000Z",
-      "created_at_jst": "2026-11-22T21:35:21+09:00",
-      "created_by": "terukami",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-4463-JPは異常に拡張された外耳道を有する日本人男性、戸間茂樹です。SCP-4463-JPの収容当時の年齢は21歳であり、出生や経歴に異常はありませんでした。SCP-4463-JPは耳の聞こえの悪さを訴えており、その治療を目的として耳鼻咽喉科を訪れた際に、診察を担当した医師によって異常性が発見されています。\nSCP-4463-JPの外耳道は頭蓋骨側に向かって異常に拡張されています。一般人の外耳道の長さが平均して約3cm程度であるのに対して、SCP-4463-JPの外耳道の長さは15mを超えています。マイクロスコープを用いた観察では鼓膜及びそれに相当する器官が確認されていないにも関わらず、SCP-4463-JPは非異常の人と同様に音を感知することが可能です。\nSCP-4463-JPの外耳道内には、不定期に耳垢が出現します。耳垢は非異常性の外耳道分泌物、老廃物、埃によって構成されています。特筆すべき点として、耳垢の内部には何らかの物品が存在しています。物品は耳垢の外見上のサイズを超過していることがあります。以下に、これまでに耳垢の内部より回収された物品のリストを掲載します。\n回収済み物品リスト4463-JP-1\n\n生きたダンゴムシ13匹\nゼムクリップ15個\n消しゴムのカス300g\nナノブロック2個\nシャーペンの芯7本\n用途不明のネジ1個\n錆びた一円玉36枚\n綿埃50g\n折り畳まれた家族写真1枚\n\n家族写真にはSCP-4463-JPとその両親が被写体として写っていましたが、SCP-4463-JPとその両親は該当の写真について「覚えがない」と証言しました。家族写真を含む、全ての耳垢内部から回収された物品の由来は不明であり、耳垢の発生機序も含めて現在も調査が行われています。\n\nFootnotes\n1. Armadillidium vulgare\n\nコウモリの巻\n\n耳\n\n？？の巻",
-      "summary_basis_type": "description",
-      "tags": [
-        "jp",
-        "safe",
-        "scp",
-        "xmas2026",
-        "人間型",
-        "削除通知",
-        "聴覚",
-        "_イベント2",
-        "_イベント3",
-        "_イベント4"
-      ],
-      "rating": -13,
-      "vote_count": 23,
-      "revision_count": 4,
-      "comment_count": 3,
-      "content_hash": "sha256:e53d2a9eeeb8fcab2450db3e6b2117cfc4da1a045bd7a071f4e6ade1a823f5f7",
-      "has_text_content": true,
-      "text_content_length": 1347,
-      "first_seen_at_jst": "2026-11-23T10:37:50.010633+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470054563"
-    },
-    {
-      "wikidot_id": "1470054356",
-      "page_name": "scp-3139-jp",
-      "url": "https://scp-jp.wikidot.com/scp-3139-jp",
-      "edition": "jp_original",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "jp_tag"
-      ],
-      "source_branch": "JP",
-      "source_branch_basis": "jp_tag",
-      "genre": "SCP報告書",
-      "article_title": "SCP-3139-JP",
-      "subtitle": "冷めない死体",
-      "authors": [
-        "Akinagatuka"
-      ],
-      "original_title": null,
-      "original_url": null,
-      "original_authors": [],
-      "original_year": null,
-      "translation_year": null,
-      "translation_responsible": [],
-      "translators": [],
-      "created_at_utc": "2026-11-22T11:16:01.000Z",
-      "created_at_jst": "2026-11-22T20:16:01+09:00",
-      "created_by": "Akinagatuka",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-3139-JPは、抱き合い丸くなった体勢をとっている男女の半裸遺体です(以降、男性遺体をSCP-3139-JP-A、女性遺体をSCP-3139-JP-Bと呼称)。\nDNA鑑定により、2体は後述の遭難事故における遭難者・小森敦 氏と小森奈津子 氏であることが特定されています(詳細は発見経緯を参照)。死因は凍死とされ、死亡時期は発見から数日前と推定されています。体温上昇による組織の熱損傷を除いて、収容から現在に至るまで死後変化や腐敗の兆候は確認されません。\nSCP-3139-JPは生命活動を停止していますが、自律的に熱放射を行います。周囲の環境気温に応じて両者の体温は変動し、気温が28℃未満の場合、SCP-3139-JPの体温は急激に上昇します。寒冷環境1においては、体温が最高46℃まで達することが確認されています。この発熱により氷点下においても周囲の雪や氷は融解し、SCP-3139-JPの周辺には直径約2ｍほど温暖な微気候が形成されます。気温が28℃以上の場合、SCP-3139-JPの体温は人間の正常平熱である36.6℃を維持します。\nSCP-3139-JP-AとSCP-3139-JP-Bが交差させる腕と胸部の間には、成人1名が収まる程度の空間が存在します。\nSCP-3139-JP内部に侵入した人間(以下、被験者)は、平均12秒以内に強制的な睡眠状態へ移行します。この状態は外部からの刺激によって解除されず、SCP-3139-JPから引き離された場合に限り、約10～15分後に自然覚醒します。\nまた、SCP-3139-JP内に被験者が入っている状態において、極めて広範囲におよぶ「認識優先度改変」が発生します。周囲に存在する知的生物2は、SCP-3139-JPの存在を知覚できなくなり、代わりにSCP-3139-JP内にいる被験者のみを優先して認識・感知するようになります。この知覚効果は、視覚・嗅覚・聴覚などの感覚器官に依存しません。不透明な防寒シートをSCP-3139-JPに覆い被せて内部の情報を遮断し、被験者の有無を確認する実験が行われました。結果、内部に被験者が存在した場合、外部からはその存在が知覚できることが確認されています。\n発見経緯: SCP-3139-JPは、19██/2/██、████県████山にて発生した「小森一家遭難事故」の捜索段階において民間捜索隊に潜入していた財団のエージェント・山本により発見されました。\n小森一家(夫:敦 氏、妻:奈津子 氏、長女:愛子 氏・当時11歳)は、冬山登山中に激しい悪天候に見舞われて消息を絶ちました。消息を絶つ1時間前、小森敦 氏本人からの通報により、エージェント・山本を含めた民間捜索隊が小森一家を捜索。その2日後、標高1800ｍ地点の雪洞内部にて、抱き合った状態で発熱しているSCP-3139-JP(小森夫妻の遺体)が発見されました。発見当時、現場の気温は－12℃であったものの、SCP-3139-JPの表面温度は45.8℃に達しており、周囲約2ｍの雪はすり鉢状に融解していました。\nSCP-3139-JPの回収・収容後、民間捜索隊の隊員5名には記憶処理が実施され、カバーストーリー「行方不明者発見」が適応されました。\n\n+ 補遺:「小森一家遭難事故」の調査記録および追跡調査\n\n- 補遺を閉じる\n\nSCP-3139-JP発見時、発見地点の雪洞内にて長女・小森愛子 氏の姿は確認されませんでした。\nSCP-3139-JP回収後、財団はエージェント・山本を含めた財団職員45名で愛子 氏の捜索を開始しましたが、発見には至りませんでした。\n捜索開始から3日後、財団は行方不明者捜索に従事した経験を持つ隊員を選別し、機動部隊や-28(\"マタギ\")を編成・派遣しました。その後、SCP-3139-JP発見現場から直線距離で約1.4㎞離れた斜面の下部において、野生のツキノワグマの冬眠用巣穴を発見。直後、巣穴にて冬眠中であったツキノワグマが近接していた部隊員に対して敵対行動を開始しました。これを受け、機動部隊は即座に迎撃を実施し、標準装備の火器による射撃によりツキノワグマは射殺されました。その後、巣穴付近に子供用スノーブーツ(片足)を発見。機動部隊は巣穴内部に愛子 氏がいる可能性があるとして、捜索を行い…",
-      "summary_basis_type": "description",
-      "tags": [
-        "jp",
-        "safu",
-        "scp",
-        "人間型",
-        "削除通知",
-        "死体"
-      ],
-      "rating": -13,
-      "vote_count": 17,
-      "revision_count": 6,
-      "comment_count": 4,
-      "content_hash": "sha256:90e94fadc979e57c34d7b3046b4b24f5d5f5d394bfd08a896e86d4d1504d5d6f",
-      "has_text_content": true,
-      "text_content_length": 2688,
-      "first_seen_at_jst": "2026-11-23T10:37:50.010633+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470054356"
-    },
-    {
-      "wikidot_id": "1470053973",
-      "page_name": "breaddddd-art-3",
-      "url": "https://scp-jp.wikidot.com/breaddddd-art-3",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "CN",
-      "source_branch_basis": "original_url",
-      "genre": "アートワーク",
-      "article_title": "ブレッド君の雑貨の山 feat.魔法少女",
-      "subtitle": null,
-      "authors": [],
-      "original_title": "面包菌的杂货堆 feat.魔法少女",
-      "original_url": "https://scp-wiki-cn.wikidot.com/breaddddd-art-3",
-      "original_authors": [
-        "breaddddd"
-      ],
-      "original_year": "2020",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "dhueguang"
-      ],
-      "translators": [
-        "dhueguang"
-      ],
-      "created_at_utc": "2026-11-22T09:26:16.000Z",
-      "created_at_jst": "2026-11-22T18:26:16+09:00",
-      "created_by": "dhueguang",
-      "content_warnings": [],
-      "summary_basis": "ポスター\n\n◢押したら開くよ\n\nこちらには記事の挿絵以外のポスターを収録しています。前に作ったものだから、技術力がちょっと……\n\njQuery(function(){\njQuery('#gallery-box-626085 a.with-lb').lightBox();\n});\n//]]>\n\n図1: 自由の物語\n図2: SCP-CN-424\n図3: SCP-4005\n図4: SCP-1986\n\n表紙絵\n\n◢押したら開くよ\n\n光栄なことに、コンテストやイベントで何度か表紙絵を制作しました。\n\njQuery(function(){\njQuery('#gallery-box-562268 a.with-lb').lightBox();\n});\n//]]>\n\n図1: 怪談コンテストの表紙絵、描かれているのはLanota.aic。\n図2: 沈黙ショートコンテストの表紙絵、短い猫は長い猫に勝る。短っ！\n図3: プロジェクト相互執筆キャンペーン第2期-グループキッチンの表紙絵……トップページに掲載されていないから、表紙絵というよりも宣伝絵が近い。自分は左側のDOWNの子を担当し、右側のUPの子はodeoが描きました。\n図4: GoIフォーマットコンテストのバナー絵。実は文字無しの予告版があったのだが、文字無しは不評でした。\n図5～6: 2025エイプリルフールコンテストの表紙絵、黄金トイレアザラシ、一体なんの名手なんだ！\n図7: 部門破壊コンテストの表紙絵。kc1はブルース・リーが板を蹴る絵をお望みでした。\n図8: 謎解き家具店プロジェクトのバナー絵。実はこの椅子とソファはどれも著名な工業デザイン作品なんです！\n\n魔法少女\n\n_\n\n◢押したら開くよ- 閉じる\n\nここには友たちのために描いた、色んな要素が詰まった魔法少女たちを収録しています。\nまっこと不思議なことに、全て下色です。\n承諾したらこちらから↓\n\n_\n\n+ 魔法少女レイク- 閉じる\n\n魔法少女レイクLake\nキャラ考案はLyrics Linn。最初の要望は巨大なステッキと物理的に人を叩く攻撃で、他の要素は自分でやりました。\n\n3枚のイチョウの葉でできたステッキを手にしているが、実際には人を叩くのに用いる\n身体には多数のイチョウの葉の飾り。全て小型奇跡術爆弾だ\nガンダルフ2風のアクセント\n現地の樹木の能力も使えて、それで更にたくさんの爆弾を生み出せるかも？\n\n- hide block\n\n_\n\n+ 魔法少女レイン- 閉じる\n\n魔法少女レインRain\nキャラ原案はLyrics Linnのオリジナル人事リズム・リン。要望は投擲型武器と呪符。イメージは先のキャラからそのまま持ってきて、他の要素は自分がやりました。\n\n呪符と短剣を使って戦う音楽系\n呪符は全て楽譜で、指揮棒を操作して動かせる\n短剣は自動追尾型の投擲武器、音符呪剣3的なやつ\n奥の手は楽曲による都市の輪郭の具現化\n\n- hide block\n\n_\n\n+ 魔法少女マイクロビオティクス- 閉じる\n\n魔法少女マイクロビオティクスMicrobiotics\nキャラ考案はAgent Phage。要望は鎌とバックラー。ファージ本人の好み（ソウルイーター、ケムリクサ、ID:INVADED イド:インヴェイデッド）を考慮してデザインしました\n\nメインウェポンは左手の腕時計。起動すると小型バックラーを形成し、短針と長針が分離して巨大な鎌となる\nつまりは時間系武器で、打撃攻撃をすると一定時間の継続ダメージが残り、一時的な時止めも可能\n全体的にはケムリクサの配色\n名探偵で、常に人死にの最前線で活動している。魔法少女に不幸な戦死あればこの推理をお目に掛かれる\n\n- hide block\n\n_\n\n+ 魔法少女ドーン- 閉じる\n\n魔法少女ドーンDawn\nキャラ原案はAgent…",
-      "summary_basis_type": "description",
-      "tags": [
-        "cn",
-        "アートワーク",
-        "画像差し止め"
-      ],
-      "rating": 11,
-      "vote_count": 11,
-      "revision_count": 2,
-      "comment_count": 1,
-      "content_hash": "sha256:1c4d52036e011e5020e235a014429d0fca623e792f69df9d0b6aa5f016f32c19",
-      "has_text_content": true,
-      "text_content_length": 35259,
-      "first_seen_at_jst": "2026-11-23T10:37:50.010633+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470053973"
-    },
-    {
-      "wikidot_id": "1470051986",
-      "page_name": "826k-3",
-      "url": "https://scp-jp.wikidot.com/826k-3",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "KO",
-      "source_branch_basis": "original_url",
-      "genre": "Tale",
-      "article_title": "アノマリー損失記録/826K-3",
-      "subtitle": null,
-      "authors": [],
-      "original_title": "변칙개체 손실 기록/826K-3",
-      "original_url": "https://scpko.wikidot.com/826k-3",
-      "original_authors": [
-        "trianglebacteria"
-      ],
-      "original_year": "2021",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "walksoldi"
-      ],
-      "translators": [
-        "walksoldi"
-      ],
-      "created_at_utc": "2026-11-22T05:42:53.000Z",
-      "created_at_jst": "2026-11-22T14:42:53+09:00",
-      "created_by": "walksoldi",
-      "content_warnings": [],
-      "summary_basis": "변칙개체 손실 기록/826K-3 / アノマリー損失記録/826K-3\n\nアノマリー損失記録/826K-3\n\n日付: 2021年05月10日\n対象: SCP-826-KO-A\n関連事案: CI/████\n関係者: パク・ソンファン研究員、キム・ピョンイル研究員、D-50172\n\n2021/05/06、事案CI/████発生。当時、関係者らは実験室にて、D-50172の体内にいるSCP-826-KO-Aの状態を確認していた。避難を終える前にサイトが崩壊したため、当該職員らは実験室に閉じ込められていた。この時点で残っていた食料は、水8L程度と、キム・ピョンイル研究員が個人的に所持していた間食3つのみであった。\n2021/05/07~2021/05/10、近隣の韓国地域司令部の人員が、SCP-███-KOの脱走への対応と偽情報工作に集中する。このため、サイト職員の救出作業は二の次となった。\n2021/05/10、パク・ソンファン研究員がキム・ピョンイル研究員に対して、D-50172の体内にいるSCP-826-KO-Aを摂食することを提案する。パク・ソンファン研究員は、帝王切開によってSCP-826-KO-A個体を取り出した後に、自身が所有するライターで炙れば摂食が可能になると主張した。これは、パク・ソンファン研究員とキム・ピョンイル研究員の知識1ならびに実験室の設備を考慮すれば、決して不可能な主張ではなかった。\nしばらく論争が続いた末に、この主張は関係者全員に受け入れられた。手術はパク・ソンファン研究員の主導で成功裏に完遂し、当該SCP-826-KO-A個体については、キム・ピョンイル研究員が手術器具を用いて下処理を行った。その後、関係者らは個体を摂食した。\n2021/05/11、SCP-███-KOが確保され、サイト-██Kへと移送される。地域司令部の人員がサイトの残骸処理と職員の救出に集中した。\n2021/05/13、残骸処理の過程で関係者全員が救出される。パク・ソンファン研究員、キム・ピョンイル研究員の両名は3日以内に回復し、D-50172は2週間後に回復した。回復後、パク・ソンファン研究員がサイト管理官にSCP-826-KO-A個体の損失を報告した。\n2021/05/20、当該事案に対する懲戒案が決定される。故意にアノマリーを処分したとはいえ、損失発生時の状況が緊急を要していた点、SCP-826-KO-A個体が多数存在しているために損失の影響は軽微である点を踏まえ、懲戒は謹慎処分に留まった。\n\n<以上>\n\nFootnotes\n1. パク・ソンファン研究員は産婦人科医であり、キム・ピョンイル研究員は生物学者である。",
-      "summary_basis_type": "opening",
-      "tags": [
-        "ko",
-        "tale"
-      ],
-      "rating": 9,
-      "vote_count": 11,
-      "revision_count": 1,
-      "comment_count": 1,
-      "content_hash": "sha256:9c005cb8aa0dea15aca309607715f04c71692dab88754de5b3419fa3dce7c8f3",
-      "has_text_content": true,
-      "text_content_length": 1330,
-      "first_seen_at_jst": "2026-11-23T10:37:50.010633+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470051986"
-    },
-    {
-      "wikidot_id": "1470051952",
-      "page_name": "scp-826-ko",
-      "url": "https://scp-jp.wikidot.com/scp-826-ko",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "KO",
-      "source_branch_basis": "original_url",
-      "genre": "SCP報告書",
-      "article_title": "SCP-826-KO",
-      "subtitle": "Homo sapiens",
-      "authors": [],
-      "original_title": "SCP-826-KO - //Homo sapiens//",
-      "original_url": "https://scpko.wikidot.com/scp-826-ko",
-      "original_authors": [
-        "trianglebacteria"
-      ],
-      "original_year": "2020",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "walksoldi"
-      ],
-      "translators": [
-        "walksoldi"
-      ],
-      "created_at_utc": "2026-11-22T05:39:42.000Z",
-      "created_at_jst": "2026-11-22T14:39:42+09:00",
-      "created_by": "walksoldi",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-826-KOはホモ・サピエンス (Homo sapiens) の特定の対立遺伝子と、その遺伝子を有する個体の総称です。この遺伝子は複対立遺伝1によって決定される特定の表現型2に関与します。この遺伝子をSCP-826-KO-a、SCP-826-KO-bと呼称し、SCP-826-KO-aの表現型が現れた個体をSCP-826-KO-A、SCP-826-KO-aもしくはSCP-826-KO-bを保有していながらもSCP-826-KO-aの表現型が現れない個体をSCP-826-KO-Bと呼称します。\n野生型遺伝子、SCP-826-KO-a、SCP-826-KO-bは互いに優劣関係を持っています。野生型遺伝子はSCP-826-KO-aに対して優勢であり、SCP-826-KO-aはSCP-826-KO-bに対して優勢です。表現型の代わりに遺伝子型を表記する際は、非異常な野生型遺伝子をwと呼称して、SCP-826-KO-wa、もしくは便宜上-waのように表記します。\nSCP-826-KO-Bは、SCP-826-KO-a、-bを保有していることを除けば非異常な人間と完全に同一です。一方で、SCP-826-KO-A個体は外見上/解剖学的に魚類に属し、人間の特徴を示しません。SCP-826-KO-Aは軟骨魚類であり、卵胎生3によって生殖します。成体の体長は1 m前後です。高度な知能を持つ兆候は見られず、多様なテストの結果、知能は一般的な魚よりもやや高い程度に留まることが示されました。成分分析では有毒物質は発見されておらず、摂食しても問題は無いと見られています。\nSCP-826-KO-Bは勿論、SCP-826-KO-Aもまた現生人類と遺伝子がほぼ完全に一致するため、人間との交配が可能です。交配を介して誕生したSCP-826-KO-A、-Bもまた生殖能力を備えており、それゆえにSCP-826-KO-Aは分類上ホモ・サピエンスに属します。交配に関して特筆すべきは、SCP-826-KO-AがSCP-826-KO-Bを妊娠するケースと、SCP-826-KO-BがSCP-826-KO-Aを妊娠するケースです。\nSCP-826-KO-AがSCP-826-KO-Bを妊娠するケースは、一般的に-ab個体同士での交配時に生じます。実験により、SCP-826-KO-AにSCP-826-KO-Bもしくは野生型ヒトの生殖細胞を注入した場合にも生じることが確認されています。\nSCP-826-KO-AがSCP-826-KO-Bを妊娠した場合、当該個体は18週間後に卵を体外に出し、自身の縄張りに付着させます。その後22週間にわたって胎児に栄養を供給し、約25%のケースで胎児は無事に成長を終えます。成長が完了すると、SCP-826-KO-A個体は胎児を自身の縄張りから切り離し、卵のまま陸地に引き上げます。30分以内に適切な措置が講じられれば、胎児は生存することができます。この事例は財団による収容以降██回観測されており、このようにして誕生したSCP-826-KO-B個体についても、健康や発育上の大きな問題は無いことが判明しています。\nSCP-826-KO-BがSCP-826-KO-Aを妊娠するケースは、一般的にSCP-826-KO-B個体同士での交配時に生じます。実験により、SCP-826-KO-BにSCP-826-KO-Aの生殖細胞を注入した場合にも生じることが確認されています。\nSCP-826-KO-BがSCP-826-KO-Aを妊娠した場合、SCP-826-KO-A個体は妊娠期間中に約30 cmまで成長可能であり、成長2か月目には超音波写真を通して人間の胎児と明確に区別できるようになります。SCP-826-KO-B個体の腹部は、外見上では人間の胎児を妊娠しているものと見分けがつきません。90％のケースにおいて、SCP-826-KO-A個体は正常に成長し、出産もまた正常に行われます。誕生した直後のSCP-826-KO-Aは活発な活動を見せることもあります。\nSCP-826-KOの起源は不確かではあるものの、遺骨のDNA鑑定により、少なくとも18世紀以前から存在していたものと見られています。また、各国に伝わる説話において、SCP-826-KOを暗示する描写が存在することが…",
-      "summary_basis_type": "description",
-      "tags": [
-        "2020-08コンテスト",
-        "euclid",
-        "ko",
-        "scp",
-        "人間型",
-        "生殖",
-        "軟骨魚類",
-        "遺伝子",
-        "魚類"
-      ],
-      "rating": 10,
-      "vote_count": 12,
-      "revision_count": 4,
-      "comment_count": 1,
-      "content_hash": "sha256:c86afcf4e945b5d1de70fb0d21361cd36ea8570516d4997ca1b93d1ff8365110",
-      "has_text_content": true,
-      "text_content_length": 3323,
-      "first_seen_at_jst": "2026-11-23T10:37:50.010633+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470051952"
     }
   ]
 }
