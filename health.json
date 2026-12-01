@@ -2,41 +2,41 @@
   "schema_version": 1,
   "status": "degraded",
   "hotfix_version": "5.1.2",
-  "generated_at_utc": "2026-11-30T02:40:52.253807+00:00",
-  "generated_at_jst": "2026-11-30T11:40:52.253807+09:00",
-  "generated_date_jst": "2026-11-30",
-  "run_id": "46342357083",
+  "generated_at_utc": "2026-12-01T09:54:15.748636+00:00",
+  "generated_at_jst": "2026-12-01T18:54:15.748636+09:00",
+  "generated_date_jst": "2026-12-01",
+  "run_id": "46621150727",
   "repository": "iniwa/scp-jp-crom-probe",
   "mode": "incremental",
   "state_source": "previous_state",
   "query": {
     "endpoint": "https://apiv2.crom.avn.sh/graphql",
-    "since_utc": "2026-10-31T02:40:52.253807+00:00",
-    "since_jst": "2026-10-31T11:40:52.253807+09:00",
+    "since_utc": "2026-11-01T09:54:15.748636+00:00",
+    "since_jst": "2026-11-01T18:54:15.748636+09:00",
     "window_days": 30,
     "notification_retention_hours": 168,
     "snapshot_retention_days": 37,
     "truncated": false
   },
   "counts": {
-    "raw_recent_pages": 308,
-    "content_candidates": 158,
-    "details_confirmed": 153,
+    "raw_recent_pages": 312,
+    "content_candidates": 157,
+    "details_confirmed": 151,
     "details_fetched": 19,
-    "details_reused": 139,
+    "details_reused": 138,
     "detail_fetch_failures": 0,
     "classification_pending": 0,
-    "text_pending": 5,
-    "jp_originals": 41,
-    "translations": 112,
-    "new_this_run": 8,
-    "new_jp_originals": 1,
+    "text_pending": 6,
+    "jp_originals": 37,
+    "translations": 114,
+    "new_this_run": 9,
+    "new_jp_originals": 2,
     "new_translations": 7,
-    "notification_candidates": 53,
-    "pending": 5,
+    "notification_candidates": 62,
+    "pending": 6,
     "rejected": {
-      "not_monitored_content": 147,
-      "excluded_tag": 3
+      "not_monitored_content": 153,
+      "excluded_tag": 2
     }
   },
   "rate_limit": {
@@ -46,6 +46,11 @@
     "request_count": 23
   },
   "pending_pages": [
+    {
+      "page_name": "art:pinks-eyes",
+      "url": "https://scp-jp.wikidot.com/art:pinks-eyes",
+      "reason": "text_content_not_ready"
+    },
     {
       "page_name": "art:enoch",
       "url": "https://scp-jp.wikidot.com/art:enoch",
@@ -73,6 +78,6 @@
     }
   ],
   "warnings": [
-    "5 page(s) are pending and were not marked as seen; they will be retried."
+    "6 page(s) are pending and were not marked as seen; they will be retried."
   ]
 }

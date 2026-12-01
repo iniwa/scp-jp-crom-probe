@@ -1,19 +1,518 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-30T02:40:52.253807+00:00",
-  "generated_at_jst": "2026-11-30T11:40:52.253807+09:00",
+  "generated_at_utc": "2026-12-01T09:54:15.748636+00:00",
+  "generated_at_jst": "2026-12-01T18:54:15.748636+09:00",
   "retention_hours": 168,
   "new_this_run_ids": [
-    "1470126612",
-    "1470127529",
-    "1470127540",
-    "1470127552",
-    "1470127728",
-    "1470127890",
-    "1470128005",
-    "1470128153"
+    "1470141093",
+    "1470141114",
+    "1470141323",
+    "1470141466",
+    "1470141529",
+    "1470141533",
+    "1470142617",
+    "1470150209",
+    "1470151325"
   ],
   "articles": [
+    {
+      "wikidot_id": "1470151325",
+      "page_name": "scp-4559-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4559-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-4559-JP",
+      "subtitle": "無限恐怖症：虚無への反逆",
+      "authors": [
+        "pine_soda_chocomint"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-01T04:32:41.000Z",
+      "created_at_jst": "2026-12-01T13:32:41+09:00",
+      "created_by": "pine_soda_chocomint",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-4559-JPは、一定以上の演算性能を有するコンピュータ上で実行された際、通常の理論値を大幅に下回る時間で処理を完了する異常なアルゴリズム実行現象です。\n異常性は、ソートアルゴリズムの一種である「Bogosort（以下、ボゴソート）」を実行した場合にのみ確認されています。\nボゴソートは、入力された配列が整列されているかを確認し、未整列であった場合はすべての配列をランダムに並べ替えるという処理を繰り返すアルゴリズムです。その性質上、配列の要素数が増加するにつれて整列が完了するまでの期待試行回数は階乗関数的に増大します。以上のことから、ボゴソートは「非実用的」なソートの代表例としてよく名前が挙げられます。\nしかし、SCP-4559-JPの影響下にあるとされるコンピュータにおいては、通常の確率論的予測から著しく逸脱した頻度で整列済みの配列が生成されます。この現象は演算性能の向上に伴って顕著となり、通常では実用的な時間内での処理が困難とされる大規模な配列についても、比較的短時間で整列が完了します。\nなお、現時点で本異常性が発生する具体的な機序は解明されていません。補遺を参照。",
+      "summary_basis_type": "description",
+      "tags": [
+        "jp",
+        "keter",
+        "scp",
+        "削除通知",
+        "未収容",
+        "確率"
+      ],
+      "rating": -10,
+      "vote_count": 10,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:91c0749e499f7b9225a47f9ff68a2217fc0f3dd6ae4255d9fbe3b15985ca4876",
+      "has_text_content": true,
+      "text_content_length": 2913,
+      "first_seen_at_jst": "2026-12-01T18:54:15.748636+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470151325"
+    },
+    {
+      "wikidot_id": "1470150209",
+      "page_name": "art:gameboy-vol-1",
+      "url": "https://scp-jp.wikidot.com/art:gameboy-vol-1",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "ゲームボーイ [Vol. 1]",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "Gameboy [Vol. 1]",
+      "original_url": "https://scp-wiki.wikidot.com/art:gameboy-vol-1",
+      "original_authors": [
+        "GinAndVodkaBreakfast"
+      ],
+      "original_year": "2024",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-12-01T04:10:59.000Z",
+      "created_at_jst": "2026-12-01T13:10:59+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "SCP-007",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アートワーク"
+      ],
+      "rating": 7,
+      "vote_count": 7,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:8046dabe45bc6c2c7753e47fa47cc68f6ad6000b7414dc965a96b5b8b718ae13",
+      "has_text_content": true,
+      "text_content_length": 212,
+      "first_seen_at_jst": "2026-12-01T18:54:15.748636+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470150209"
+    },
+    {
+      "wikidot_id": "1470142617",
+      "page_name": "scp-7489",
+      "url": "https://scp-jp.wikidot.com/scp-7489",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "SCP報告書",
+      "article_title": "SCP-7489",
+      "subtitle": "ACE記録管理ガイドラインに準拠するための文書改訂",
+      "authors": [],
+      "original_title": "SCP-7489 - Document Updated to Follow ACE Archival Guidelines",
+      "original_url": "https://scp-wiki.wikidot.com/scp-7489",
+      "original_authors": [
+        "Mew-ltiverse",
+        "RuraScarlet"
+      ],
+      "original_year": "2023",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "AyuMashi"
+      ],
+      "translators": [
+        "AyuMashi"
+      ],
+      "created_at_utc": "2026-12-01T00:04:49.000Z",
+      "created_at_jst": "2026-12-01T09:04:49+09:00",
+      "created_by": "AyuMashi",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-7489は、テレンスT・ジョヴィアルJ・ハッチャーと特定された10歳の子供です。赤い巻き毛と青い目をしています。身体に負傷のある人間、または人間と共通する特徴を有するあらゆる生物と皮膚同士が接触すると、当該生物の身体に存在するあらゆる傷が治癒し、その代わりにSCP-7489がそれらの傷を負います。\n発見: SCP-7489は、エージェント・バックによって財団の管理下に置かれました。バックが以前の任務で負った傷をSCP-7489が誤って引き受けた結果、SCP-7489は重篤な状態に陥っていました。TJと呼ばれるこの対象は10歳であり、アメリカ合衆国テネシー州コスビーの農村部にある農場で暮らしていたため、それまで正規の学校教育を受けた経験がありませんでした。エージェント・バックは以前この町に住んでおり、親族の集まりに出席するために訪れていた際、SCP-7489と遭遇しました。このときバックが異常性を発動させました。\n\nインタビュー記録\n\n日付: 1995年12月10日\nインタビュアー: テレサ・ミルナ博士（心理学博士）\nインタビュー対象: TJ・ハッチャー（SCP-7489）\n立会人: エージェント・バック（監督代理）\n\nミルナ博士: こんにちは、SCP-7489。\nSCP-7489: ……。\nミルナ博士: お名前は？\nSCP-7489: TJ。\nミルナ博士: TJね。はじめまして。私はミルナ博士。これからいくつか質問をするわね。いいかな？\nSCP-7489: （うなずく）\nミルナ博士: よし。まずは簡単なところから始めましょう。あなた自身について教えてくれる？ 私のほうを見ても大丈夫よ。怖がらなくていいからね。\nSCP-7489: ……それって質問なの？\nミルナ博士: もちろんよ。私が何かを知りたいと思ったら、あなたがそれについて教えてくれる。それが質問よ。\nSCP-7489: ミッキーがね、僕に何か聞くときは、JJもクレアもみんな「ちゃんとした」質問をするようにって言ってたよ。\nミルナ博士: あら、ミッキーっていうのはエージェント・バックのこと？\nSCP-7489: エージェント・バックなんて僕知らないよ。\nミルナ博士: 背が高くて、あなたにちょっと似ていて、いつも白いスーツを着ている人。白い帽子もかぶっているでしょう？\nSCP-7489: ああ！ うん。うんうん。ミッキーは宇宙牛を相手にするカウボーイなんだよ。だから銃を二丁持ってるの。\nミルナ博士: 宇宙牛？\nSCP-7489: 今、お絵描きしたい。紙、ある？ ミルナ博士？\nミルナ博士: この紙の裏に描いていいわよ。ごめんなさいね、クレヨンじゃなくてペンしかないの。\nSCP-7489: 大丈夫。何かを描けるものなら、何でも好きだよ。\nミルナ博士: ……傷の具合はどう？\nSCP-7489: 傷？\nミルナ博士: 出血しているところよ。その……お腹の。\nSCP-7489: 痛いよ。外側が。お腹が痛いわけじゃないよ。\nミルナ博士はこの時点で、SCP-7489には自身の異常性によって負った傷を治癒する、別個の異常な治癒能力が備わっていないと記録している。この所見は、医療部門の調査結果とも一致する。\nSCP-7489: でも、ミッキーは痛くなくなったよ。前に鳥さんに触ったことがあってね、そのとき腕をひねっちゃったけど、鳥さんは飛んでいけたんだ。それから猫ちゃんにも触って、そしたらここに傷あとができたけどね、あれも消えたよ。それにね、うちの牛のココも……。\nミルナ博士: ほとんどの子どもには、そんなことはできないって知っている？\nSCP-7489: JJとクレアにはできないと思う。他の子どものことはあんまり知らないんだ。隣の家の子なら、ときどき見かけるよ。でも、知らない人に家族のことを話しちゃいけないんだ。\nミルナ博士: 私は知らない人じゃないの？\nSCP-7489: 僕は博士の名前を知ってる。博士も僕の名前を知ってる。だから知らない人じゃないよ。JJが、名前は大事なんだって言ってた。\nミルナ博士: JJのことを教えてくれる？ あなたの……きょうだいよね？ いっそのこと、ご家族全員について聞かせてくれるかしら。どんなお話でもいいわよ。\nSCP-7489: うーん……。えっとね、パ…",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "euclid",
+        "remixcon2023",
+        "scp",
+        "人間型",
+        "医療",
+        "変容",
+        "批評者スポットライト",
+        "挿絵添付",
+        "生命",
+        "知性",
+        "crom:series-8"
+      ],
+      "rating": 4,
+      "vote_count": 4,
+      "revision_count": 5,
+      "comment_count": 2,
+      "content_hash": "sha256:d559e10804829cd0020d477a019cafd289e78ee6df936880cd21ac51780a9bf8",
+      "has_text_content": true,
+      "text_content_length": 17055,
+      "first_seen_at_jst": "2026-12-01T18:54:15.748636+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470142617"
+    },
+    {
+      "wikidot_id": "1470141533",
+      "page_name": "scp-5081",
+      "url": "https://scp-jp.wikidot.com/scp-5081",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "SCP報告書",
+      "article_title": "SCP-5081",
+      "subtitle": "Snacko™のおいしい食品",
+      "authors": [],
+      "original_title": "Snacko™ Brand Delectable Edibles",
+      "original_url": "https://scp-wiki.wikidot.com/scp-5081",
+      "original_authors": [
+        "Attila the Pun",
+        "LifeBot"
+      ],
+      "original_year": "2020",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Tetsu1"
+      ],
+      "translators": [
+        "Tetsu1"
+      ],
+      "created_at_utc": "2026-11-30T15:28:54.000Z",
+      "created_at_jst": "2026-12-01T00:28:54+09:00",
+      "created_by": "Tetsu1",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-5081はアメリカ合衆国本土内で流通しているスナック食品 - 主にキャンディー - のブランドです。パッケージの情報によると、SCP-5081は\"Snacko™ Foods LLC\"[原文ママ]で製造され、イリノイ州ニューマを拠点に流通しているとされていますが、当該企業、商標、自治体の記録は存在しません。SCP-5081にパッケージされているウェブドメイン名は未登録であり、フリーダイヤル番号はサスカチュワン州のコインランドリーが使用しています。Snacko™は創業者ジェラルド・スナッコ™がダンウィッチ通りに初めて小さなお菓子屋さんを開いた町、イリノイ州ニューマで完全に存在、運営されていることを誇りに思っています。創業以来、私たちは「その一口で、世界をもう少し甘く」という彼のビジョンを実現するためにたゆまぬ努力を続けてきました！\nSCP-5081のパッケージのデザインには、周辺視野で見た際に閲覧者の注意を引くような認識災害が含まれています。2019年12月16日時点で、SCP-5081は4種類が記録されています。\n\n#\n商品名\n説明\n分析\n\n5081-A\nファジーチョコレートグロバーナッツ\nアーモンド入りのチョコレートファッジボール\n一部のサンプルの表面に奇跡術的アイコンが刻印されているのが発見された。これらのシンボルの機能は現状不明。\n\n5081-B\nチェリー味キャンディーフィズルボム\n中に液体の入った柔らかなチェリー味のキャンディー\n試験を行ったサンプルの1.6%に火薬の痕跡が含まれていた。汚染されていた実例は「少し焦げた」味がすると説明された。\n\n5081-C\nクランチーシーソルトキャラメルワンダーバー\nキャラメルと砕いたプレッツェルをチョコレートでコーティングしたバー\n極度の高温や低温に曝されても実例は20.1°Cの温度を維持する。\n\n5081-D\nゼスティハバネロポテトクリスプ\nハバネロ味のポテトチップス\n「人工香料不使用」と虚偽の宣伝がされている。このハバネロ味は [裁判所命令により企業秘密を削除]\n\nSCP-5081を50グラム以上摂取した人物はSCP-5081-1実例となります。SCP-5081-1実例はSCP-5081のみからなる食事を追求しようとし、必要となった場合のみその他の形態の栄養を頼り、SCP-5081を長期間接種できなくなると強い苦痛を感じるようになります。この食事によって予想されるような衰弱症状は現れないものの、対象の体内化学は大きく影響を受けているようです。ある実例の骨格構造は、発見時完全に結晶化した砂糖で構成されており、別の実例の皮膚はポテトチップスに類似した構造をしていました。SCP-5081-1にこの振る舞いについて質問しても、一貫した回答が得られることは稀です。Snacko™のお客様の中には大変わが社の商品を気に入ってくださり、日常の一部に取り入れてくださる方もいらっしゃいます。多大なるご支援、永久に感謝いたします！",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "euclid",
+        "explained",
+        "exquisite-corpse2020",
+        "scp",
+        "メタ",
+        "共著",
+        "精神影響",
+        "認識災害",
+        "食物",
+        "crom:series-6"
+      ],
+      "rating": 9,
+      "vote_count": 9,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:232c057a786f97744c6216f217d3710bcd71e324c5825c1cf1370d6c0d39da08",
+      "has_text_content": true,
+      "text_content_length": 2883,
+      "first_seen_at_jst": "2026-12-01T18:54:15.748636+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470141533"
+    },
+    {
+      "wikidot_id": "1470141529",
+      "page_name": "art:scp-1273-jp-artwork",
+      "url": "https://scp-jp.wikidot.com/art:scp-1273-jp-artwork",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "tag",
+      "genre": "アートワーク",
+      "article_title": "SCP-1273-JPのアートワーク",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "SCP-1273-JP Artwork",
+      "original_url": "https://scp-jp.wikidot.com/art:scp-1273-jp-artwork",
+      "original_authors": [
+        "DianaBerry"
+      ],
+      "original_year": "2024",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-11-30T15:20:01.000Z",
+      "created_at_jst": "2026-12-01T00:20:01+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "最近、(Google翻訳を使って)SCP-1273-JPという、gokiso氏による素晴らしい日本語版SCP報告書を読みました！ぜひチェックしてみてください！公式の翻訳はありませんが、私はGoogle翻訳を使ってみました。コードは圧巻ですし、イラストも信じられないほど素晴らしいです。ぜひチェックしてみてください！",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アートワーク"
+      ],
+      "rating": 8,
+      "vote_count": 10,
+      "revision_count": 4,
+      "comment_count": 1,
+      "content_hash": "sha256:b1a5c6a05382aac4a5ec771526797413fddd5dc24c4edfe77d4aab865ea15747",
+      "has_text_content": true,
+      "text_content_length": 359,
+      "first_seen_at_jst": "2026-12-01T18:54:15.748636+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470141529"
+    },
+    {
+      "wikidot_id": "1470141466",
+      "page_name": "art:106-doing-106-things",
+      "url": "https://scp-jp.wikidot.com/art:106-doing-106-things",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "tag",
+      "genre": "アートワーク",
+      "article_title": "106は106のことをする",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "106 doing 106 things",
+      "original_url": "https://scp-jp.wikidot.com/art:106-doing-106-things",
+      "original_authors": [
+        "MasonFlores"
+      ],
+      "original_year": "2024",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-11-30T15:08:39.000Z",
+      "created_at_jst": "2026-12-01T00:08:39+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "今月、私が制作したSCP-106の作品のうちの1つ\n\n‎→ 私のアートページでさらに見てください。←",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アートワーク",
+        "オールドマン"
+      ],
+      "rating": 3,
+      "vote_count": 7,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:4374a84a73c1f5209f402636fe37ac64a1af22cc730a754bbb15d3605f3b15b3",
+      "has_text_content": true,
+      "text_content_length": 252,
+      "first_seen_at_jst": "2026-12-01T18:54:15.748636+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470141466"
+    },
+    {
+      "wikidot_id": "1470141323",
+      "page_name": "art:yaldabaoth",
+      "url": "https://scp-jp.wikidot.com/art:yaldabaoth",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "ヤルダバオート",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "Yaldabaoth",
+      "original_url": "https://scp-wiki.wikidot.com/art:yaldabaoth",
+      "original_authors": [
+        "SpaghettiFP"
+      ],
+      "original_year": "2024",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-11-30T14:15:08.000Z",
+      "created_at_jst": "2026-11-30T23:15:08+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "この作品は、主にSunnyClockwork氏によるさまざまなヤルダバオートのデザインに着想を得ています。2023年に描き始めたものの途中で諦めていましたが、思い立って再開し、ようやく完成させました。黒ずんだ右手は壊死した死んだ肉のように、「マント」は筋肉から剥がされて後ろにめくれた皮膚の一片にすぎないように見せるつもりで描いています。",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "アートワーク",
+        "サーキック",
+        "ヤルダバオート"
+      ],
+      "rating": 8,
+      "vote_count": 12,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:8816da4715311936a4bb23bd4ce71b381636dae0a7dcf09f6e0168fe5f7c2ddf",
+      "has_text_content": true,
+      "text_content_length": 347,
+      "first_seen_at_jst": "2026-12-01T18:54:15.748636+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470141323"
+    },
+    {
+      "wikidot_id": "1470141114",
+      "page_name": "sian628artwork27",
+      "url": "https://scp-jp.wikidot.com/sian628artwork27",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "アートワーク",
+      "article_title": "Kiss me, my silent angel.",
+      "subtitle": null,
+      "authors": [
+        "sian628"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-11-30T13:07:15.000Z",
+      "created_at_jst": "2026-11-30T22:07:15+09:00",
+      "created_by": "sian628",
+      "content_warnings": [],
+      "summary_basis": "密やかな死骸、わたしだけの美しい天使。\n\n密やかな死骸\nby. sian628\nCC BY-SA 3.0",
+      "summary_basis_type": "description",
+      "tags": [
+        "jp",
+        "アートワーク"
+      ],
+      "rating": 34,
+      "vote_count": 34,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:c55d2bc34135d433e7ef62c9249db5db36551efd1c08ffb3266c87e9c24b531b",
+      "has_text_content": true,
+      "text_content_length": 137,
+      "first_seen_at_jst": "2026-12-01T18:54:15.748636+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470141114"
+    },
+    {
+      "wikidot_id": "1470141093",
+      "page_name": "scp-4321-j",
+      "url": "https://scp-jp.wikidot.com/scp-4321-j",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "SCP報告書",
+      "article_title": "SCP-4321-J",
+      "subtitle": "このSCPはTemuTMの提供でお送りします",
+      "authors": [],
+      "original_title": "SCP-4321-J - This SCP is proudly brought to you by Temu^^TM^^",
+      "original_url": "https://scp-wiki.wikidot.com/scp-4321-j",
+      "original_authors": [
+        "Krossbow"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "radian462"
+      ],
+      "translators": [
+        "radian462"
+      ],
+      "created_at_utc": "2026-11-30T12:48:46.000Z",
+      "created_at_jst": "2026-11-30T21:48:46+09:00",
+      "created_by": "radian462",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-4321-Jは人骨で構成された、敵対的かつ知性を有する人型実体です。SCP-4321-Jは全ての生物に敵対的です。\nしかしながら、第3四半期の財団予算赤字を受けて、実体の収容セルの壁は石膏ボードに格下げされました。収容違反を防ぐために、SquareSpace®との間に契約が交わされました。その詳細は、メモリ価格高騰のため編集済となっています。",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "keter",
+        "scp",
+        "まずしいざいだん",
+        "ジョーク",
+        "人間型",
+        "官僚主義",
+        "敵対的",
+        "知性"
+      ],
+      "rating": -2,
+      "vote_count": 10,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:0db08a1e922fa77700ca63e7b4f80654fbf21920b6aec2c7d8de80387a4e11ad",
+      "has_text_content": true,
+      "text_content_length": 1251,
+      "first_seen_at_jst": "2026-12-01T18:54:15.748636+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470141093"
+    },
     {
       "wikidot_id": "1470128153",
       "page_name": "art:miku-106-sketch",
@@ -56,16 +555,16 @@
         "アートワーク",
         "オールドマン"
       ],
-      "rating": -6,
-      "vote_count": 8,
-      "revision_count": 1,
+      "rating": -15,
+      "vote_count": 17,
+      "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:1f583fd87df77dc4ab16bfc87f3fdac8bfe801500a61e2859e38d6d1eb562e7f",
       "has_text_content": true,
       "text_content_length": 260,
       "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470128153"
     },
     {
@@ -109,8 +608,8 @@
         "死体",
         "生物学"
       ],
-      "rating": -6,
-      "vote_count": 14,
+      "rating": -10,
+      "vote_count": 22,
       "revision_count": 5,
       "comment_count": 1,
       "content_hash": "sha256:ed5b68d979ccc61c7402afab69af4a7a59d09707152989a2f5411b979c49a778",
@@ -118,7 +617,7 @@
       "text_content_length": 1012,
       "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470128005"
     },
     {
@@ -162,8 +661,8 @@
         "en",
         "アートワーク"
       ],
-      "rating": 3,
-      "vote_count": 7,
+      "rating": 5,
+      "vote_count": 11,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:476e2208e4f9a76021faf1d205912831dfc4bedba9b133dfa766300234334c73",
@@ -171,7 +670,7 @@
       "text_content_length": 247,
       "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470127890"
     },
     {
@@ -215,8 +714,8 @@
         "en",
         "アートワーク"
       ],
-      "rating": 4,
-      "vote_count": 4,
+      "rating": 7,
+      "vote_count": 7,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:e8b1c145a8e25ae5bdf85043c8ccc4e93821e32ccdc45509a481fcb0256f04de",
@@ -224,7 +723,7 @@
       "text_content_length": 293,
       "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470127728"
     },
     {
@@ -268,8 +767,8 @@
         "en",
         "アートワーク"
       ],
-      "rating": 10,
-      "vote_count": 10,
+      "rating": 13,
+      "vote_count": 15,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:b76bc1f6e65ee1e139c43b09090c594d84a89c71c886679f41d31345ab009e18",
@@ -277,7 +776,7 @@
       "text_content_length": 207,
       "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470127552"
     },
     {
@@ -321,8 +820,8 @@
         "en",
         "アートワーク"
       ],
-      "rating": 0,
-      "vote_count": 6,
+      "rating": -2,
+      "vote_count": 10,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:c7157519802a72361e45112ec42630fc85e6069fca6773549eac41332fa7f171",
@@ -330,7 +829,7 @@
       "text_content_length": 201,
       "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470127540"
     },
     {
@@ -376,7 +875,7 @@
         "無限の家具店"
       ],
       "rating": 4,
-      "vote_count": 6,
+      "vote_count": 10,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:e7f08ece845b716efffdb0f343531545dc53c0344e2cc7d855acf560a6b7d6a5",
@@ -384,7 +883,7 @@
       "text_content_length": 238,
       "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470127529"
     },
     {
@@ -430,8 +929,8 @@
         "日本生類創研",
         "_日本生類創研"
       ],
-      "rating": 2,
-      "vote_count": 10,
+      "rating": 5,
+      "vote_count": 15,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:bdc33d8d3c6d73a3daf5717eaa88dffcdf5ec4b7d314f66a40dadd1ab28d9136",
@@ -439,7 +938,7 @@
       "text_content_length": 2718,
       "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470126612"
     },
     {
@@ -484,8 +983,8 @@
         "アートワーク",
         "不死身の爬虫類"
       ],
-      "rating": -7,
-      "vote_count": 11,
+      "rating": -9,
+      "vote_count": 13,
       "revision_count": 3,
       "comment_count": 1,
       "content_hash": "sha256:af3cd5b8a6be308afbc4c694642a1358aaaae41b445726063bfde9769e6c64bb",
@@ -538,8 +1037,8 @@
         "アートワーク",
         "ペスト医師"
       ],
-      "rating": 12,
-      "vote_count": 12,
+      "rating": 13,
+      "vote_count": 13,
       "revision_count": 6,
       "comment_count": 1,
       "content_hash": "sha256:2b431b1a5264002398970f4e2918fdbf582c1a8a8ee9a6d19224e955fd8b2a43",
@@ -584,8 +1083,8 @@
         "jp",
         "tale"
       ],
-      "rating": 16,
-      "vote_count": 18,
+      "rating": 22,
+      "vote_count": 24,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:bc13d3bff52f069e776b1c0c165b3234e761d80abbcb0fc5548acffc56ff3dc1",
@@ -692,8 +1191,8 @@
         "scp-2521",
         "アートワーク"
       ],
-      "rating": 15,
-      "vote_count": 15,
+      "rating": 16,
+      "vote_count": 16,
       "revision_count": 3,
       "comment_count": 1,
       "content_hash": "sha256:b3ac01136dc37698e873e15fee0cc48ed3e07de7e204190e33e74c3d34e61827",
@@ -740,8 +1239,8 @@
         "scp",
         "削除通知"
       ],
-      "rating": -31,
-      "vote_count": 31,
+      "rating": -36,
+      "vote_count": 36,
       "revision_count": 6,
       "comment_count": 2,
       "content_hash": "sha256:79fe9a163d764710c31b2ebdcae4640668bbbb5444c04cebb1bfe0fa757e1ce5",
@@ -799,8 +1298,8 @@
         "動物",
         "変容"
       ],
-      "rating": 12,
-      "vote_count": 12,
+      "rating": 13,
+      "vote_count": 13,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:99f4128352a71228d2d58e8c99b871cb903c625be85357a8a91d544de533f02c",
@@ -1075,8 +1574,8 @@
         "en",
         "アートワーク"
       ],
-      "rating": 9,
-      "vote_count": 9,
+      "rating": 10,
+      "vote_count": 10,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:ba4c29392552bec607e6b93b50873f92efef7506ae68e07776cdc990baf70e2e",
@@ -1173,15 +1672,18 @@
       "summary_basis_type": "opening",
       "tags": [
         "jp",
-        "tale"
+        "tale",
+        "xmas2026",
+        "_イベント1",
+        "_イベント2"
       ],
-      "rating": 2,
-      "vote_count": 86,
-      "revision_count": 20,
-      "comment_count": 22,
-      "content_hash": "sha256:9cbd9ed1afbdeb0caa5b5d5b7cd34f2c5c2301d14bcd3203b04436edc90e57bf",
+      "rating": 5,
+      "vote_count": 97,
+      "revision_count": 22,
+      "comment_count": 26,
+      "content_hash": "sha256:e3e8393b507ae5ab9ed308e5fb283c53637cb576c8c14d87fe855161d0fb382f",
       "has_text_content": true,
-      "text_content_length": 3913,
+      "text_content_length": 3917,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
       "is_new_this_run": false,
@@ -1227,8 +1729,8 @@
         "変容",
         "_イベント1"
       ],
-      "rating": 1,
-      "vote_count": 23,
+      "rating": 2,
+      "vote_count": 26,
       "revision_count": 3,
       "comment_count": 2,
       "content_hash": "sha256:6ee29f9e27b1270ae32062f5ef6dd87de68bd603c7949d6ef82019ca69a780a0",
@@ -1292,8 +1794,8 @@
         "歴史",
         "精神影響"
       ],
-      "rating": 8,
-      "vote_count": 12,
+      "rating": 9,
+      "vote_count": 13,
       "revision_count": 2,
       "comment_count": 5,
       "content_hash": "sha256:d6ef25966ba330ba5cd209ded887459dc54b4054ea712e8a10d15051298bdd15",
@@ -1343,8 +1845,8 @@
         "生殖",
         "精神影響"
       ],
-      "rating": 27,
-      "vote_count": 31,
+      "rating": 29,
+      "vote_count": 33,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:10f2f45220637c632699eb496f637385bf5917b352120d5dec8cb1f7acc30b4d",
@@ -1746,15 +2248,16 @@
         "en",
         "tale",
         "ウィルソンズ・ワイルドライフ",
-        "日常系"
+        "日常系",
+        "注目記事"
       ],
       "rating": 5,
       "vote_count": 5,
-      "revision_count": 2,
+      "revision_count": 3,
       "comment_count": 2,
-      "content_hash": "sha256:8b5a9eeaf71ac192c358b6d34626d0f34cf2848b32000c83b6e7f54a8dfd779c",
+      "content_hash": "sha256:573a66c3b4cdb989a72b446761e949b87f29592fdfed7a53d60d9f9af0495779",
       "has_text_content": true,
-      "text_content_length": 12293,
+      "text_content_length": 12286,
       "first_seen_at_jst": "2026-11-28T12:16:13.004615+09:00",
       "baseline": false,
       "is_new_this_run": false,
@@ -2099,8 +2602,8 @@
         "jp",
         "アートワーク"
       ],
-      "rating": 67,
-      "vote_count": 71,
+      "rating": 68,
+      "vote_count": 72,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:99916ee33134201f2e622bb1bc980d39387e866b1d7bffcb39c3812b87c243bb",
@@ -2277,8 +2780,8 @@
         "通信",
         "crom:series-10"
       ],
-      "rating": 7,
-      "vote_count": 7,
+      "rating": 8,
+      "vote_count": 8,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:4b3da5f9864febc6c1060a2ef06453db5e27642ccc6fbc794cbeb6f634a9e0c8",
