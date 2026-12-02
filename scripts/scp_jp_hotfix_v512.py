@@ -18,6 +18,7 @@ v5.1.1's public JSON schema.
 from __future__ import annotations
 
 import json
+import math
 import re
 import time
 import traceback
@@ -74,9 +75,11 @@ def _retry_after_seconds(headers: dict[str, str], *, now: datetime | None = None
     if not raw:
         return None
     try:
-        return max(0.0, float(raw))
+        seconds = float(raw)
     except ValueError:
         pass
+    else:
+        return seconds if math.isfinite(seconds) and seconds >= 0 else None
     try:
         parsed = parsedate_to_datetime(raw)
     except (TypeError, ValueError, OverflowError):
@@ -155,8 +158,7 @@ def graphql_request(
             if payload is None:
                 raise CromRequestError("Crom returned a non-JSON response")
             if payload.get("errors"):
-                rendered = json.dumps(payload["errors"], ensure_ascii=False)
-                raise CromRequestError(f"Crom GraphQL error: {rendered[:800]}")
+                raise CromRequestError("Crom returned GraphQL errors")
             if data is None:
                 raise CromRequestError("Crom response did not contain a data object")
             return data, headers

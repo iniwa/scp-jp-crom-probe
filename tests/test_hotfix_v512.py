@@ -207,6 +207,62 @@ class HotfixTests(unittest.TestCase):
         self.assertEqual(raised.exception.http_status, 429)
         self.assertEqual(raised.exception.retry_after_seconds, 0.0)
 
+    def test_http_200_success_returns_graphql_data(self):
+        payload = b'{"data":{"wikidotPages":{"edges":[]}}}'
+        response = io.BytesIO(payload)
+        response.status = 200
+        response.headers = {"X-RateLimit-Remaining": "10"}
+
+        with patch.object(MODULE, "urlopen", return_value=response):
+            data, headers = MODULE.graphql_request(
+                "https://example.invalid/graphql", "query { x }", {},
+                timeout=1, attempts=1,
+            )
+
+        self.assertEqual(data, {"wikidotPages": {"edges": []}})
+        self.assertEqual(headers["x-ratelimit-remaining"], "10")
+
+    def test_http_200_graphql_error_omits_response_details(self):
+        response = io.BytesIO(b'{"data":null,"errors":[{"message":"upstream detail"}]}')
+        response.status = 200
+        response.headers = {}
+
+        with patch.object(MODULE, "urlopen", return_value=response):
+            with self.assertRaises(MODULE.CromRequestError) as raised:
+                MODULE.graphql_request(
+                    "https://example.invalid/graphql", "query { x }", {},
+                    timeout=1, attempts=1,
+                )
+
+        self.assertEqual(str(raised.exception), "Crom returned GraphQL errors")
+
+    def test_invalid_retry_after_uses_fallback_delay(self):
+        for value in ("NaN", "Infinity", "-1", "unavailable"):
+            with self.subTest(value=value):
+                self.assertIsNone(MODULE._retry_after_seconds({"retry-after": value}))
+
+    def test_retry_after_is_capped_before_retry(self):
+        error = HTTPError(
+            "https://example.invalid/graphql", 429, "Too Many Requests",
+            {"Retry-After": "120"}, io.BytesIO(b'{}'),
+        )
+        response = io.BytesIO(b'{"data":{"wikidotPages":{"edges":[]}}}')
+        response.status = 200
+        response.headers = {}
+
+        with (
+            patch.object(MODULE, "urlopen", side_effect=[error, response]) as fetch,
+            patch.object(MODULE.time, "sleep") as sleep,
+        ):
+            data, _ = MODULE.graphql_request(
+                "https://example.invalid/graphql", "query { x }", {},
+                timeout=1, attempts=2,
+            )
+
+        self.assertEqual(data, {"wikidotPages": {"edges": []}})
+        self.assertEqual(fetch.call_count, 2)
+        sleep.assert_called_once_with(60.0)
+
     def test_retry_after_http_date(self):
         now = datetime(2026, 8, 17, 0, 0, tzinfo=timezone.utc)
         value = MODULE._retry_after_seconds(
