@@ -2,48 +2,48 @@
   "schema_version": 1,
   "status": "degraded",
   "hotfix_version": "5.1.2",
-  "generated_at_utc": "2026-12-02T13:08:03.353123+00:00",
-  "generated_at_jst": "2026-12-02T22:08:03.353123+09:00",
-  "generated_date_jst": "2026-12-02",
-  "run_id": "46888217760",
+  "generated_at_utc": "2026-12-02T16:45:59.675751+00:00",
+  "generated_at_jst": "2026-12-03T01:45:59.675751+09:00",
+  "generated_date_jst": "2026-12-03",
+  "run_id": "46928421539",
   "repository": "iniwa/scp-jp-crom-probe",
   "mode": "incremental",
   "state_source": "previous_state",
   "query": {
     "endpoint": "https://apiv2.crom.avn.sh/graphql",
-    "since_utc": "2026-11-02T13:08:03.353123+00:00",
-    "since_jst": "2026-11-02T22:08:03.353123+09:00",
+    "since_utc": "2026-11-02T16:45:59.675751+00:00",
+    "since_jst": "2026-11-03T01:45:59.675751+09:00",
     "window_days": 30,
     "notification_retention_hours": 168,
     "snapshot_retention_days": 37,
     "truncated": false
   },
   "counts": {
-    "raw_recent_pages": 308,
-    "content_candidates": 159,
-    "details_confirmed": 153,
-    "details_fetched": 18,
-    "details_reused": 141,
+    "raw_recent_pages": 311,
+    "content_candidates": 160,
+    "details_confirmed": 154,
+    "details_fetched": 7,
+    "details_reused": 153,
     "detail_fetch_failures": 0,
     "classification_pending": 0,
     "text_pending": 6,
     "jp_originals": 36,
-    "translations": 117,
-    "new_this_run": 7,
+    "translations": 118,
+    "new_this_run": 1,
     "new_jp_originals": 0,
-    "new_translations": 7,
-    "notification_candidates": 59,
+    "new_translations": 1,
+    "notification_candidates": 60,
     "pending": 6,
     "rejected": {
-      "not_monitored_content": 147,
-      "excluded_tag": 2
+      "not_monitored_content": 148,
+      "excluded_tag": 3
     }
   },
   "rate_limit": {
     "first": 299800,
-    "last": 299074,
-    "minimum": 299074,
-    "request_count": 22
+    "last": 299151,
+    "minimum": 299151,
+    "request_count": 11
   },
   "pending_pages": [
     {

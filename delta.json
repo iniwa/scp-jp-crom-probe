@@ -1,18 +1,66 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-02T13:08:03.353123+00:00",
-  "generated_at_jst": "2026-12-02T22:08:03.353123+09:00",
+  "generated_at_utc": "2026-12-02T16:45:59.675751+00:00",
+  "generated_at_jst": "2026-12-03T01:45:59.675751+09:00",
   "retention_hours": 168,
   "new_this_run_ids": [
-    "1470154541",
-    "1470155050",
-    "1470155667",
-    "1470155803",
-    "1470166112",
-    "1470166132",
-    "1470166337"
+    "1470167107"
   ],
   "articles": [
+    {
+      "wikidot_id": "1470167107",
+      "page_name": "art:999-pixel-art",
+      "url": "https://scp-jp.wikidot.com/art:999-pixel-art",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "999のピクセルアート",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "999 Pixel Art",
+      "original_url": "https://scp-wiki.wikidot.com/art:999-pixel-art",
+      "original_authors": [
+        "jakejakejake221122"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Dr Pochi"
+      ],
+      "translators": [
+        "Dr Pochi"
+      ],
+      "created_at_utc": "2026-12-02T13:51:57.000Z",
+      "created_at_jst": "2026-12-02T22:51:57+09:00",
+      "created_by": "Dr Pochi",
+      "content_warnings": [],
+      "summary_basis": "対象: SCP-999",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "くすぐりオバケ",
+        "アートワーク"
+      ],
+      "rating": 4,
+      "vote_count": 4,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:ecc226b9c466ba4d00c640b1344029d7c2619dd5b5054597cf5d666964006250",
+      "has_text_content": true,
+      "text_content_length": 227,
+      "first_seen_at_jst": "2026-12-03T01:45:59.675751+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470167107"
+    },
     {
       "wikidot_id": "1470166337",
       "page_name": "scp-pl-2004-j",
@@ -66,8 +114,8 @@
         "重訳",
         "非実体"
       ],
-      "rating": -5,
-      "vote_count": 5,
+      "rating": -6,
+      "vote_count": 6,
       "revision_count": 3,
       "comment_count": 1,
       "content_hash": "sha256:dc6f6e1df5164b7fdde77aa8de51cbeda612d2525372d73e95188d13a95e941f",
@@ -75,7 +123,7 @@
       "text_content_length": 3143,
       "first_seen_at_jst": "2026-12-02T22:08:03.353123+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470166337"
     },
     {
@@ -119,8 +167,8 @@
         "en",
         "アートワーク"
       ],
-      "rating": 6,
-      "vote_count": 6,
+      "rating": 8,
+      "vote_count": 8,
       "revision_count": 4,
       "comment_count": 2,
       "content_hash": "sha256:d4102134f62d88b218236c545f9d7537500bdc47543e03cb02af8fabb74da8ac",
@@ -128,7 +176,7 @@
       "text_content_length": 402,
       "first_seen_at_jst": "2026-12-02T22:08:03.353123+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470166132"
     },
     {
@@ -173,7 +221,7 @@
         "アートワーク"
       ],
       "rating": -2,
-      "vote_count": 4,
+      "vote_count": 6,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:d2e289238eea6ac4aec5b7ed0c1ec57525b95bc4356ca3b22132d2c0070efe20",
@@ -181,7 +229,7 @@
       "text_content_length": 258,
       "first_seen_at_jst": "2026-12-02T22:08:03.353123+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470166112"
     },
     {
@@ -234,7 +282,7 @@
       "text_content_length": 562,
       "first_seen_at_jst": "2026-12-02T22:08:03.353123+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470155803"
     },
     {
@@ -279,8 +327,8 @@
         "remixcon2023",
         "アートワーク"
       ],
-      "rating": 8,
-      "vote_count": 8,
+      "rating": 9,
+      "vote_count": 9,
       "revision_count": 6,
       "comment_count": 1,
       "content_hash": "sha256:6a8026043dcc188bb1cb54bffc4f3e648e4a7aca5c0a1307e77ad8bf05c48cd5",
@@ -288,7 +336,7 @@
       "text_content_length": 416,
       "first_seen_at_jst": "2026-12-02T22:08:03.353123+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470155667"
     },
     {
@@ -346,7 +394,7 @@
       "text_content_length": 3517,
       "first_seen_at_jst": "2026-12-02T22:08:03.353123+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470155050"
     },
     {
@@ -400,7 +448,7 @@
       "text_content_length": 321,
       "first_seen_at_jst": "2026-12-02T22:08:03.353123+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470154541"
     },
     {
@@ -441,8 +489,8 @@
         "未収容",
         "確率"
       ],
-      "rating": -21,
-      "vote_count": 21,
+      "rating": -22,
+      "vote_count": 22,
       "revision_count": 3,
       "comment_count": 3,
       "content_hash": "sha256:d4dee453d4f984e61fd330a101166f474147a23c23b279e711b16762c4d0dcf4",
@@ -996,10 +1044,10 @@
         "死体",
         "生物学"
       ],
-      "rating": -11,
-      "vote_count": 23,
+      "rating": -12,
+      "vote_count": 24,
       "revision_count": 5,
-      "comment_count": 1,
+      "comment_count": 2,
       "content_hash": "sha256:ed5b68d979ccc61c7402afab69af4a7a59d09707152989a2f5411b979c49a778",
       "has_text_content": true,
       "text_content_length": 1012,
@@ -1686,8 +1734,8 @@
         "動物",
         "変容"
       ],
-      "rating": 13,
-      "vote_count": 13,
+      "rating": 14,
+      "vote_count": 14,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:99f4128352a71228d2d58e8c99b871cb903c625be85357a8a91d544de533f02c",
@@ -1854,8 +1902,8 @@
         "追走劇",
         "音声添付"
       ],
-      "rating": 9,
-      "vote_count": 11,
+      "rating": 10,
+      "vote_count": 12,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:022f4ff94a1f49e2cb23da87c975a132f2614674f04cc5459bed5fe4a9d3a7d8",
@@ -2352,8 +2400,8 @@
         "観測",
         "認識災害"
       ],
-      "rating": 4,
-      "vote_count": 4,
+      "rating": 5,
+      "vote_count": 5,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:5006113aeb1ebded467cf912c5c44a8720378913d01deebbecdc29df14f07a8a",
