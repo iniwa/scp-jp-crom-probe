@@ -1,18 +1,118 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-03T20:58:40.481229+00:00",
-  "generated_at_jst": "2026-12-04T05:58:40.481229+09:00",
+  "generated_at_utc": "2026-12-04T10:38:05.445286+00:00",
+  "generated_at_jst": "2026-12-04T19:38:05.445286+09:00",
   "retention_hours": 168,
   "new_this_run_ids": [
-    "1470168189",
-    "1470168520",
-    "1470168673",
-    "1470169076",
-    "1470169808",
-    "1470170221",
-    "1470170429"
+    "1470178594",
+    "1470179247"
   ],
   "articles": [
+    {
+      "wikidot_id": "1470179247",
+      "page_name": "scp-4472-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4472-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-4472-JP",
+      "subtitle": null,
+      "authors": [
+        "Mr_hayatochiri"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-04T04:02:25.000Z",
+      "created_at_jst": "2026-12-04T13:02:25+09:00",
+      "created_by": "Mr_hayatochiri",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-4472-JPはイエネコ(Felis silvestris catus)が自動車との衝突により死亡した際に低確率で発生する異常な現象です(以下、対象となる猫をSCP-4472-JP-Aと表記)。SCP-4472-JPは以下の条件が満たされている場合に発生します。\n\n一定期間以上2降雨が続いている。\nSCP-4472-JP-Aがコンクリートで舗装された道路上で死亡している。\n付近に複数個の水たまりが形成されている。\nSCP-4472-JP-Aが流血している。\n付近が薄暗い、または夜である。\n死亡してから少なくとも10分間、SCP-4472-JP-Aを目視し猫として認識した人物がいない3。\n\nこれらの条件が満たされている場合、SCP-4472-JP-Aの流血が異常な速度で進み、やがてSCP-4472-JP-Aの全体を包むほどの大きさの血だまりとなります。この血だまりは約15分かけて脱色し単なる水たまりへと変化します。水たまりへの変化が完了するとSCP-4472-JP-Aはその下に空間があるかのようにゆっくりと水たまりの中に沈み込み、最終的に消失します。\n雨が完全に止んでから5分以内に、水たまりからSCP-4472-JP-Aが無傷かつ生存した状態で再出現します4。なお、雨が止むまでに水たまりが埋められる、蒸発する、流出するなどの要因で消滅した場合、SCP-4472-JP-Aは再出現しません。SCP-4472-JP-Aは異常な身体的性質を示さないものの、以前のSCP-4472-JP-Aと比較して身体能力がわずかに向上しています。SCP-4472-JP-Aは走行している自動車に対して強い敵意を抱くようになり、頻繁に自らの生命を顧みずに走行中の自動車に立ち塞がる・突進するなどの行為を行います。この無謀な行為がSCP-4472-JPの影響の一部であるのか、それとも一度SCP-4472-JPによる蘇生現象を経験したがゆえの心理の変化によるものであるのかは不明です。ほとんどの事例において攻撃行為を行う環境はSCP-4472-JPの発生条件を満たすものとなっています。攻撃行為によって再び絶命したSCP-4472-JP-Aは通常の猫とは異なり条件さえ満たしていれば必ずSCP-4472-JP-Aを発生させます。\nSCP-4472-JPによる蘇生を経るたびにSCP-4472-JP-Aの身体能力は向上するため、多くの事例において6～8回ほど蘇生したSCP-4472-JP-Aは自動車に傷やへこみなどの軽微な損害を与えることに成功します。SCP-4472-JP-Aが自動車に損害を与えることに成功すると条件に関わらずSCP-4472-JPが発生します。この際、SCP-4472-JP-Aの消失までは通常のSCP-4472-JPと同一の経過を辿りますが、SCP-4472-JP-Aが水たまりの中に消失した後に再出現することはありません。",
+      "summary_basis_type": "description",
+      "tags": [
+        "euclid",
+        "jp",
+        "scp",
+        "ネコ",
+        "動物",
+        "死体",
+        "自己修復",
+        "蘇生",
+        "血液"
+      ],
+      "rating": 6,
+      "vote_count": 10,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:2f5d1d09957e1d95deb19216b5220d547f1476c80ed743c180c53d4b33475c1f",
+      "has_text_content": true,
+      "text_content_length": 2778,
+      "first_seen_at_jst": "2026-12-04T19:38:05.445286+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470179247"
+    },
+    {
+      "wikidot_id": "1470178594",
+      "page_name": "scp-4789-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4789-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-4789-JP",
+      "subtitle": "部屋の中の白象 (//##777|White Elephant in The Room##//)",
+      "authors": [
+        "roneatosu"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-04T03:40:50.000Z",
+      "created_at_jst": "2026-12-04T12:40:50+09:00",
+      "created_by": "roneatosu",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-4789-JPは組織構造に自身を挿入する官僚災害であり、口語や文章上において白色のアジアゾウ (Elephas maximus)の関連類似物として言及されます。\nSCP-4789-JPは公的/民営を問わず一定の規模を持ち、強固な内部統制が確立された組織を標的とします。挿入の初期において、SCP-4789-JPは組織内構成員による新規プロジェクトや革新的なアイデア1といった形式として現れます。これらの事例は往々にして非現実的なものであるにも関わらず、比較的高い確率で実体ある実務活動として成立します。\nこうした組織挿入によって成立した、内部部門や特別委員会はほとんど有用性を示さないか、リターン以上にコストが過大なものです。SCP-4789-JPは自身の存在を保護するために、周辺の曖昧かつ非明示的な法的体系を変容させ、組織内構成員が自身の存在を維持するよう働きかけます。結果として、それが組織の体系において極めて不合理な存在であるにも関わらず、常に一定の資金や人員がSCP-4789-JPに対して割かれるようになります。\n挿入の最終段階において、SCP-4789-JPの存在は組織構成員にとって、軽視されつつも維持される独自の構造として残存するようになります。この段階において、SCP-4789-JPは多数の複雑な法的プロセスや条文を自身に課すことによって、組織内構成員による自律的な廃止や改革から自身を保護します。特に大規模な組織の場合、内部組織の多さとその低重要性によってSCP-4789-JPの存在自体が埋没し、秘密裏に定期的な維持コストを要する構造として統合される結果を招きます。この時点で組織構造からのSCP-4789-JPの排除は、極めて難解かつ多重の手続きと時間を要することになり、こうした状況下でSCP-4789-JPの存在をほのめかすことは組織文化においてタブー視されるようになります。",
+      "summary_basis_type": "description",
+      "tags": [
+        "euclid",
+        "imaginanimal",
+        "jp",
+        "scp",
+        "サイト-81kk",
+        "動物",
+        "概念",
+        "法律"
+      ],
+      "rating": 12,
+      "vote_count": 18,
+      "revision_count": 2,
+      "comment_count": 3,
+      "content_hash": "sha256:7016891e334af0ce7a6dc610de5feccfeaa6a586a4cf52a7d3fa7c9fea2204d0",
+      "has_text_content": true,
+      "text_content_length": 1652,
+      "first_seen_at_jst": "2026-12-04T19:38:05.445286+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470178594"
+    },
     {
       "wikidot_id": "1470170429",
       "page_name": "art:rabbithole-thatguy",
@@ -55,8 +155,8 @@
         "on-guard-43",
         "アートワーク"
       ],
-      "rating": 4,
-      "vote_count": 4,
+      "rating": 8,
+      "vote_count": 8,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:0b48663014442e6fb0456f9d8d84a35aaac35fb7e993354f3b895e1f3a57d881",
@@ -64,7 +164,7 @@
       "text_content_length": 361,
       "first_seen_at_jst": "2026-12-04T05:58:40.481229+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470170429"
     },
     {
@@ -102,23 +202,23 @@
       "created_at_jst": "2026-12-03T23:16:51+09:00",
       "created_by": "Dr Pochi",
       "content_warnings": [],
-      "summary_basis": "SCP-5000 グラフィックノベルの表紙(Drdobermann氏 作)と、Reasonably Psychotic氏のSCP-5001-Jをもとにしています。\n\n描かれているSCP一覧\n\n描かれているSCP一覧\n\nSCP-5001-J - なんやて？\nSCP-001-J - 例の赤いボタン\nSCP-014-J - フォーク\nSCP-020-J - 比べ物にならない\nSPC-169-J - ザ・ビッグワン\nSCP-173-J - SCP-173の真実\nSCP-666-J - ジェラルド博士の運転スキル\nSCP-666½-J - 地獄の業火\nSCP-729-J - 地獄のうさぎ\nSCP-963 - 不死の首飾り\nSCP-1371 - 世にも奇妙な空飛ぶ両生類\nSCP-2559-J - 無限子猫平面への門\nSCP-2719-J - an inside joke\nSCP-4297-J - Normal Australian Wildlife\nSCP-4800-J - 真なる唯一の神\nSCP-TTKU-J - おまえを殺すもの\n\n高画質版はこちらでご覧いただけます。",
+      "summary_basis": "SCP-5000 グラフィックノベルの表紙(Drdobermann氏 作)と、Reasonably PsychoticのSCP-5001-Jをもとにしています。\n\n描かれているSCP一覧\n\n描かれているSCP一覧\n\nSCP-5001-J - なんやて？\nSCP-001-J - 例の赤いボタン\nSCP-014-J - フォーク\nSCP-020-J - 比べ物にならない\nSPC-169-J - ザ・ビッグワン\nSCP-173-J - SCP-173の真実\nSCP-666-J - ジェラルド博士の運転スキル\nSCP-666½-J - 地獄の業火\nSCP-729-J - 地獄のうさぎ\nSCP-963 - 不死の首飾り\nSCP-1371 - 世にも奇妙な空飛ぶ両生類\nSCP-2559-J - 無限子猫平面への門\nSCP-2719-J - an inside joke\nSCP-4297-J - Normal Australian Wildlife\nSCP-4800-J - 真なる唯一の神\nSCP-TTKU-J - おまえを殺すもの\n\n高画質版はこちらでご覧いただけます。",
       "summary_basis_type": "description",
       "tags": [
         "en",
         "malo",
         "アートワーク"
       ],
-      "rating": 3,
-      "vote_count": 3,
-      "revision_count": 4,
+      "rating": 5,
+      "vote_count": 7,
+      "revision_count": 5,
       "comment_count": 2,
-      "content_hash": "sha256:6267aee01078d14fd1eaf5437ddddaf743d7ae29fe62644ae2e61dfeb7e8a579",
+      "content_hash": "sha256:9fd67d00f55279555526214f291cc3095f2666e887e24914fed387902279d926",
       "has_text_content": true,
-      "text_content_length": 691,
+      "text_content_length": 690,
       "first_seen_at_jst": "2026-12-04T05:58:40.481229+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470170221"
     },
     {
@@ -157,16 +257,16 @@
         "チームコン26",
         "ハブ"
       ],
-      "rating": 29,
-      "vote_count": 29,
-      "revision_count": 7,
+      "rating": 41,
+      "vote_count": 41,
+      "revision_count": 8,
       "comment_count": 1,
-      "content_hash": "sha256:24c69f026443ef5855aedb5fcc665fce040731ad6d4b5f89f606c28843e865e2",
+      "content_hash": "sha256:9f38263bac08872f7e0d5b17503b6ab91a332bed17ba4799e44f2bc6ee18a177",
       "has_text_content": true,
-      "text_content_length": 30111,
+      "text_content_length": 30116,
       "first_seen_at_jst": "2026-12-04T05:58:40.481229+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470169808"
     },
     {
@@ -219,7 +319,7 @@
       "text_content_length": 352,
       "first_seen_at_jst": "2026-12-04T05:58:40.481229+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470169076"
     },
     {
@@ -258,8 +358,8 @@
         "scp",
         "削除通知"
       ],
-      "rating": -18,
-      "vote_count": 20,
+      "rating": -19,
+      "vote_count": 21,
       "revision_count": 4,
       "comment_count": 1,
       "content_hash": "sha256:bba46915602e58c9b051d7bb6712e2f40798d402f08af063edb34fb69042554f",
@@ -267,7 +367,7 @@
       "text_content_length": 3995,
       "first_seen_at_jst": "2026-12-04T05:58:40.481229+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470168673"
     },
     {
@@ -311,8 +411,8 @@
         "_イベント4",
         "_闇寿司"
       ],
-      "rating": 2,
-      "vote_count": 18,
+      "rating": 3,
+      "vote_count": 19,
       "revision_count": 4,
       "comment_count": 1,
       "content_hash": "sha256:88514d5af4f3e51eae0049c1694dc56498ea60785036dc36735e9229ec06a786",
@@ -320,7 +420,7 @@
       "text_content_length": 2815,
       "first_seen_at_jst": "2026-12-04T05:58:40.481229+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470168520"
     },
     {
@@ -380,7 +480,7 @@
       "text_content_length": 9569,
       "first_seen_at_jst": "2026-12-04T05:58:40.481229+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470168189"
     },
     {
@@ -425,8 +525,8 @@
         "くすぐりオバケ",
         "アートワーク"
       ],
-      "rating": 8,
-      "vote_count": 10,
+      "rating": 9,
+      "vote_count": 11,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:ecc226b9c466ba4d00c640b1344029d7c2619dd5b5054597cf5d666964006250",
@@ -761,8 +861,8 @@
         "火急鎮静部門",
         "現実改変"
       ],
-      "rating": 15,
-      "vote_count": 15,
+      "rating": 16,
+      "vote_count": 16,
       "revision_count": 2,
       "comment_count": 4,
       "content_hash": "sha256:2cd88043bdcadb3a8f839c9bc4d2e009e6321b491d224186c6c77ed587ca11a5",
@@ -1896,8 +1996,8 @@
         "jp",
         "tale"
       ],
-      "rating": 23,
-      "vote_count": 25,
+      "rating": 24,
+      "vote_count": 26,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:bc13d3bff52f069e776b1c0c165b3234e761d80abbcb0fc5548acffc56ff3dc1",
@@ -2542,8 +2642,8 @@
         "変容",
         "_イベント1"
       ],
-      "rating": 1,
-      "vote_count": 29,
+      "rating": 2,
+      "vote_count": 30,
       "revision_count": 3,
       "comment_count": 2,
       "content_hash": "sha256:6ee29f9e27b1270ae32062f5ef6dd87de68bd603c7949d6ef82019ca69a780a0",
@@ -3316,8 +3416,8 @@
         "認識災害",
         "crom:series-6"
       ],
-      "rating": 3,
-      "vote_count": 3,
+      "rating": 4,
+      "vote_count": 4,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:9e99375502c1dd6b0dac77fcf1528ec099dd1b6fa0deceee42c3f812b222fff3",
@@ -3327,226 +3427,6 @@
       "baseline": false,
       "is_new_this_run": false,
       "notification_id": "1470088246"
-    },
-    {
-      "wikidot_id": "1470083138",
-      "page_name": "scp-4855-ex",
-      "url": "https://scp-jp.wikidot.com/scp-4855-ex",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "SCP報告書",
-      "article_title": "SCP-4855-EX",
-      "subtitle": "認知抵抗者",
-      "authors": [],
-      "original_title": "SCP-4855-EX - Cognitively Resistant",
-      "original_url": "https://scp-wiki.wikidot.com/scp-4855-ex",
-      "original_authors": [
-        "aismallard (著者ページ])"
-      ],
-      "original_year": "2026",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "Flips_0122"
-      ],
-      "translators": [
-        "Flips_0122"
-      ],
-      "created_at_utc": "2026-11-26T18:34:43.000Z",
-      "created_at_jst": "2026-11-27T03:34:43+09:00",
-      "created_by": "Flips_0122",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-4855-EXは59歳のノルウェー人男性、トーレ・クヴァルスヴィークです。彼の唯一の特筆すべき特徴は、特殊な身体改造や訓練を受けていないヒトでありながら47ものCRV(認知抵抗値)を有するという点にあります。CRVは対数スケールの尺度であるため、これはSCP-4855-EXの抵抗力が既知のあらゆる人類と比較して著しく高いことを意味します。以下に比較表を添付します。\n\nCRV\nCRVレベルの説明\n差異の程度(おおよその値)\n\n10.0\n非異常のヒトの平均的なCRV。\n137,000,000,000倍\n\n15.0\nミーム部門職員の平均的なCRVであり、財団の管轄下にあるいくつかの危険な認識災害への配属に十分と見なされる水準。\n2,290,000,000倍\n\n18.2\n認可されている財団の訓練法によって期待される、増強後のCRVの最高値。\n467,000,000倍\n\n33.5\n現在までに達成されているCRVの最高値。D-01102に対して153種の異なる実験的増強処置を施すことで人工的に達成された値である。これらの改造を経た結果、D-01102はヒト型の外見を失った。\n11,600倍\n\nSCP-4855-EXは、SCP-███の収容違反により氏を除くノルウェー王国█████████の全住民が致死性の強迫的異常の対象となった事案後に発見されました。認識災害に対する事後処理人員が到着した当時、村に生存者はいないものと予想されていましたが、事後処理中に自宅でテレビを視聴しているSCP-4855-EXが発見されました。この事案は記録装置によって撮影されていました。\n\nエージェント・アウストボ: (不明瞭) …で、そしたらこの辺のやつもベースキャンプまで持ってけるようになる。\nエージェント・グランリ: 分かりました。とりあえずこの辺の死体はここで紅紫焼却しときますね。\nエージェント・アウストボ: 頼んだ。\n(奇跡術的処理装置の起動音。)\nエージェント・アウストボ: 待て、今この家の中で何か — いや、違う、人がいる！\nエージェント・グランリ: (機械の操作を中断する) え？多分新たなアノマリーですね。気を付けてください、今司令部に連絡を取ります。\n(20分が経過する。調査が許可されたためエージェントらは建物に入り、居間でSCP-4855-EXを発見する。)\nエージェント・アウストボ: えー… すみません？もしもし？\n(SCP-4855-EXは応答しない。)\nエージェント・グランリ: 私どもは政府の職員です。今朝の事件の事後処理のためこちらへ参りました。\n(SCP-4855-EXは両者を無視し続ける。テレビがヘアスプレーのコマーシャルに切り替わる。)\nエージェント・アウストボ: (SCP-4855-EXの前に入る) あの、すみません？聞こえてます？\nSCP-4855-EX: 出てけ！シッシッ！ (腹立たしげに体を動かす)\nエージェント・アウストボ: あのですね、我々は政府の…\nSCP-4855-EX: (発言を遮って) 番組が見えんだろうが！\nエージェント・グランリ: (一歩前に踏み出して) いいでしょう、率直に話します。先ほどあなたを除くこの村の全員が死亡しました。タールみたいな化け物が、彼らが自分で自分の目玉をほじくり出したくなるよう仕向けたからです。僕らは生存者が一人もいないと考えていました — だとすると、あなたは一体どうして生き残ったんですか？\nSCP-4855-EX: (明らかに苛立った様子で) その理由が何にせよ、あんたらと何の関係がある？自分のしたいことに集中させてくれんかね。\nエージェント・グランリ: …はぁ？\nSCP-4855-EX: ここに後始末をしに来たんなら、さっさと後始末に掛かったらどうだね。\nエージェント・アウストボ: 申し訳ございません、あなたが一人になりたいのは重々承知の上なのですが、我々はあなたが生き残った理由を知る必要があるのです。どうかいくつか質問をするお時間を取らせていただけませんか？\nSCP-4855-EX: いいや。\nエージェント・アウストボ: 件の異常存在の情報を我々に提供していただければ、尊い命が救われるかもしれません。もしもそれが再び攻撃を仕掛けてきたら？\nSCP-4855-EX: い…",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "explained",
-        "scp",
-        "人間型",
-        "生命",
-        "知性",
-        "神経"
-      ],
-      "rating": 11,
-      "vote_count": 15,
-      "revision_count": 2,
-      "comment_count": 1,
-      "content_hash": "sha256:1adb7ada5dbc4cdff51a8b005c7a277d0267945318e4d167cac0cdae91fbd859",
-      "has_text_content": true,
-      "text_content_length": 3412,
-      "first_seen_at_jst": "2026-11-27T12:36:45.617415+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470083138"
-    },
-    {
-      "wikidot_id": "1470082341",
-      "page_name": "until-graduation",
-      "url": "https://scp-jp.wikidot.com/until-graduation",
-      "edition": "jp_original",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "jp_tag"
-      ],
-      "source_branch": "JP",
-      "source_branch_basis": "jp_tag",
-      "genre": "アートワーク",
-      "article_title": "登下校",
-      "subtitle": null,
-      "authors": [
-        "kei_comet"
-      ],
-      "original_title": null,
-      "original_url": null,
-      "original_authors": [],
-      "original_year": null,
-      "translation_year": null,
-      "translation_responsible": [],
-      "translators": [],
-      "created_at_utc": "2026-11-26T14:17:19.000Z",
-      "created_at_jst": "2026-11-26T23:17:19+09:00",
-      "created_by": "kei_comet",
-      "content_warnings": [],
-      "summary_basis": "いつもたくさんの子どもの声が響き渡る、とても平和な村でした。\n\n@ 2023\nCC BY-SA 3.0",
-      "summary_basis_type": "description",
-      "tags": [
-        "jp",
-        "アートワーク"
-      ],
-      "rating": 69,
-      "vote_count": 73,
-      "revision_count": 1,
-      "comment_count": 1,
-      "content_hash": "sha256:99916ee33134201f2e622bb1bc980d39387e866b1d7bffcb39c3812b87c243bb",
-      "has_text_content": true,
-      "text_content_length": 187,
-      "first_seen_at_jst": "2026-11-27T12:36:45.617415+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470082341"
-    },
-    {
-      "wikidot_id": "1470082340",
-      "page_name": "scp-3943-jp",
-      "url": "https://scp-jp.wikidot.com/scp-3943-jp",
-      "edition": "jp_original",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "jp_tag"
-      ],
-      "source_branch": "JP",
-      "source_branch_basis": "jp_tag",
-      "genre": "SCP報告書",
-      "article_title": "SCP-3943-JP",
-      "subtitle": "街角の未来広告",
-      "authors": [
-        "sasimigood"
-      ],
-      "original_title": null,
-      "original_url": null,
-      "original_authors": [],
-      "original_year": null,
-      "translation_year": null,
-      "translation_responsible": [],
-      "translators": [],
-      "created_at_utc": "2026-11-26T14:16:54.000Z",
-      "created_at_jst": "2026-11-26T23:16:54+09:00",
-      "created_by": "sasimigood",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-3943-JPは、██駅周辺の繁華街で正体不明の人物によって配布されていた、広告チラシ入りのポケットティッシュ群（現在412個を収容）です。外装のビニールおよび内部のティッシュペーパー自体は市販品と完全に同一の成分で構成されています。\nSCP-3943-JPの異常性は、封入されているチラシの印字面に表れます。人間がチラシを視認すると、印字された広告内容が対象者の生体情報や思考、および「近い将来に発生する事象」に合わせてリアルタイムで書き換わります。\n初期段階では、対象者の好みに合わせた飲食店や日用品のクーポンなど、無害なローカル広告が表示されます。しかし、同一人物が継続してSCP-3943-JPを所持・視認し続けると、広告の内容は次第に現代の技術水準を逸脱した「未来のサービス」へと変化していきます。",
-      "summary_basis_type": "description",
-      "tags": [
-        "euclid",
-        "jp",
-        "scp",
-        "削除通知",
-        "文書",
-        "時間",
-        "記憶影響",
-        "認識災害"
-      ],
-      "rating": -16,
-      "vote_count": 16,
-      "revision_count": 2,
-      "comment_count": 1,
-      "content_hash": "sha256:55df9972240df17fbda60f9f787f9e5113936de26ba3867af1d3a9f6fe85d837",
-      "has_text_content": true,
-      "text_content_length": 2546,
-      "first_seen_at_jst": "2026-11-27T12:36:45.617415+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470082340"
-    },
-    {
-      "wikidot_id": "1470082197",
-      "page_name": "scp-195-ko",
-      "url": "https://scp-jp.wikidot.com/scp-195-ko",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "KO",
-      "source_branch_basis": "original_url",
-      "genre": "SCP報告書",
-      "article_title": "SCP-195-KO",
-      "subtitle": "ミサゴ観光旅客",
-      "authors": [],
-      "original_title": "SCP-195-KO - 물수리 관광여객",
-      "original_url": "https://scpko.wikidot.com/scp-195-ko",
-      "original_authors": [
-        "dem42"
-      ],
-      "original_year": "2020",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "walksoldi"
-      ],
-      "translators": [
-        "walksoldi"
-      ],
-      "created_at_utc": "2026-11-26T13:32:13.000Z",
-      "created_at_jst": "2026-11-26T22:32:13+09:00",
-      "created_by": "walksoldi",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-195-KOは、SCP-195-KO-AとBに分けられる2つのアノマリーが、フロリダ州ブレバード郡メリット島とその付近にて繰り返し発生する現象です。発生の周期は一定ではありませんが、概ねミサゴの活動周期と一致します。\nSCP-195-KO-Aはミサゴ (P. haliaetus) の個体群です。SCP-195-KO-BはSCP-195-KO-Aと生息地が共通する魚類個体群であり、サケ、マス、カムルチーなどの様々な中型・大型の魚種で構成されています。SCP-195-KO-AとSCP-195-KO-Bは同種の非異常個体と身体的な区別がつかず、非異常個体の間でも生まれます。SCP-195-KO-Aであると確認、捕獲されたミサゴ個体の数は、本文書作成時点で141羽です。捕獲されたSCP-195-KO-Bの数は132匹でしたが、現在までに71匹が死亡しています。\nSCP-195-KO-AとSCP-195-KO-Bは、通常の野生下では観測されない形式で共生しています。その過程は以下の通りです。\n\nSCP-195-KO-Aが周辺にいる状況では、SCP-195-KO-Bは自身より小さい魚を狩猟し、その死骸を集めて川岸/海岸などに押し出します。集める量は、概ね当該SCP-195-KO-Bの体重の0.5〜1.0倍です。\n\n十分に食物を集めたSCP-195-KO-Bは、自身が集めた食物の周辺の水面で、8の字を描きながら泳ぎ続けます。\n\nSCP-195-KO-Aが活動中のSCP-195-KO-Bを発見し、近くに降下します。\n\nSCP-195-KO-Bが集めた食物の量が十分であった場合、SCP-195-KO-AはSCP-195-KO-Bを爪で掴んで飛び立ちます。通常のミサゴの狩猟時とは違い、この時には力を入れないため、SCP-195-KO-Bが負傷することはありません。SCP-195-KO-Bが用意した食物の量が不十分であった場合、SCP-195-KO-AはSCP-195-KO-Bと食物を無視して再び飛び立ちます。\n\nSCP-195-KO-AはSCP-195-KO-Bを掴んだまま周辺を飛行します。SCP-195-KO-Aは飛び立った地点を中心に飛行経路を定め、特にケネディ宇宙センターとウルマイ野生動物保護区を必ず通過します。また、同じ地点を二度訪問することは避け、時には同じ地点を旋回しながらしばらく留まる場合もあります。加えて、飛行中の航空機を始めとする危険要素が存在する場合、それを認識してその近辺を避けます。\n\n約15分間の飛行を終えると、SCP-195-KO-Bと最初に接触した時の川岸/海岸へと帰還し、そこにSCP-195-KO-Bを放します。SCP-195-KO-Bは長期間の飛行中に水の外に留まっていても生存し続け、放されるとすぐにその場を離れます。SCP-195-KO-Aは、集められた食物をその場で摂食するか、持ち帰って雛に与えます。\n\n飛行中のSCP-195-KO-Aは時おり、通常のミサゴには出すことのできない帯域の音波を発しますが、その原理は不明です。",
-      "summary_basis_type": "description",
-      "tags": [
-        "2020-08コンテスト",
-        "euclid",
-        "ko",
-        "scp",
-        "ループ",
-        "動物",
-        "水中",
-        "生物学",
-        "画像差し止め",
-        "空中",
-        "音波",
-        "魚類",
-        "鳥類"
-      ],
-      "rating": 7,
-      "vote_count": 7,
-      "revision_count": 3,
-      "comment_count": 2,
-      "content_hash": "sha256:76d7ee582ac76ff71a92e14aed8965f4f3becfb8ec9247f11b7c8accdd3f3de1",
-      "has_text_content": true,
-      "text_content_length": 3544,
-      "first_seen_at_jst": "2026-11-27T12:36:45.617415+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470082197"
     }
   ]
 }

@@ -1,9 +1,114 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-03T20:58:40.481229+00:00",
-  "generated_at_jst": "2026-12-04T05:58:40.481229+09:00",
+  "generated_at_utc": "2026-12-04T10:38:05.445286+00:00",
+  "generated_at_jst": "2026-12-04T19:38:05.445286+09:00",
   "window_days": 30,
   "articles": [
+    {
+      "wikidot_id": "1470179247",
+      "page_name": "scp-4472-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4472-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-4472-JP",
+      "subtitle": null,
+      "authors": [
+        "Mr_hayatochiri"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-04T04:02:25.000Z",
+      "created_at_jst": "2026-12-04T13:02:25+09:00",
+      "created_by": "Mr_hayatochiri",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-4472-JPはイエネコ(Felis silvestris catus)が自動車との衝突により死亡した際に低確率で発生する異常な現象です(以下、対象となる猫をSCP-4472-JP-Aと表記)。SCP-4472-JPは以下の条件が満たされている場合に発生します。\n\n一定期間以上2降雨が続いている。\nSCP-4472-JP-Aがコンクリートで舗装された道路上で死亡している。\n付近に複数個の水たまりが形成されている。\nSCP-4472-JP-Aが流血している。\n付近が薄暗い、または夜である。\n死亡してから少なくとも10分間、SCP-4472-JP-Aを目視し猫として認識した人物がいない3。\n\nこれらの条件が満たされている場合、SCP-4472-JP-Aの流血が異常な速度で進み、やがてSCP-4472-JP-Aの全体を包むほどの大きさの血だまりとなります。この血だまりは約15分かけて脱色し単なる水たまりへと変化します。水たまりへの変化が完了するとSCP-4472-JP-Aはその下に空間があるかのようにゆっくりと水たまりの中に沈み込み、最終的に消失します。\n雨が完全に止んでから5分以内に、水たまりからSCP-4472-JP-Aが無傷かつ生存した状態で再出現します4。なお、雨が止むまでに水たまりが埋められる、蒸発する、流出するなどの要因で消滅した場合、SCP-4472-JP-Aは再出現しません。SCP-4472-JP-Aは異常な身体的性質を示さないものの、以前のSCP-4472-JP-Aと比較して身体能力がわずかに向上しています。SCP-4472-JP-Aは走行している自動車に対して強い敵意を抱くようになり、頻繁に自らの生命を顧みずに走行中の自動車に立ち塞がる・突進するなどの行為を行います。この無謀な行為がSCP-4472-JPの影響の一部であるのか、それとも一度SCP-4472-JPによる蘇生現象を経験したがゆえの心理の変化によるものであるのかは不明です。ほとんどの事例において攻撃行為を行う環境はSCP-4472-JPの発生条件を満たすものとなっています。攻撃行為によって再び絶命したSCP-4472-JP-Aは通常の猫とは異なり条件さえ満たしていれば必ずSCP-4472-JP-Aを発生させます。\nSCP-4472-JPによる蘇生を経るたびにSCP-4472-JP-Aの身体能力は向上するため、多くの事例において6～8回ほど蘇生したSCP-4472-JP-Aは自動車に傷やへこみなどの軽微な損害を与えることに成功します。SCP-4472-JP-Aが自動車に損害を与えることに成功すると条件に関わらずSCP-4472-JPが発生します。この際、SCP-4472-JP-Aの消失までは通常のSCP-4472-JPと同一の経過を辿りますが、SCP-4472-JP-Aが水たまりの中に消失した後に再出現することはありません。",
+      "summary_basis_type": "description",
+      "tags": [
+        "euclid",
+        "jp",
+        "scp",
+        "ネコ",
+        "動物",
+        "死体",
+        "自己修復",
+        "蘇生",
+        "血液"
+      ],
+      "rating": 6,
+      "vote_count": 10,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:2f5d1d09957e1d95deb19216b5220d547f1476c80ed743c180c53d4b33475c1f",
+      "has_text_content": true,
+      "text_content_length": 2778,
+      "first_seen_at_jst": "2026-12-04T19:38:05.445286+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470179247"
+    },
+    {
+      "wikidot_id": "1470178594",
+      "page_name": "scp-4789-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4789-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-4789-JP",
+      "subtitle": "部屋の中の白象 (//##777|White Elephant in The Room##//)",
+      "authors": [
+        "roneatosu"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-04T03:40:50.000Z",
+      "created_at_jst": "2026-12-04T12:40:50+09:00",
+      "created_by": "roneatosu",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-4789-JPは組織構造に自身を挿入する官僚災害であり、口語や文章上において白色のアジアゾウ (Elephas maximus)の関連類似物として言及されます。\nSCP-4789-JPは公的/民営を問わず一定の規模を持ち、強固な内部統制が確立された組織を標的とします。挿入の初期において、SCP-4789-JPは組織内構成員による新規プロジェクトや革新的なアイデア1といった形式として現れます。これらの事例は往々にして非現実的なものであるにも関わらず、比較的高い確率で実体ある実務活動として成立します。\nこうした組織挿入によって成立した、内部部門や特別委員会はほとんど有用性を示さないか、リターン以上にコストが過大なものです。SCP-4789-JPは自身の存在を保護するために、周辺の曖昧かつ非明示的な法的体系を変容させ、組織内構成員が自身の存在を維持するよう働きかけます。結果として、それが組織の体系において極めて不合理な存在であるにも関わらず、常に一定の資金や人員がSCP-4789-JPに対して割かれるようになります。\n挿入の最終段階において、SCP-4789-JPの存在は組織構成員にとって、軽視されつつも維持される独自の構造として残存するようになります。この段階において、SCP-4789-JPは多数の複雑な法的プロセスや条文を自身に課すことによって、組織内構成員による自律的な廃止や改革から自身を保護します。特に大規模な組織の場合、内部組織の多さとその低重要性によってSCP-4789-JPの存在自体が埋没し、秘密裏に定期的な維持コストを要する構造として統合される結果を招きます。この時点で組織構造からのSCP-4789-JPの排除は、極めて難解かつ多重の手続きと時間を要することになり、こうした状況下でSCP-4789-JPの存在をほのめかすことは組織文化においてタブー視されるようになります。",
+      "summary_basis_type": "description",
+      "tags": [
+        "euclid",
+        "imaginanimal",
+        "jp",
+        "scp",
+        "サイト-81kk",
+        "動物",
+        "概念",
+        "法律"
+      ],
+      "rating": 12,
+      "vote_count": 18,
+      "revision_count": 2,
+      "comment_count": 3,
+      "content_hash": "sha256:7016891e334af0ce7a6dc610de5feccfeaa6a586a4cf52a7d3fa7c9fea2204d0",
+      "has_text_content": true,
+      "text_content_length": 1652,
+      "first_seen_at_jst": "2026-12-04T19:38:05.445286+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470178594"
+    },
     {
       "wikidot_id": "1470170429",
       "page_name": "art:rabbithole-thatguy",
@@ -46,8 +151,8 @@
         "on-guard-43",
         "アートワーク"
       ],
-      "rating": 4,
-      "vote_count": 4,
+      "rating": 8,
+      "vote_count": 8,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:0b48663014442e6fb0456f9d8d84a35aaac35fb7e993354f3b895e1f3a57d881",
@@ -55,7 +160,7 @@
       "text_content_length": 361,
       "first_seen_at_jst": "2026-12-04T05:58:40.481229+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470170429"
     },
     {
@@ -93,23 +198,23 @@
       "created_at_jst": "2026-12-03T23:16:51+09:00",
       "created_by": "Dr Pochi",
       "content_warnings": [],
-      "summary_basis": "SCP-5000 グラフィックノベルの表紙(Drdobermann氏 作)と、Reasonably Psychotic氏のSCP-5001-Jをもとにしています。\n\n描かれているSCP一覧\n\n描かれているSCP一覧\n\nSCP-5001-J - なんやて？\nSCP-001-J - 例の赤いボタン\nSCP-014-J - フォーク\nSCP-020-J - 比べ物にならない\nSPC-169-J - ザ・ビッグワン\nSCP-173-J - SCP-173の真実\nSCP-666-J - ジェラルド博士の運転スキル\nSCP-666½-J - 地獄の業火\nSCP-729-J - 地獄のうさぎ\nSCP-963 - 不死の首飾り\nSCP-1371 - 世にも奇妙な空飛ぶ両生類\nSCP-2559-J - 無限子猫平面への門\nSCP-2719-J - an inside joke\nSCP-4297-J - Normal Australian Wildlife\nSCP-4800-J - 真なる唯一の神\nSCP-TTKU-J - おまえを殺すもの\n\n高画質版はこちらでご覧いただけます。",
+      "summary_basis": "SCP-5000 グラフィックノベルの表紙(Drdobermann氏 作)と、Reasonably PsychoticのSCP-5001-Jをもとにしています。\n\n描かれているSCP一覧\n\n描かれているSCP一覧\n\nSCP-5001-J - なんやて？\nSCP-001-J - 例の赤いボタン\nSCP-014-J - フォーク\nSCP-020-J - 比べ物にならない\nSPC-169-J - ザ・ビッグワン\nSCP-173-J - SCP-173の真実\nSCP-666-J - ジェラルド博士の運転スキル\nSCP-666½-J - 地獄の業火\nSCP-729-J - 地獄のうさぎ\nSCP-963 - 不死の首飾り\nSCP-1371 - 世にも奇妙な空飛ぶ両生類\nSCP-2559-J - 無限子猫平面への門\nSCP-2719-J - an inside joke\nSCP-4297-J - Normal Australian Wildlife\nSCP-4800-J - 真なる唯一の神\nSCP-TTKU-J - おまえを殺すもの\n\n高画質版はこちらでご覧いただけます。",
       "summary_basis_type": "description",
       "tags": [
         "en",
         "malo",
         "アートワーク"
       ],
-      "rating": 3,
-      "vote_count": 3,
-      "revision_count": 4,
+      "rating": 5,
+      "vote_count": 7,
+      "revision_count": 5,
       "comment_count": 2,
-      "content_hash": "sha256:6267aee01078d14fd1eaf5437ddddaf743d7ae29fe62644ae2e61dfeb7e8a579",
+      "content_hash": "sha256:9fd67d00f55279555526214f291cc3095f2666e887e24914fed387902279d926",
       "has_text_content": true,
-      "text_content_length": 691,
+      "text_content_length": 690,
       "first_seen_at_jst": "2026-12-04T05:58:40.481229+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470170221"
     },
     {
@@ -148,16 +253,16 @@
         "チームコン26",
         "ハブ"
       ],
-      "rating": 29,
-      "vote_count": 29,
-      "revision_count": 7,
+      "rating": 41,
+      "vote_count": 41,
+      "revision_count": 8,
       "comment_count": 1,
-      "content_hash": "sha256:24c69f026443ef5855aedb5fcc665fce040731ad6d4b5f89f606c28843e865e2",
+      "content_hash": "sha256:9f38263bac08872f7e0d5b17503b6ab91a332bed17ba4799e44f2bc6ee18a177",
       "has_text_content": true,
-      "text_content_length": 30111,
+      "text_content_length": 30116,
       "first_seen_at_jst": "2026-12-04T05:58:40.481229+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470169808"
     },
     {
@@ -210,7 +315,7 @@
       "text_content_length": 352,
       "first_seen_at_jst": "2026-12-04T05:58:40.481229+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470169076"
     },
     {
@@ -249,8 +354,8 @@
         "scp",
         "削除通知"
       ],
-      "rating": -18,
-      "vote_count": 20,
+      "rating": -19,
+      "vote_count": 21,
       "revision_count": 4,
       "comment_count": 1,
       "content_hash": "sha256:bba46915602e58c9b051d7bb6712e2f40798d402f08af063edb34fb69042554f",
@@ -258,7 +363,7 @@
       "text_content_length": 3995,
       "first_seen_at_jst": "2026-12-04T05:58:40.481229+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470168673"
     },
     {
@@ -302,8 +407,8 @@
         "_イベント4",
         "_闇寿司"
       ],
-      "rating": 2,
-      "vote_count": 18,
+      "rating": 3,
+      "vote_count": 19,
       "revision_count": 4,
       "comment_count": 1,
       "content_hash": "sha256:88514d5af4f3e51eae0049c1694dc56498ea60785036dc36735e9229ec06a786",
@@ -311,7 +416,7 @@
       "text_content_length": 2815,
       "first_seen_at_jst": "2026-12-04T05:58:40.481229+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470168520"
     },
     {
@@ -371,7 +476,7 @@
       "text_content_length": 9569,
       "first_seen_at_jst": "2026-12-04T05:58:40.481229+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470168189"
     },
     {
@@ -416,8 +521,8 @@
         "くすぐりオバケ",
         "アートワーク"
       ],
-      "rating": 8,
-      "vote_count": 10,
+      "rating": 9,
+      "vote_count": 11,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:ecc226b9c466ba4d00c640b1344029d7c2619dd5b5054597cf5d666964006250",
@@ -752,8 +857,8 @@
         "火急鎮静部門",
         "現実改変"
       ],
-      "rating": 15,
-      "vote_count": 15,
+      "rating": 16,
+      "vote_count": 16,
       "revision_count": 2,
       "comment_count": 4,
       "content_hash": "sha256:2cd88043bdcadb3a8f839c9bc4d2e009e6321b491d224186c6c77ed587ca11a5",
@@ -817,56 +922,6 @@
       "baseline": false,
       "is_new_this_run": false,
       "notification_id": "1470154541"
-    },
-    {
-      "wikidot_id": "1470151325",
-      "page_name": "scp-4559-jp",
-      "url": "https://scp-jp.wikidot.com/scp-4559-jp",
-      "edition": "jp_original",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "jp_tag"
-      ],
-      "source_branch": "JP",
-      "source_branch_basis": "jp_tag",
-      "genre": "SCP報告書",
-      "article_title": "SCP-4559-JP",
-      "subtitle": "無限恐怖症：憎きアルゴリズムと虚無への反逆",
-      "authors": [
-        "pine_soda_chocomint"
-      ],
-      "original_title": null,
-      "original_url": null,
-      "original_authors": [],
-      "original_year": null,
-      "translation_year": null,
-      "translation_responsible": [],
-      "translators": [],
-      "created_at_utc": "2026-12-01T04:32:41.000Z",
-      "created_at_jst": "2026-12-01T13:32:41+09:00",
-      "created_by": "pine_soda_chocomint",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-4559-JPは、一定以上の演算性能を有するコンピュータ上で実行された際、通常の理論値を大幅に下回る時間で処理を完了する異常なアルゴリズム実行現象です。\n異常性は、ソートアルゴリズムの一種である「Bogosort（以下、ボゴソート）」を実行した場合にのみ確認されています。\nボゴソートは、入力された配列が整列されているかを確認し、未整列であった場合はすべての配列をランダムに並べ替えるという処理を繰り返すアルゴリズムです。その性質上、配列の要素数が増加するにつれて整列が完了するまでの期待試行回数は階乗関数的に増大します。以上のことから、ボゴソートは「非実用的」なソートの代表例としてよく名前が挙げられます。\n特に、ボゴソートは整列された配列を出力するまでは実行を終了することができず、最悪試行回数は無限大となっています。\nしかし、SCP-4559-JPの影響下にあるとされるコンピュータにおいては、通常の確率論的予測から著しく逸脱した頻度で整列済みの配列が生成されます。この現象は演算性能の向上に伴って顕著となり、通常では実用的な時間内での処理が困難とされる大規模な配列についても、比較的短時間で整列が完了します。\nなお、現時点で本異常性が発生する具体的な機序は解明されていません。補遺を参照。",
-      "summary_basis_type": "description",
-      "tags": [
-        "jp",
-        "keter",
-        "scp",
-        "削除通知",
-        "未収容",
-        "確率"
-      ],
-      "rating": -22,
-      "vote_count": 22,
-      "revision_count": 3,
-      "comment_count": 3,
-      "content_hash": "sha256:d4dee453d4f984e61fd330a101166f474147a23c23b279e711b16762c4d0dcf4",
-      "has_text_content": true,
-      "text_content_length": 5881,
-      "first_seen_at_jst": "2026-12-01T18:54:15.748636+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470151325"
     },
     {
       "wikidot_id": "1470150209",
@@ -1834,8 +1889,8 @@
         "jp",
         "tale"
       ],
-      "rating": 23,
-      "vote_count": 25,
+      "rating": 24,
+      "vote_count": 26,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:bc13d3bff52f069e776b1c0c165b3234e761d80abbcb0fc5548acffc56ff3dc1",
@@ -2432,8 +2487,8 @@
         "変容",
         "_イベント1"
       ],
-      "rating": 1,
-      "vote_count": 29,
+      "rating": 2,
+      "vote_count": 30,
       "revision_count": 3,
       "comment_count": 2,
       "content_hash": "sha256:6ee29f9e27b1270ae32062f5ef6dd87de68bd603c7949d6ef82019ca69a780a0",
@@ -3206,8 +3261,8 @@
         "認識災害",
         "crom:series-6"
       ],
-      "rating": 3,
-      "vote_count": 3,
+      "rating": 4,
+      "vote_count": 4,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:9e99375502c1dd6b0dac77fcf1528ec099dd1b6fa0deceee42c3f812b222fff3",
@@ -3858,8 +3913,8 @@
         "精神影響",
         "_イベント4"
       ],
-      "rating": 25,
-      "vote_count": 31,
+      "rating": 24,
+      "vote_count": 32,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:a959c5260e18edaf0099748610c5a43268592366859cb03e19e1578f2991c298",
@@ -3963,8 +4018,8 @@
         "知性",
         "種族"
       ],
-      "rating": 15,
-      "vote_count": 29,
+      "rating": 14,
+      "vote_count": 30,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:784afc3555d31f18cba67ce7e23ead70693aa52afad6543ae59281b4a64ba041",
@@ -4749,8 +4804,8 @@
         "定命種エミュレータ事例集",
         "_イベント3"
       ],
-      "rating": 22,
-      "vote_count": 42,
+      "rating": 23,
+      "vote_count": 43,
       "revision_count": 3,
       "comment_count": 3,
       "content_hash": "sha256:5b50879877bd27792435ff4c284ce9ccf96d152094b0b2b61ceae20b80af0efc",
@@ -6185,7 +6240,7 @@
         "_イベント3"
       ],
       "rating": 49,
-      "vote_count": 55,
+      "vote_count": 57,
       "revision_count": 7,
       "comment_count": 2,
       "content_hash": "sha256:366642e2e1f8da318eb1a337eb7a9d8a83c7e888a40485fc09ca126b033bf573",
@@ -7289,8 +7344,8 @@
         "聴覚",
         "_イベント3"
       ],
-      "rating": 45,
-      "vote_count": 63,
+      "rating": 46,
+      "vote_count": 64,
       "revision_count": 3,
       "comment_count": 2,
       "content_hash": "sha256:1080c0cc1daa66d350b25d6b981a4fdfc8f569298db4989960a1f475607e2bb8",
@@ -8467,218 +8522,6 @@
       "baseline": false,
       "is_new_this_run": false,
       "notification_id": "1469779116"
-    },
-    {
-      "wikidot_id": "1469778323",
-      "page_name": "iceberg-never-uses-the-bathtub-again",
-      "url": "https://scp-jp.wikidot.com/iceberg-never-uses-the-bathtub-again",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "CN",
-      "source_branch_basis": "original_url",
-      "genre": "Tale",
-      "article_title": "アイスバーグは二度と浴槽を使うことはなかった。",
-      "subtitle": null,
-      "authors": [],
-      "original_title": "Iceberg再也没有用过浴缸",
-      "original_url": "https://scp-wiki-cn.wikidot.com/iceberg-never-uses-the-bathtub-again",
-      "original_authors": [
-        "jw1122(アカウント削除済)"
-      ],
-      "original_year": "2025",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "InsomniaNEMU"
-      ],
-      "translators": [
-        "InsomniaNEMU"
-      ],
-      "created_at_utc": "2026-11-04T10:12:26.000Z",
-      "created_at_jst": "2026-11-04T19:12:26+09:00",
-      "created_by": "InsomniaNEMU",
-      "content_warnings": [],
-      "summary_basis": "疲労の溜まった一日を終えて、アイスバーグは熱い湯を張った浴槽の中で足を組み、ぼんやりと今日の業務を振り返っていた。\nああ、ギアーズは今日も「昇進したい」とほのめかしたのに取り合わなかったな。ああ、今日もブライトは書類仕事を僕に押し付けて光の速さで姿を消しやがったな。ああ、帰りに寄った洋菓子店では、一番好きなチョコケーキが店に入るほんの一瞬前に売り切れたな……待て、これは業務の内に入らないぞ。\nアイスバーグは重くなったまぶたをこすった。思考は霞がかかったようにぼんやりとしていた。作業量が増えた訳じゃないのに、今日の仕事はいつもより疲れた気がする。\nいつになったら昇進出来るのだろう。アイスバーグは癖で浴槽の脇に置いた携帯電話を手に取ったが、通知は一つもなかった。退屈そうに画面を二、三度スクロールして、元の場所へ戻す。\nその後の彼には、もはや上下のまぶたを開く力も残っていなかった。\nそれからどれほど経ったのか、けたたましい着信音がアイスバーグを叩き起こした。彼は跳ね起き、電話のある方を見やると、浴槽から飛び出した。長年、財団での業務で鍛えられたすさまじい反応速度で、彼は迷いなく通話ボタンを押した。\n遠くからギアーズの声が聞こえた。アイスバーグははじめ、Kクラス、あるいはそれに匹敵する深刻な収容違反が発生したのかと考えた。ギアーズがこんな時間に電話をかけてくることはあり得ないからだ。しかし、当の本人はその推測を否定し、奈落へ沈みかけていた彼の心は、少しずつ持ち直していった。\n「私は年を取りつつあります。」電話の向こうでギアーズがゆっくりと口を開いた。「ムースも管理官という立場で業務に次第に手が回らなくなってきているようです。」\nアイスバーグは目を見開いた。胸の中では心臓が激しく脈打ち、まだ裸のままの身体は70度くらいまで温度が跳ね上がったようだった。こんな状況を想像したことがなかった訳じゃない。ギアーズは年を重ね、いずれ現在の職務をまっとう出来なくなる日が来る。ムースもまた、増え続ける重い業務負担に耐えられなくなるだろう。その時には誰かが……ある一人の人間がサイト-19の管理官として彼女の後を継ぎ、同時にギアーズの職務も引き受けることになるだろう。その人物が、アイスバーグ以外にいるだろうか？実際のところ、クリアランスレベル2にも関わらず、彼はすでに管理官の仕事を熟知しており、その大部分に関与してきたのだ。\n「O5評議会での協議の結果、サイト-19の管理官はあなたが務めることに決定しました。私の職務もすべてあなたが引き継ぎます。」ギアーズは感情を交えずにそう言ったが、アイスバーグはその声の奥に微かな安堵の気配を感じ取ることが出来た。\n電話を切るとアイスバーグは素早く立ち上がり、氷の破片を身体から払い落とし、服を着た ― 新しく支給されたばかりで、まだ数えるほどしか袖を通していない白衣を。それから、普段は勿体なくてあまり使わない上質な靴墨を使って丹念に革靴を磨き上げ、艶やかな光を宿らせる。最後に、宿舎の扉をくぐる直前、アイスバーグは鏡の前に立ち、氷山のように白い髪を一本一本確かめるように丁寧に整髪料を塗り込んだ。\n\nサイト-19の正門前には鮮やかな赤い絨毯が敷かれていた。アイスバーグは最初こそやや気おくれしたものの、意を決すると、この就任式のために用意された深紅の道へと足を踏み出した。財団史上最も偉大な若きサイト管理官となるその男は敷地に入る直前、ふと顔を上げる。頭上にはひときわ大きな横断幕が掲げられ、その脇にいくつかの小さな鈴が飾られていた。\n横断幕にはこう記されていた。\n「卓越した功績を上げたアイスバーグ博士の管理官就任を心から歓迎します！！！」\n三つ並んだ赤い感嘆符。それを見つめた瞬間、アイスバーグの高揚はさらに加速した。今や体温が700℃くらいまで高まっているような気がする。眩暈がして、視界に火花が散りそうだ。こんな光景は何度も思い描いてきたはずなのに、実際にその場に立って味わう胸の高鳴りは想像で再現できるものではなかった。誰かが差し出したシャンパンを一口含んでから、彼は夢を見ているんじゃないかと自分の手を思い切りつねってみた。\nこれは夢じゃない、アイスバーグは確かな圧迫感と痛みを感じていた。それが、周囲の状況すべてが紛れもない現実だとい…",
-      "summary_basis_type": "opening",
-      "tags": [
-        "cn",
-        "tale",
-        "アイスバーグ博士",
-        "ギアーズ博士"
-      ],
-      "rating": 15,
-      "vote_count": 15,
-      "revision_count": 2,
-      "comment_count": 2,
-      "content_hash": "sha256:052511c9def0f706ca2e279cab326f1dc954139ef71a4fceaef59984ee3e687b",
-      "has_text_content": true,
-      "text_content_length": 7104,
-      "first_seen_at_jst": "2026-11-05T10:26:39.788602+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1469778323"
-    },
-    {
-      "wikidot_id": "1469777016",
-      "page_name": "joke-scps-id",
-      "url": "https://scp-jp.wikidot.com/joke-scps-id",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "source_branch_tag"
-      ],
-      "source_branch": "ID",
-      "source_branch_basis": "tag",
-      "genre": "ハブ",
-      "article_title": "Joke SCP-ID",
-      "subtitle": null,
-      "authors": [],
-      "original_title": null,
-      "original_url": null,
-      "original_authors": [
-        "SCP財団"
-      ],
-      "original_year": null,
-      "translation_year": null,
-      "translation_responsible": [],
-      "translators": [],
-      "created_at_utc": "2026-11-04T04:12:30.000Z",
-      "created_at_jst": "2026-11-04T13:12:30+09:00",
-      "created_by": "poshirona",
-      "content_warnings": [],
-      "summary_basis": "本ページはSCPコミュニティのために作成され，元の著作者の了承のもとSCP財団に帰属しています．\n本ページの管理はサイトスタッフに委任されています．\n\nこれはSCP Wikiの全「ジョーク」記事の目次だ。もしジョークSCPを投稿したいなら、次のことを念頭に置いてくれ:\n\nジョークSCPは面白くなきゃいけない。 サイトメンバーは面白くないと思ったジョークにはおおむね、マイナス票を入れる。\nポップ／カルチャーやTVゲームをそのまんま参照しただけのはダメ。 神話や言い伝えに関するメインシリーズのSCP同様、そいつにちょうどいい量の財団風味の一ひねりを加えないと上手くはいかない。エヴァンゲリオンものやポータルガンものはまるっきり水準未満だ。\nジョーク目録はメインシリーズに適わないアイデアのゴミ箱じゃない。 ジョークSCPはメインシリーズのSCPよりたいてい書くのが難しいものだし、新参の作者が書くには(人間型SCPやKeter級オブジェクト同様)難しいものトップ3の一つだ。\n\nSCP- -J-ID- タイトルを付けるのが面倒",
-      "summary_basis_type": "overview",
-      "tags": [
-        "id",
-        "ハブ",
-        "メタデータ"
-      ],
-      "rating": 9,
-      "vote_count": 11,
-      "revision_count": 1,
-      "comment_count": 0,
-      "content_hash": "sha256:563e3d047b6f75c537960388022bbe3595f9f37bbdd6ccc1593e7552a4bb82db",
-      "has_text_content": true,
-      "text_content_length": 518,
-      "first_seen_at_jst": "2026-11-05T10:26:39.788602+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1469777016"
-    },
-    {
-      "wikidot_id": "1469777008",
-      "page_name": "scp-series-id",
-      "url": "https://scp-jp.wikidot.com/scp-series-id",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "source_branch_tag"
-      ],
-      "source_branch": "ID",
-      "source_branch_basis": "tag",
-      "genre": "ハブ",
-      "article_title": "SCP-ID一覧",
-      "subtitle": null,
-      "authors": [],
-      "original_title": null,
-      "original_url": null,
-      "original_authors": [
-        "SCP財団"
-      ],
-      "original_year": null,
-      "translation_year": null,
-      "translation_responsible": [],
-      "translators": [],
-      "created_at_utc": "2026-11-04T04:08:52.000Z",
-      "created_at_jst": "2026-11-04T13:08:52+09:00",
-      "created_by": "poshirona",
-      "content_warnings": [],
-      "summary_basis": "本ページはSCPコミュニティのために作成され，元の著作者の了承のもとSCP財団に帰属しています．\n本ページの管理はサイトスタッフに委任されています．\n\n目次\nSCP運営情報\nSCP-ID一覧\n001 - 099\n100 - 199\n200 - 299\n300 - 399\n400 - 499\n500 - 599\n600 - 699\n700 - 799\n800 - 899\n900 - 999\nコンテンツアーカイブ\n\nSCP運営情報\n\nセキュリティクリアランス\nSCPオブジェクトクラス\nセキュリティ施設\n所属部隊\n\nSCP-ID一覧\n\n001 - 099\n\nSCP-003-ID - 友よ、お前の嫁は本物だ。\nSCP-027-ID - 部屋\nSCP-079-ID - 株式会社ハンタム\n\n100 - 199\n\n200 - 299\n\n300 - 399\n\n400 - 499\n\n500 - 599\n\n600 - 699\n\n700 - 799\n\n800 - 899\n\n900 - 999\n\nコンテンツアーカイブ\n\nJoke SCP-ID - このサイトにおける最も素晴らしい記事のいくつかはクレバーであり、滑稽なものです。あなたのジョークがそうであるか投稿前に確認するように。",
-      "summary_basis_type": "overview",
-      "tags": [
-        "id",
-        "ハブ",
-        "メタデータ"
-      ],
-      "rating": 11,
-      "vote_count": 11,
-      "revision_count": 4,
-      "comment_count": 0,
-      "content_hash": "sha256:2ff0d74d5ecb02302202e93094c5f55e35a5b4be7750fb89647a11f8fedb07ea",
-      "has_text_content": true,
-      "text_content_length": 592,
-      "first_seen_at_jst": "2026-11-05T10:26:39.788602+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1469777008"
-    },
-    {
-      "wikidot_id": "1469776717",
-      "page_name": "scp-4293",
-      "url": "https://scp-jp.wikidot.com/scp-4293",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "SCP報告書",
-      "article_title": "SCP-4293",
-      "subtitle": "一人の誉れに捧ぐ、耐え難き孤独の記録",
-      "authors": [],
-      "original_title": "SCP-4293 - In One Man’s Honour, A Dossier Of unBÄRable Solitude",
-      "original_url": "https://scp-wiki.wikidot.com/scp-4293",
-      "original_authors": [
-        "Jack Ike"
-      ],
-      "original_year": "2018",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "AyuMashi"
-      ],
-      "translators": [
-        "AyuMashi"
-      ],
-      "created_at_utc": "2026-11-04T03:09:17.000Z",
-      "created_at_jst": "2026-11-04T12:09:17+09:00",
-      "created_by": "AyuMashi",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-3924は、ヘレニック海溝1周辺の超深海帯を徘徊する移動性の潜水物体です。SCP-3924は通常、時速40km、海面下4,450～4,980mの深度を航行していますが、最高で時速55337km2、深度5,250mに到達することが可能です。これまでのすべての遭遇事例において、SCP-3924は視認による観測を回避しており、そのため、おおよその外見はソナー画像（上図）によってのみ判明しています。\n\nSCP-3924は、その時々の「状態」に応じた正体不明の音を絶えず発しています。SCP-3924が受動的に徘徊している場合と、積極的に戦闘状態にある場合では音響特性が変化しますが、SCP-3924が音を発することを止めることは決してありません。（補遺IIIを参照。）SCP-3924が通常活動する深度では、これらの音は海水による影響を強く受けて歪んでいます。しかし、継続中の音響分析によって複数の音の間に一定のリズムが存在することが確認されており、これらが音楽的な性質を持つ可能性が示唆されています。現時点では、発声に典型的なパターンは確認されていません。\nヘレニック海溝周辺海域において、船舶が水深4,100mに接近すると、SCP-3924は能動状態へ移行し、直ちに進路を変更して当該船舶を迎撃するとともに、この状態に固有の別種の音響信号を接近する船舶へ直接発信します。これは、船舶がその時々で変動する基準深度より浅い位置へ浮上するまで継続します。3\n問題となる船舶が水深4,100mより深く潜航すると、SCP-3924は敵対状態となり、焼夷魚雷および／または浮上式機雷を用いて攻撃を開始します。SCP-3924は、船舶が水深4,100mより深い位置にとどまる時間が長くなるほど、また船舶がより深く潜航するほど、さらに船舶側が反撃を強めるほど（反撃した場合）、戦術を次第に苛烈なものへと変化させます。SCP-3924は、侵入した船舶が水深4,100mより浅い場所へ浮上するか、あるいは壊滅的な損傷を受けて破壊されるまで攻撃を継続します。SCP-3924の主たる戦術はバラストタンク4を破壊することに重点を置いていると見られるため、後者が最も一般的な結末となっています。船舶が4,100mの基準深度より浅い場所へ浮上すると、SCP-3924は直ちに攻撃を中止します。ただし、その後も船舶が「十分な深度」まで浮上するまで、能動状態を維持します。\n\nSCP-3924は、接近する船舶が存在しない場合でも、周期的に能動／敵対状態へ移行します。このような場合、SCP-3924は自らと海底との間に存在する正体不明の物体／実体に対して、音響信号を発信し、攻撃しているように見えます。現時点まで、ソナーによってそのような物体／実体が検出されたことはありません。\n補遺I: インシデント3924-A\n2018年1月9日、SCP-3924が敵対状態へ移行し、海底に向けて攻撃を開始しました。この間、SCP-3924が別の対象にかかりきりになっている隙を利用し、数百km離れた地点から、ヘレニック海溝の海底への到達を目的とした事前準備済みの無人潜水艇が投入されました。\n\n潜水艇が水深4,100mを超えた直後、SCP-3924はそれまで潜水艇を認識していた様子がなかったにもかかわらず、即座にその方向へ魚雷を発射し始めました。しかし、SCP-3924は潜水艇を迎撃しようとはせず、どうやら自身の下方に存在する、目視不能な脅威への対処を優先していたものと考えられます。\n13分後、SCP-3924は海底に向けた攻撃を停止し、直ちに潜水艇（この時点で水深4,954mに到達）へ向けて進路を変更しました。SCP-3924は急速に加速して時速337kmに達し、数分以内に潜水艇へ到達してこれを破壊しました。この際のソナー観測では、この機動中にSCP-3924の船体の一部が剥離・脱落していることが確認されています。\nその後、SCP-3924は水深4,500mまで浮上し、海面上の船舶を損傷または沈没させることを目的として浮上式機雷の展開を開始しました。[データ削除済み]、[データ削除済み]、および[データ削除済み]が重大な損傷を受け、沈没しました。SCP-3924はさらに3時間にわたって海面上の船舶に対して敵…",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "k-クラスシナリオ",
-        "keter",
-        "scp",
-        "メタ",
-        "人間型",
-        "敵対的",
-        "生命",
-        "瞬間移動",
-        "知性",
-        "非実体",
-        "crom:series-5"
-      ],
-      "rating": -8,
-      "vote_count": 8,
-      "revision_count": 13,
-      "comment_count": 4,
-      "content_hash": "sha256:72cf1c90375488473dbff9c82708b6bae39ac1d08d267044d052defa7a56a5bd",
-      "has_text_content": true,
-      "text_content_length": 26657,
-      "first_seen_at_jst": "2026-11-05T10:26:39.788602+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1469776717"
     }
   ]
 }
