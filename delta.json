@@ -1,13 +1,60 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-04T10:38:05.445286+00:00",
-  "generated_at_jst": "2026-12-04T19:38:05.445286+09:00",
+  "generated_at_utc": "2026-12-05T02:52:45.406502+00:00",
+  "generated_at_jst": "2026-12-05T11:52:45.406502+09:00",
   "retention_hours": 168,
   "new_this_run_ids": [
-    "1470178594",
-    "1470179247"
+    "1470179918"
   ],
   "articles": [
+    {
+      "wikidot_id": "1470179918",
+      "page_name": "scp-4135-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4135-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-4135-JP",
+      "subtitle": "(フォーエバーレディーシャープペンシル)",
+      "authors": [
+        "Case_1991"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-04T09:00:07.000Z",
+      "created_at_jst": "2026-12-04T18:00:07+09:00",
+      "created_by": "Case_1991",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-4135-JPは██社が製造、販売する0.5mm芯のシャープペンシルに類似した外見を持つオブジェクトです。SCP-4135-JPは芯を交換することなく、同一の芯を出し続ける異常性を有しています。芯は最大25m以上まで確認されており、その長さに制限はないと考えられています。パーツの取り外し及び解体が不可能となっており、赤外線等による内部の状態確認は不可能でありはその構造及び原理は一切判明していまんが、上記の記録から内部は異常空間となっていると推測されます。",
+      "summary_basis_type": "description",
+      "tags": [
+        "jp",
+        "safe",
+        "scp",
+        "削除通知"
+      ],
+      "rating": -19,
+      "vote_count": 19,
+      "revision_count": 7,
+      "comment_count": 2,
+      "content_hash": "sha256:c08fc2628dd28d479aab2e5bcfa582e02bf682429f72f494d251e6bfd332ea36",
+      "has_text_content": true,
+      "text_content_length": 1618,
+      "first_seen_at_jst": "2026-12-05T11:52:45.406502+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470179918"
+    },
     {
       "wikidot_id": "1470179247",
       "page_name": "scp-4472-jp",
@@ -49,8 +96,8 @@
         "蘇生",
         "血液"
       ],
-      "rating": 6,
-      "vote_count": 10,
+      "rating": 9,
+      "vote_count": 17,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:2f5d1d09957e1d95deb19216b5220d547f1476c80ed743c180c53d4b33475c1f",
@@ -58,7 +105,7 @@
       "text_content_length": 2778,
       "first_seen_at_jst": "2026-12-04T19:38:05.445286+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470179247"
     },
     {
@@ -101,8 +148,8 @@
         "概念",
         "法律"
       ],
-      "rating": 12,
-      "vote_count": 18,
+      "rating": 21,
+      "vote_count": 27,
       "revision_count": 2,
       "comment_count": 3,
       "content_hash": "sha256:7016891e334af0ce7a6dc610de5feccfeaa6a586a4cf52a7d3fa7c9fea2204d0",
@@ -110,7 +157,7 @@
       "text_content_length": 1652,
       "first_seen_at_jst": "2026-12-04T19:38:05.445286+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470178594"
     },
     {
@@ -155,8 +202,8 @@
         "on-guard-43",
         "アートワーク"
       ],
-      "rating": 8,
-      "vote_count": 8,
+      "rating": 9,
+      "vote_count": 9,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:0b48663014442e6fb0456f9d8d84a35aaac35fb7e993354f3b895e1f3a57d881",
@@ -209,8 +256,8 @@
         "malo",
         "アートワーク"
       ],
-      "rating": 5,
-      "vote_count": 7,
+      "rating": 6,
+      "vote_count": 8,
       "revision_count": 5,
       "comment_count": 2,
       "content_hash": "sha256:9fd67d00f55279555526214f291cc3095f2666e887e24914fed387902279d926",
@@ -257,8 +304,8 @@
         "チームコン26",
         "ハブ"
       ],
-      "rating": 41,
-      "vote_count": 41,
+      "rating": 47,
+      "vote_count": 47,
       "revision_count": 8,
       "comment_count": 1,
       "content_hash": "sha256:9f38263bac08872f7e0d5b17503b6ab91a332bed17ba4799e44f2bc6ee18a177",
@@ -358,8 +405,8 @@
         "scp",
         "削除通知"
       ],
-      "rating": -19,
-      "vote_count": 21,
+      "rating": -21,
+      "vote_count": 23,
       "revision_count": 4,
       "comment_count": 1,
       "content_hash": "sha256:bba46915602e58c9b051d7bb6712e2f40798d402f08af063edb34fb69042554f",
@@ -1198,8 +1245,8 @@
         "en",
         "アートワーク"
       ],
-      "rating": 10,
-      "vote_count": 12,
+      "rating": 11,
+      "vote_count": 13,
       "revision_count": 4,
       "comment_count": 1,
       "content_hash": "sha256:b1a5c6a05382aac4a5ec771526797413fddd5dc24c4edfe77d4aab865ea15747",
@@ -1467,8 +1514,8 @@
         "アートワーク",
         "オールドマン"
       ],
-      "rating": -21,
-      "vote_count": 23,
+      "rating": -22,
+      "vote_count": 24,
       "revision_count": 2,
       "comment_count": 2,
       "content_hash": "sha256:1f583fd87df77dc4ab16bfc87f3fdac8bfe801500a61e2859e38d6d1eb562e7f",

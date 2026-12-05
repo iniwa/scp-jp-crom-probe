@@ -1,9 +1,57 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-04T10:38:05.445286+00:00",
-  "generated_at_jst": "2026-12-04T19:38:05.445286+09:00",
+  "generated_at_utc": "2026-12-05T02:52:45.406502+00:00",
+  "generated_at_jst": "2026-12-05T11:52:45.406502+09:00",
   "window_days": 30,
   "articles": [
+    {
+      "wikidot_id": "1470179918",
+      "page_name": "scp-4135-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4135-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-4135-JP",
+      "subtitle": "(フォーエバーレディーシャープペンシル)",
+      "authors": [
+        "Case_1991"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-04T09:00:07.000Z",
+      "created_at_jst": "2026-12-04T18:00:07+09:00",
+      "created_by": "Case_1991",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-4135-JPは██社が製造、販売する0.5mm芯のシャープペンシルに類似した外見を持つオブジェクトです。SCP-4135-JPは芯を交換することなく、同一の芯を出し続ける異常性を有しています。芯は最大25m以上まで確認されており、その長さに制限はないと考えられています。パーツの取り外し及び解体が不可能となっており、赤外線等による内部の状態確認は不可能でありはその構造及び原理は一切判明していまんが、上記の記録から内部は異常空間となっていると推測されます。",
+      "summary_basis_type": "description",
+      "tags": [
+        "jp",
+        "safe",
+        "scp",
+        "削除通知"
+      ],
+      "rating": -19,
+      "vote_count": 19,
+      "revision_count": 7,
+      "comment_count": 2,
+      "content_hash": "sha256:c08fc2628dd28d479aab2e5bcfa582e02bf682429f72f494d251e6bfd332ea36",
+      "has_text_content": true,
+      "text_content_length": 1618,
+      "first_seen_at_jst": "2026-12-05T11:52:45.406502+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470179918"
+    },
     {
       "wikidot_id": "1470179247",
       "page_name": "scp-4472-jp",
@@ -45,8 +93,8 @@
         "蘇生",
         "血液"
       ],
-      "rating": 6,
-      "vote_count": 10,
+      "rating": 9,
+      "vote_count": 17,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:2f5d1d09957e1d95deb19216b5220d547f1476c80ed743c180c53d4b33475c1f",
@@ -54,7 +102,7 @@
       "text_content_length": 2778,
       "first_seen_at_jst": "2026-12-04T19:38:05.445286+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470179247"
     },
     {
@@ -97,8 +145,8 @@
         "概念",
         "法律"
       ],
-      "rating": 12,
-      "vote_count": 18,
+      "rating": 21,
+      "vote_count": 27,
       "revision_count": 2,
       "comment_count": 3,
       "content_hash": "sha256:7016891e334af0ce7a6dc610de5feccfeaa6a586a4cf52a7d3fa7c9fea2204d0",
@@ -106,7 +154,7 @@
       "text_content_length": 1652,
       "first_seen_at_jst": "2026-12-04T19:38:05.445286+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470178594"
     },
     {
@@ -151,8 +199,8 @@
         "on-guard-43",
         "アートワーク"
       ],
-      "rating": 8,
-      "vote_count": 8,
+      "rating": 9,
+      "vote_count": 9,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:0b48663014442e6fb0456f9d8d84a35aaac35fb7e993354f3b895e1f3a57d881",
@@ -205,8 +253,8 @@
         "malo",
         "アートワーク"
       ],
-      "rating": 5,
-      "vote_count": 7,
+      "rating": 6,
+      "vote_count": 8,
       "revision_count": 5,
       "comment_count": 2,
       "content_hash": "sha256:9fd67d00f55279555526214f291cc3095f2666e887e24914fed387902279d926",
@@ -253,8 +301,8 @@
         "チームコン26",
         "ハブ"
       ],
-      "rating": 41,
-      "vote_count": 41,
+      "rating": 47,
+      "vote_count": 47,
       "revision_count": 8,
       "comment_count": 1,
       "content_hash": "sha256:9f38263bac08872f7e0d5b17503b6ab91a332bed17ba4799e44f2bc6ee18a177",
@@ -354,8 +402,8 @@
         "scp",
         "削除通知"
       ],
-      "rating": -19,
-      "vote_count": 21,
+      "rating": -21,
+      "vote_count": 23,
       "revision_count": 4,
       "comment_count": 1,
       "content_hash": "sha256:bba46915602e58c9b051d7bb6712e2f40798d402f08af063edb34fb69042554f",
@@ -1144,8 +1192,8 @@
         "en",
         "アートワーク"
       ],
-      "rating": 10,
-      "vote_count": 12,
+      "rating": 11,
+      "vote_count": 13,
       "revision_count": 4,
       "comment_count": 1,
       "content_hash": "sha256:b1a5c6a05382aac4a5ec771526797413fddd5dc24c4edfe77d4aab865ea15747",
@@ -1413,8 +1461,8 @@
         "アートワーク",
         "オールドマン"
       ],
-      "rating": -21,
-      "vote_count": 23,
+      "rating": -22,
+      "vote_count": 24,
       "revision_count": 2,
       "comment_count": 2,
       "content_hash": "sha256:1f583fd87df77dc4ab16bfc87f3fdac8bfe801500a61e2859e38d6d1eb562e7f",
@@ -5740,8 +5788,8 @@
         "適応",
         "_イベント2"
       ],
-      "rating": 103,
-      "vote_count": 119,
+      "rating": 104,
+      "vote_count": 120,
       "revision_count": 3,
       "comment_count": 7,
       "content_hash": "sha256:34926ad8d52432e887720d5b4832e9d281373672959dcc000e0d63fa9dc96520",
@@ -5792,8 +5840,8 @@
         "xmas2026",
         "_イベント3"
       ],
-      "rating": 22,
-      "vote_count": 58,
+      "rating": 23,
+      "vote_count": 59,
       "revision_count": 7,
       "comment_count": 3,
       "content_hash": "sha256:39eb8964b96159c12735a2e5f0be55b72d76829eb32b1f68d51e454822d12c23",
@@ -6178,8 +6226,8 @@
         "_イベント3",
         "_イベント4"
       ],
-      "rating": 25,
-      "vote_count": 29,
+      "rating": 26,
+      "vote_count": 30,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:21210157efbbc2cd298da85f90cfe8cd459aa10e984b62ac76e72f9e5e62033e",
@@ -7768,8 +7816,8 @@
         "気体",
         "_イベント1"
       ],
-      "rating": 36,
-      "vote_count": 44,
+      "rating": 37,
+      "vote_count": 45,
       "revision_count": 4,
       "comment_count": 3,
       "content_hash": "sha256:c7770a89a9ab1b693e376f4cc1e73341ec35d5e2d21cc956cd8af9e7d206e579",
@@ -8404,124 +8452,6 @@
       "baseline": false,
       "is_new_this_run": false,
       "notification_id": "1469783984"
-    },
-    {
-      "wikidot_id": "1469781203",
-      "page_name": "scp-1730-j",
-      "url": "https://scp-jp.wikidot.com/scp-1730-j",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "SCP報告書",
-      "article_title": "SCP-1730-J",
-      "subtitle": "サイト-1337に何が起こったか？",
-      "authors": [],
-      "original_title": "What Happened to Site-1337?",
-      "original_url": "https://scp-wiki.wikidot.com/scp-1730-j",
-      "original_authors": [
-        "Erminustay"
-      ],
-      "original_year": "2026",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "Tetsu1"
-      ],
-      "translators": [
-        "Tetsu1"
-      ],
-      "created_at_utc": "2026-11-05T00:02:13.000Z",
-      "created_at_jst": "2026-11-05T09:02:13+09:00",
-      "created_by": "Tetsu1",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-1730-Jはアメリカ/メキシコ国境から数キロメートル北に位置する大規模施設です。当初アラスカ州ノーム近郊に建設予定だったものの、より大規模かつ先進的なサイト-8008を優先する形で建造が中止された収容施設であるサイト-1337に酷似しています。SCP-1730-Jがどのようにして今の状態になったかは判明していません。\nサイト-1337の設計図とドローンによる直接観察によると、SCP-1730-Jは複数の建物と複数の地下階から構成されており、最も注目すべき点として、メインアトリウムに巨大な扉が設置されています。\nSCP-1730-Jについて他に有意義な情報が得られなかったため、機動部隊シグマ-67（\"マッド・シッターズ\"）が徒歩で施設を探索するよう命じられました。",
-      "summary_basis_type": "description",
-      "tags": [
-        "decommissioned",
-        "en",
-        "scp",
-        "コメディ",
-        "ジョーク",
-        "建造物",
-        "異次元",
-        "空間",
-        "財団製"
-      ],
-      "rating": 4,
-      "vote_count": 14,
-      "revision_count": 1,
-      "comment_count": 2,
-      "content_hash": "sha256:253a89833b8410db968d3c2c9486eeff2fbac340c324d533230f9371c8808a7c",
-      "has_text_content": true,
-      "text_content_length": 5423,
-      "first_seen_at_jst": "2026-11-05T10:26:39.788602+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1469781203"
-    },
-    {
-      "wikidot_id": "1469779116",
-      "page_name": "scp-027-id",
-      "url": "https://scp-jp.wikidot.com/scp-027-id",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "ID",
-      "source_branch_basis": "tag",
-      "genre": "SCP報告書",
-      "article_title": "SCP-027-ID",
-      "subtitle": "部屋",
-      "authors": [],
-      "original_title": "SCP-027-ID - Kamar",
-      "original_url": "https://scp-id.wikidot.com/scp-027-id",
-      "original_authors": [
-        "T-thalia"
-      ],
-      "original_year": "2026",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "KorekApi26"
-      ],
-      "translators": [
-        "KorekApi26"
-      ],
-      "created_at_utc": "2026-11-04T12:53:05.000Z",
-      "created_at_jst": "2026-11-04T21:53:05+09:00",
-      "created_by": "KorekApi26",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-027-IDはサイト-77に突如として出現した、広さ3 x 4 mの寝室です。部屋内部には、動物のぬいぐるみ数個が上に置かれたシングルベッド1台、本ならびに服の入ったクローゼット1台、そして大きな箱に入れられた玩具一式が備えられています。適当な空調装置がないにも関わらず、その室温は23 ℃に保たれています。\n\n快適さ、君が最初に感じたのはそれだった。君は戸を閉じて、周囲に注意を向けてみる。特別なものはない。おもちゃに絵本にマンガがあるだけの、普通の部屋だ。君はベッドの上に座って、自分の行動についてふたたび考える。\n「どうしてここにいるのだろう？」「大丈夫なのだろうか？」「怒っているだろうか？」君は同じ質問を繰り返す。周囲に注意を向けると、ぬいぐるみがベッドの上で積み重なっている。そばに塗り絵があって、どうやらまだ使われていないらしい。君がそれを手に取ってみると、ニワトリの絵のようだった。戸棚を見ると、中にはマンガが数冊ある。背表紙を見て一冊取り出す。君はこのマンガを持っていた。ぱらぱらと中を見てから、元に戻す。\n腹がねじれる感覚がますます強まっている。君は周りのことを鮮明に考えられない。君はベッドでしばらく眠る。そしてついに、それはやってきた。\n\nSCP-027-ID内部に進入した人物には、著しい精神的退行が観察されます。10分間で被験者の精神年齢は8～9歳児相当にまで減退します。その際、被験者はSCP-027-ID内部において本を読む、絵を描く、あるいは部屋に置かれている玩具やぬいぐるみで遊ぶなどの行動をします。複数の人物が同時にSCP-027-IDの異常性に影響される場合、周囲の状況に注意を向けることなく、各々で行動する傾向がありますが、反対に被験者グループが集団で行動する場合もあります。\n\n君は起き上がり、ベッドの下にある箱を開ける。車のおもちゃがいっぱいだ。君はそれを取り出し、並べてみる。小さいものから大きいもの順に。それから飛行機のおもちゃを取り出し、手で飛ばす。君は遊び続ける、良い子のように遊び続ける。静かに、良い子のように静かに。\n君はそこにいるというだけで幸せだ。\n\n被験者がSCP-027-ID内部で遊んでいる際、「穏やか」な気分になることが報告されています。そのため被験者は、自身で部屋を出たいと思うか強制的に退出させられるまで、部屋を出ることはありません。\n\n君はもう随分とここにいるようだ。君はまたベッドで眠る、今度は大きな猫のぬいぐるみを抱きながら。猫は本物の猫のようだった。君は猫を撫で、前足を揉み、そして抱きしめる。君は穏やかな気分になっている。\n君の頭はおもちゃとぬいぐるみとマンガとその他のもので、埋め尽くされている。君はこの部屋にずっといたいと思う。けれども遠くから声が聞こえてくる。\n「さあここから出よう、ここは私たちの場所じゃなくなったのよ。いつまでもこんなことではいけません」\n君は座る。君は黙っている。君は行かなければならない。君は誰かが来ることを知っている。けれど君はどうして嫌なのだ？　なぜ出ないのだ？　怖いのか？　ここにいたっていいだろう？　ここは居心地がいいだろう？　ただ君はここで遊んで、遊んで、遊んで……\n\nSCP-027-ID内部から強制的に退出させようとした場合、被験者は軽度の反抗をみせます。そのうえで実際に連れ出した場合、被験者は約3時間にわたり泣きながらかんしゃくを起こします。その最中、被験者はSCP-027-ID内部に戻ろうとはしないことが記録されています。かんしゃくが終わると被験者は眠り、2～5時間後、通常の状態で起床します。\n\n3人が入る。呆気に取られた君を、3人が引っぱり出す。君は抗うことができない。3人は君を別の部屋に閉じ込める。君は泣く。\n君は泣く。みんなが来る。君は叫ぶ。みんなが見ている。みんなが外で話している。君をあざ笑っているのだろうか？　君はひざを強く握る。君の友達がいる。君の悪口を言っているのかもしれない。君はなにもできない。君は床に顔から倒れ込む。頭の中の声はますます大きくなる。嘲笑、軽蔑、金切り声。君はただ叫ぶ。声はますます大きくなる。君は後悔する。泣きながら君は喋ろうとする、「あそびたかっただけなの」「おこらないで」「ごめんなさい、ごめんなさい、…",
-      "summary_basis_type": "description",
-      "tags": [
-        "id",
-        "safe",
-        "scp",
-        "ダーク",
-        "建造物",
-        "精神影響",
-        "記憶影響"
-      ],
-      "rating": 14,
-      "vote_count": 18,
-      "revision_count": 1,
-      "comment_count": 2,
-      "content_hash": "sha256:43b29a69a358c3609f90577f786c3c79e40f9c8bc691c101c5aecd3a6c692165",
-      "has_text_content": true,
-      "text_content_length": 3094,
-      "first_seen_at_jst": "2026-11-05T10:26:39.788602+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1469779116"
     }
   ]
 }
