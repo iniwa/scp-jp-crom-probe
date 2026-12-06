@@ -2,50 +2,55 @@
   "schema_version": 1,
   "status": "degraded",
   "hotfix_version": "5.1.2",
-  "generated_at_utc": "2026-12-05T02:52:45.406502+00:00",
-  "generated_at_jst": "2026-12-05T11:52:45.406502+09:00",
-  "generated_date_jst": "2026-12-05",
-  "run_id": "47470071509",
+  "generated_at_utc": "2026-12-06T02:17:27.159273+00:00",
+  "generated_at_jst": "2026-12-06T11:17:27.159273+09:00",
+  "generated_date_jst": "2026-12-06",
+  "run_id": "47597434476",
   "repository": "iniwa/scp-jp-crom-probe",
   "mode": "incremental",
   "state_source": "previous_state",
   "query": {
     "endpoint": "https://apiv2.crom.avn.sh/graphql",
-    "since_utc": "2026-11-05T02:52:45.406502+00:00",
-    "since_jst": "2026-11-05T11:52:45.406502+09:00",
+    "since_utc": "2026-11-06T02:17:27.159273+00:00",
+    "since_jst": "2026-11-06T11:17:27.159273+09:00",
     "window_days": 30,
     "notification_retention_hours": 168,
     "snapshot_retention_days": 37,
     "truncated": false
   },
   "counts": {
-    "raw_recent_pages": 258,
+    "raw_recent_pages": 262,
     "content_candidates": 157,
-    "details_confirmed": 150,
-    "details_fetched": 8,
-    "details_reused": 149,
+    "details_confirmed": 149,
+    "details_fetched": 10,
+    "details_reused": 147,
     "detail_fetch_failures": 0,
     "classification_pending": 0,
-    "text_pending": 7,
-    "jp_originals": 40,
+    "text_pending": 8,
+    "jp_originals": 39,
     "translations": 110,
-    "new_this_run": 1,
-    "new_jp_originals": 1,
+    "new_this_run": 0,
+    "new_jp_originals": 0,
     "new_translations": 0,
-    "notification_candidates": 63,
-    "pending": 7,
+    "notification_candidates": 35,
+    "pending": 8,
     "rejected": {
-      "not_monitored_content": 97,
+      "not_monitored_content": 101,
       "excluded_tag": 4
     }
   },
   "rate_limit": {
     "first": 299800,
-    "last": 299344,
-    "minimum": 299344,
-    "request_count": 11
+    "last": 299330,
+    "minimum": 299330,
+    "request_count": 13
   },
   "pending_pages": [
+    {
+      "page_name": "art:scp-1730-writer-on-the-walls-playing-card-art",
+      "url": "https://scp-jp.wikidot.com/art:scp-1730-writer-on-the-walls-playing-card-art",
+      "reason": "text_content_not_ready"
+    },
     {
       "page_name": "sevengato-art-cafescip",
       "url": "https://scp-jp.wikidot.com/sevengato-art-cafescip",
@@ -83,6 +88,6 @@
     }
   ],
   "warnings": [
-    "7 page(s) are pending and were not marked as seen; they will be retried."
+    "8 page(s) are pending and were not marked as seen; they will be retried."
   ]
 }
