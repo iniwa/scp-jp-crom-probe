@@ -1,15 +1,349 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-11T10:53:30.372035+00:00",
-  "generated_at_jst": "2026-12-11T19:53:30.372035+09:00",
+  "generated_at_utc": "2026-12-12T11:01:00.852234+00:00",
+  "generated_at_jst": "2026-12-12T20:01:00.852234+09:00",
   "retention_hours": 168,
   "new_this_run_ids": [
-    "1470253146",
-    "1470256699",
-    "1470263794",
-    "1470263850"
+    "1470263951",
+    "1470265409",
+    "1470266606",
+    "1470267471",
+    "1470273261",
+    "1470276650"
   ],
   "articles": [
+    {
+      "wikidot_id": "1470276650",
+      "page_name": "scp-l599",
+      "url": "https://scp-jp.wikidot.com/scp-l599",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "SCP報告書",
+      "article_title": "SCP-L599",
+      "subtitle": "ホワイト・デー: 静かになったら",
+      "authors": [],
+      "original_title": "White Day: Once It's Quiet",
+      "original_url": "https://scp-wiki.wikidot.com/scp-l599",
+      "original_authors": [
+        "PlaguePJP"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Tetsu1"
+      ],
+      "translators": [
+        "Tetsu1"
+      ],
+      "created_at_utc": "2026-12-12T08:05:09.000Z",
+      "created_at_jst": "2026-12-12T17:05:09+09:00",
+      "created_by": "Tetsu1",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-L599は危機管理サービス及び緊急サービスが受信した通報にみられる一貫したパターンを指します。\n通報者は全て女性です。通報者の間に関係性はなく、異なる都市や州に住んでおり、これまで記録された事例において互いに接触したことはありません。\n全ての通報は以下のパターンに従います。\n\n通報者は、ここ数日/数週間における夫の自身に対する扱いについて話す。\n\nほとんどの場合、家庭内暴力の過去がある。\n全ての事例で、通報者は家庭内暴力が悪化していると説明する。\n\n通話中、特に最後に言う場合が最も多いが、通報者は過去4～9日間、夫が繰り返し「静かになったら（once it's quiet）」というフレーズをランダムなタイミングで独り言のように繰り返していると言及する。\n通報者は居住地を離れることを拒む。\n\n通報から5～10日後、通報者は、場合によってはその子供も、夫により殺害されます。2026年現在、49件のSCP-L599事象が確認されています。\n確認された全ての事例において、対象が通報前にSCP-L599事象を繰り返していた日数と、通報から事件発生までの日数を合わせると正確に14日となります。このパターンに例外は確認されていません。\n2019年8月8日午後1時12分、ネブラスカ州ナンス郡の家庭内暴力ホットラインに以下の通報がありました。\n\n書き起こし\n\n«記録開始»\nオペレーター: 家庭内暴力ホットラインです。こちらレネが承っております。\n通報者: こんにちは、前も電話したと思うんですけど。この番号じゃなかったかも。覚えてません。そちらが私のことを知っているかどうかも。\nオペレーター: 恐らく初めてですが、構いませんよ。今安全に話せる場所にいますか？\n通報者: 夫は5時まで仕事です。\nオペレーター: わかりました、どうされましたか？\n通報者: 夫が昨晩私の電話を取ったんです。初めてじゃなくて — 時々そうやって、私の電話を調べたがるんです。何年も。元カノに浮気されたことがあるから。でも、あの、今回は奪ったままで。私の車の鍵も取って。必要になったら返すって言われました。\nオペレーター: 手は上げられましたか？\n通報者: いや、いえ— いえ、去年を最後に。\n[4秒間の間。]\n通報者: 実際、かなり落ち着いてたんです。日曜日は門を直してくれました、実は去年からずっと頼んでたんですけど。でも不安なんです — あの落ち着きが。あんな落ち着いてたことないんです。\nオペレーター: 今はどうやってこちらに掛けられていますか？\n通報者: 固定電話です。夫は忘れてたんだと思います。\nオペレーター: ご希望でしたら、今夜泊まれる場所をお探ししますよ。\n通報者: 犬がいるんです。つまり、ここは私のうちでもあります。誰かに聞いてほしかった、それだけです。\nオペレーター: ここにいます。ここで聞いています。他に話したいことはありますか？\n通報者: 彼は— わかりません。なんか、独り言みたいに変なことずっと言ってるんです。「静かになったら」。シンクに立ってたり、私道でエンジンを切ったトラックに座ってたりしながら、ぶつぶつつぶやいてるんです。これで1週間になります。数えてたんです。\nオペレーター: それがどういう意味かお心当たりは？\n通報者: いえ— わた—\n[間。]\n通報者: わかりません。他に同じこと言ってる人は？ 誰かから同じ話聞いたことありますか？\nオペレーター: 私の知る範囲ではないですね。\n通報者: わかりました。\nオペレーター: 知っておくといい電話番号や資料をいくつかお教えします。\n«記録終了»\n\n補遺L599.1: 事件ログ\n以下は、地元警察の文書から編集した記録の要約です。\n\nL599-19 | ミズーリ州ケラー郡 | 1988\n\n通報者: ドナ・パイル、29歳\n対象: レイモンド・パイル、33歳\n通報: 1988年6月2日受信。ドナは、レイモンドが毎晩彼女の走行距離を確認し、その情報を使って彼女が彼に知らせていない場所に行っているとして責められることを報告した。また、車のエンジンがかからなくなったとも述べた。彼女はレイモンドが過去8日間SCP-L599トリガーフレーズを繰り返していたと言及した。ドナは保護所への移送を提案されたが、自分が迎え…",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "lost-series",
+        "safe",
+        "scp",
+        "ホラー",
+        "強制力",
+        "通信"
+      ],
+      "rating": 2,
+      "vote_count": 2,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:803a21a28d414a1874378bc6749d6b8a75cca76f4ab14021961c9e03d5accef9",
+      "has_text_content": true,
+      "text_content_length": 6712,
+      "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470276650"
+    },
+    {
+      "wikidot_id": "1470273261",
+      "page_name": "the-decision-is",
+      "url": "https://scp-jp.wikidot.com/the-decision-is",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "Tale",
+      "article_title": "葦は分からない",
+      "subtitle": null,
+      "authors": [
+        "phlo-fro"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-12T05:03:28.000Z",
+      "created_at_jst": "2026-12-12T14:03:28+09:00",
+      "created_by": "phlo-fro",
+      "content_warnings": [],
+      "summary_basis": "非異常事案報告\n\n2021/7/6\nサイト-8119に勤める猪野 桜花研究員(29)が、所属している異常生命機能研究室オフィスで死亡しているのを、同研究室の主宰者である田宮 健司博士(57)が発見しました。検死の結果、クラスA記憶処理剤の過剰摂取に伴う中毒症状が確認されました。\n猪野 桜花研究員の身体に特筆すべき外傷は存在せず、死亡現場と思われるオフィスにはクラスA記憶処理剤の吸引器と開封済みワインボトル、ワイングラスが確認されています。これらの残留物には猪野 桜花研究員の指紋のみが検出されたため、猪野 桜花研究員は自殺であると断定されました。\nなお動機は不明であるほか、オフィスの監視カメラは1週間前から壊れており、詳細な死亡状況は判明していません。\n\n「おい！聞いてるのか！」\n食堂でぼんやりと過ごしていた朴田 尚人に木賀 仁が話しかける。朴田と木賀は同期であり同僚の腐れ縁。大学生時代に出会った2人は、互いに相談もしてなければ話にも出していないのに同期で財団に入社した。オリエンテーションで初めて互いを認識し、人目もはばからず大声を出して驚いた。そのことで今でも破られていない最速注意記録を樹立したのは、2人にとって少々苦い思い出である。\n「ああ。聞いてるよ。おはよう、木賀」\n「ああ、おはよう！もう13時だし、朝の挨拶をしたのは今日だけで3回だが」\n「そうだったか。じゃあこんにちは」\n「………もういいよ。5回目だが、こんにちは。とりあえず早く食えよ。もう直ぐ昼休憩終わるぞ」\n朴田は自分の目の前にあるカツ丼を眺める。早数十分、カツを箸でつつくのみで一切量は減っていない。その反面、木賀の生姜焼き定食ご飯大盛りは洗う必要もないほど綺麗になっていた。普段の朴田が類を見ないほどの小食であるという訳ではなく、食事が進まないのには理由があった。\n「もう立ち直れよ。どんだけ後悔したって猪野は帰ってこないんだからさ」\n猪野とは財団で出会った。初めはオリエンテーションで握手を交わしたのみだったが、真面目な性格に惹かれ業務に集中できないほど目で追ってしまうようになった。朴田はそのことを木賀に相談し、かいがいしく手助けをしてもらいながら1年前に告白。晴れてカップルとなった。木賀以外からは隠れながら愛を育んでいたわけだが、つい数ヶ月前に猪野は死んでしまった。\n「お前のせいじゃない。最近、仕事が忙しくて病んじまったんだよ。ここじゃよくあることだ」\n「違う。違うんだよ」\n「違うって何が」\n「桜花が自殺なんかするはずない。死んだ日も桜花はいつも通りだった。次の休日に何するか話しながら帰る準備をしてたんだ」\n朴田は身を乗り出して木賀に掴みかかる。衝撃でカツ丼が机から落ち、大きな音を立てた。食堂にいる職員たちは何が起こったのかと視線を向けるが、昼休憩がもう直ぐ終わることを思い出し目線を戻す。食堂は直ぐに元のざわめきに戻った。\n「落ち着けって。じゃあ猪野は何で死んだんだよ」\n「他殺だよ」\n「他殺って……範囲が広すぎる。犯行道具は？クラスA記憶処理剤を使用した意味が分からない。それに現場に残された物には猪野の指紋しか検出されなかった」\n「そうやって思わせれることが最大の意味だ。指紋は……拭き取ったんだよ」\n「他殺だった時の最大の疑問は動機だ。猪野は誰かに恨まれるような奴じゃない。俺たちの研究室に限らず財団は常に慢性的な人手不足だし、わざわざ殺して人手を減らして自分の首を絞めるような馬鹿がいるとは思えない」\n「それは……それは……」\n「結局お前は猪野が死んだことから目を背けたいだけだ。現実を見て業務に集中しろ。猪野だってお前に苦しんでほしくないはずだ」\n朴田は力なく椅子に座り項垂れる。朴田も薄々分かっていた。他殺とするには根拠が薄いどころか、全て憶測に過ぎないということを。どう足掻いたって猪野が帰ってくることはないことを。木賀は落ちたカツ丼を拾いながら勿体ないと呟いている。\n「そういや一緒に帰る準備をしてたのに猪野を置いてったのか？」\n「桜花が準備の途中で予定があるって言いだして先に帰らせてもらったんだ。そのとき疲れてたから」\n「ふーん……予定について猪野は何か言ってたか？」\n「誰かに会うって。誰かは教えてくれなかったけど心配ないって言ってたのに……どうしたんだ？」\n「いや、他殺…",
+      "summary_basis_type": "opening",
+      "tags": [
+        "jp",
+        "tale"
+      ],
+      "rating": 3,
+      "vote_count": 7,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:94b71ab1def0641faa5f843c96772218721c404f7d44557badabc912c2af4640",
+      "has_text_content": true,
+      "text_content_length": 10417,
+      "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470273261"
+    },
+    {
+      "wikidot_id": "1470267471",
+      "page_name": "scp-cn-4987",
+      "url": "https://scp-jp.wikidot.com/scp-cn-4987",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "CN",
+      "source_branch_basis": "original_url",
+      "genre": "SCP報告書",
+      "article_title": "SCP-CN-4987",
+      "subtitle": "“私”",
+      "authors": [],
+      "original_title": "SCP-CN-4987 - “我”",
+      "original_url": "https://scp-wiki-cn.wikidot.com/scp-cn-4987",
+      "original_authors": [
+        "doctor Stanley",
+        "Swred"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "nonflower"
+      ],
+      "translators": [
+        "nonflower"
+      ],
+      "created_at_utc": "2026-12-11T20:18:20.000Z",
+      "created_at_jst": "2026-12-12T05:18:20+09:00",
+      "created_by": "nonflower",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-CN-4987とはすなわち、あなたがこの文章を黙読する際に用いている音声そのものです。",
+      "summary_basis_type": "description",
+      "tags": [
+        "cn",
+        "keter",
+        "scp",
+        "共著"
+      ],
+      "rating": 19,
+      "vote_count": 23,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:01a8ff279a499b39192245ceb5b61a2cb3454306f35ad3b0d9bab3d228fbcf35",
+      "has_text_content": true,
+      "text_content_length": 1035,
+      "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470267471"
+    },
+    {
+      "wikidot_id": "1470266606",
+      "page_name": "scp-9589",
+      "url": "https://scp-jp.wikidot.com/scp-9589",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "SCP報告書",
+      "article_title": "SCP-9589",
+      "subtitle": "世界ハビタット・デー: わたしのおしろ",
+      "authors": [],
+      "original_title": "SCP-9589 - World Habitat Day: My Castle",
+      "original_url": "https://scp-wiki.wikidot.com/scp-9589",
+      "original_authors": [
+        "BlazingPie"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "C-Dives"
+      ],
+      "translators": [
+        "C-Dives"
+      ],
+      "created_at_utc": "2026-12-11T17:12:45.000Z",
+      "created_at_jst": "2026-12-12T02:12:45+09:00",
+      "created_by": "C-Dives",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-9589は住宅構造物に影響する現象であり、段階的に深刻さを増しながら、住宅の出入口周辺に異変を引き起こします。SCP-9589事例は建造物の種類や周辺環境とは無関係に発生することが確認されていますが、必ず1つの集落やコミュニティにつき、1棟の建造物にのみ影響を及ぼすようです。\nSCP-9589は、被影響物が特段の理由もないまま開かなくなるなどの、軽微な機構の動作不良から始まります。この現象はまず窓のシャッター、カーテン、覗き穴のカバーに影響を及ぼします。その後、窓やドアそのものへと進行し、同時に発生頻度も高まります。この作用の深刻度は、外部から被影響物を修理する試みに応じて激化する場合があります。やがてそのような修理の取り組みが無意味であると判断された時点で、SCP-9589の影響は更に進行します。\n\n太陽が沈むと、世界が縮む。電球と画面だけが光を投げかける時、注意散漫の種となり得るのは、壁の小さなひび割れぐらいのものだ。ここには、あなたと、あなたのわがままと、あなたの娯楽だけがある。そして、ベッドの中で態勢を変えようとする時に、肌に食い込んでくるあの感覚もある。\n\nSCP-9589は建造物に対してより顕著に作用し始め、影響を受けた窓や戸口の物理的な寸法を改変して、次第に小さく歪曲させていきます。この作用はまず裏口や小窓などの常用されていない出入口に発生し、最終的にはそれらを完全に消失させます。\n取り除かれた物体は、建造物の残りの設計と概ね一致する壁に置換されます。しかしながら、注意深く観察すると、塗料の色合いや木材の種類が異なるといった材質の不一致や、除去された出入口の本来の位置を示唆する汚れなどが認められます。近隣住民は概してこれらの不一致を目障りと捉え、しばしば居住者から同意を得ずに、もしくは居住者が知らないうちに欠陥を覆い隠そうと試みます。近隣住民の視点からは、これらの試みが満足のいくものと見做されることは決してありません。\n\n毛布を被っていると、あなたは家とひとつになったように感じる。枕に顔を埋めて溜め息を吐く。疲れきっていて、考えを巡らせるのも難しい。それでも、この感覚がいったい何なのか、どうしても知りたい。こんな有様になってから、ずっと感じ続けているのだ。安らぎ？ 陶酔感？ それよりは複雑に違いない。\n\nSCP-9589は、玄関ドアが徐々に縮小し、やがて消失することによって終結します。これ以降、建造物の内部に立ち入るには、少なくとも部分的な解体が必要となります。この段階に達すると、近隣住民は被影響建造物を意図的に無視し始め、直接的に質問を受け、かつ話題を逸らす手段が全く無い場合にのみ、その存在を認めるようになります。SCP-9589事例は通常こうした状況になって初めて発覚するため、居住者の行方不明届が受理されるまでに最低でも数ヶ月が経過しています。大半の事例は未発見のままだと推測されています。\n玄関ドアの消失から解体までの間に住居内で発生する出来事の詳細は不明です。\n\nふと、ほんの一瞬、ある考えが脳裏をよぎる。ゆっくりと意識を手放しつつあるあなたは、もう少しでそれを掴み損ねるところだった。しかし、あなたはそれを捉え、再び眠りに落ちる前に、全てを理解した。\n\n複数のSCP-9589事例の調査を通して、追加の発生パターンが特定されています。この現象は単一の常駐居住者がいる建造物にのみ影響を及ぼすようです。被影響コミュニティの他の住民らへのインタビューでは、これらの人物の身元や性格についての決定的な情報はほとんど得られていません。質問された住民の多くは、代わりにドアが無い家の近隣に住むことの煩わしさを強調し、修理の試みが徒労に終わったことに関する様々な不満を述べ、被影響建造物を自分たちの理想的なコミュニティにおける唯一例外的な汚点として扱う傾向があります。\n\nきっと、抱き締めてもらえるのって、こういう感じなんだ。\n\n解体後、調査担当者らは例外なく、居住者の遺体がベッドに横たわり、ベッドシーツの下で居住者自身を精巧に模した人形に抱擁されているのを発見します。この人形の素材は被影響建造物の建材と一致します。\n\nホワイト・デー\n\nアンソロジー 2026\n\nキューバ国民蜂起の日",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "keter",
+        "scp",
+        "ホラー",
+        "変容",
+        "建造物",
+        "彫像",
+        "擬態",
+        "crom:series-10"
+      ],
+      "rating": 4,
+      "vote_count": 6,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:12089f71a1822598eef7f5ed6d5f5f72b2864cd2a8ba6c3a2dc91f97fb231695",
+      "has_text_content": true,
+      "text_content_length": 3298,
+      "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470266606"
+    },
+    {
+      "wikidot_id": "1470265409",
+      "page_name": "scp-9367",
+      "url": "https://scp-jp.wikidot.com/scp-9367",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "SCP報告書",
+      "article_title": "SCP-9367",
+      "subtitle": "異様な怨霊",
+      "authors": [],
+      "original_title": "SCP-9367 - Abnormal Haunting",
+      "original_url": "https://scp-wiki.wikidot.com/scp-9367",
+      "original_authors": [
+        "dcrk"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "C-Dives"
+      ],
+      "translators": [
+        "C-Dives"
+      ],
+      "created_at_utc": "2026-12-11T14:43:20.000Z",
+      "created_at_jst": "2026-12-11T23:43:20+09:00",
+      "created_by": "C-Dives",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-9367は、オランダ系インドネシア人の財団研究員 ビマ・プラセティヨ博士 (48)3 のみを活動の標的としている、タイプB霊体エクトモーフ4の非定型的な集団の指定名称です。\nSCP-9367個体はインドネシア及びマレーシア伝承における、全身を死装束で包まれ、通常は適切な埋葬の慣習が行われなかったために出没する霊体の一種 “ポチョン”5 に類似しています。財団はこれまでインドネシア、マレーシア、オランダ、スリナムをはじめとする各地でポチョンの個体と遭遇しています。正しい埋葬儀礼の神聖性を信じている人物は、ポチョンに関連する現象の影響を顕著に受けやすいと考えられています。\nSCP-9367個体と一般的なポチョンの間には複数の重大な相違点があり、別個の現象としての分類が必要とされています。SCP-9367は通常単独で出没する霊体よりも著しく個体数が多く6、標的との接触を図る傾向は極めて希薄です。プラセティヨ博士は、多種多様な体型・身長の個体が、彼から離れた場所で立ち尽くしたまま身動きせず、約5～30分後に消失すると報告しています。\nSCP-9367個体には幾つかの共通点があります。各個体は、結び目のあるロープで留められた白い布製の覆いで全身を包まれています。死装束を脱がせると不活性化する一般的なポチョンとは異なり、これらの結び目はほどくことができません。個体は影を落とさず、反射像も生じず、動く様子が観察されたことは一度もありません。\nSCP-9367個体は観察者の約50%7に対して強力な認識災害作用を発揮し、プラセティヨ博士への激しい嫌悪感を喚起します。放置された場合、被影響者はプラセティヨ博士への強い反感を抱くようになり、場合によっては彼に対する暴力行為に及ぶ可能性があります。\n補遺.9367.1: 2005年に財団に入職したプラセティヨ博士は、ヨーロッパ及びアジアの地域司令部における物流管理業務を専門としていましたが、やがて2019年から2022年にかけてSCP-2000に配属されました。彼の在任中、世界人口を5,000人未満まで減少させたGH-クラス “デッドグリーンハウス” シナリオの発生に続いて、サイト-θは2022年7月に8ガニメデ・プロトコルを1回実行し、その後、手順ラザルス-01を完了しました。\nプラセティヨ博士は、再植民に備えて、全世界に散在するヒト死体の処分を調整する任務を負いました。これらの死体は、プロメテウス研究所が開発した ダールストロム/カイ遠隔盗養生体装置 (DCRKバイオマシン) によって、2日間かけて完全に分解されました。後に行われたサイト-θの精神科医及び施設付聖職者との面談では、プラセティヨ博士がこの作戦を故人ら、とりわけ彼自身の親族や知人に対して著しく敬意を欠くものと解釈し、バイオマシンの配備承認を深く後悔していたことが判明しました。プラセティヨ博士は後日、彼自身の要請によって記憶処理されました。\nSCP-9367個体の出没は、手順ラザルス-01の完了から3週間後に初めて観察されました。サイト職員の大多数がSCP-9367の認識災害特性から影響を受けた後、プラセティヨ博士はSCP-2000での職務から解任されました。\nプラセティヨ博士はSCP-2000からの異動後、ワイオミング州の物件で隔離生活を送っています。現在9、彼は毎日少なくとも8体のSCP-9367個体を目撃すると報告しています。\n個々のSCP-9367個体が恒久的に永眠した10事例は確認されていません。推定されるSCP-9367の総数に鑑みて、各個体ごとに永眠するよう働きかけるのは現実的に不可能だと判断されています。この異常現象はプラセティヨ博士の余生にわたって継続すると見込まれています。\nSCP-9367の総個体数は数億体から約79億6000万体と推測されており、後者は2022年7月時点で記録されていた世界人口に相当します。\n\n脚注\n1. 反射像の欠如に注目。\n2. 現在はワイオミング州ジャクソン近郊。\n3. 従来の記録に基づく。\n4. “Ectomorph”: 口語的には“幽霊”として知られる。\n5. ジャワ語では\"ꦥꦺꦴꦕꦺꦴꦁ\"と表記。\n6. 正確な個体数はまだ算出されていません。\n7. 写真で観察した場合は約20%…",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "euclid",
+        "scp",
+        "人間型",
+        "機械仕掛けの神",
+        "精神感応",
+        "蘇生",
+        "認識災害",
+        "財団製",
+        "crom:series-10"
+      ],
+      "rating": 6,
+      "vote_count": 8,
+      "revision_count": 2,
+      "comment_count": 2,
+      "content_hash": "sha256:9c647abe4c229af7687b7c33e8c98cca7e5abf62391ac2b207a9041b700651db",
+      "has_text_content": true,
+      "text_content_length": 3168,
+      "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470265409"
+    },
+    {
+      "wikidot_id": "1470263951",
+      "page_name": "scp-4480-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4480-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-4480-JP",
+      "subtitle": "ゲームオーバー・エイト",
+      "authors": [
+        "sasimigood"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-11T11:03:35.000Z",
+      "created_at_jst": "2026-12-11T20:03:35+09:00",
+      "created_by": "sasimigood",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-4480-JPは、外見および寸法が一般的に使用されている8番ビリヤード球と酷似している異常物体です。SCP-4480-JPは物質に対して、触れた物質の硬さを無視し、抵抗や摩擦を起こさず貫通する性質があります。貫通した物質には『直径57.15mmの円筒状の穴』が残りますが、熱や衝撃、破片などは一切発生せず、まるでその部分の物質だけが消失したかのように音もなく通過します。\nまた、SCP-4480-JPはわずかに磁石に反発する性質があるため、強磁場を用いた制御を行うことが可能です。しかし、オブジェクトが静止または低速状態にある場合に限られ、自由落下による最高速度に達した状態での制御は不可能です。",
+      "summary_basis_type": "description",
+      "tags": [
+        "jp",
+        "keter",
+        "scp",
+        "削除通知",
+        "球体",
+        "破壊不可能",
+        "重力"
+      ],
+      "rating": -23,
+      "vote_count": 23,
+      "revision_count": 4,
+      "comment_count": 1,
+      "content_hash": "sha256:115f3d4f8814b40c70b9bbe912170510993c93bcb52a5bbd8df18f61679d319c",
+      "has_text_content": true,
+      "text_content_length": 2737,
+      "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470263951"
+    },
     {
       "wikidot_id": "1470263850",
       "page_name": "scp-4583-jp",
@@ -50,16 +384,16 @@
         "知性",
         "自己複製"
       ],
-      "rating": -4,
-      "vote_count": 4,
+      "rating": -49,
+      "vote_count": 49,
       "revision_count": 2,
-      "comment_count": 2,
+      "comment_count": 6,
       "content_hash": "sha256:d46a14433e981ab2a7a7d67038c63476617028b82d5785925994f95bf67282e1",
       "has_text_content": true,
       "text_content_length": 2261,
       "first_seen_at_jst": "2026-12-11T19:53:30.372035+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470263850"
     },
     {
@@ -96,8 +430,8 @@
         "jp",
         "ニュース"
       ],
-      "rating": 23,
-      "vote_count": 23,
+      "rating": 39,
+      "vote_count": 39,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:d92fd14097273e15213c12dbf5e1ded108f18e1cf19640e7cc9e7a23e342bb49",
@@ -105,7 +439,7 @@
       "text_content_length": 11304,
       "first_seen_at_jst": "2026-12-11T19:53:30.372035+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470263794"
     },
     {
@@ -151,7 +485,7 @@
         "生殖"
       ],
       "rating": -8,
-      "vote_count": 28,
+      "vote_count": 32,
       "revision_count": 4,
       "comment_count": 3,
       "content_hash": "sha256:896ac8dd521fce50b7ffbd5d05922ffa65310f4eb5e7f5710ad8c83870670079",
@@ -159,7 +493,7 @@
       "text_content_length": 1998,
       "first_seen_at_jst": "2026-12-11T19:53:30.372035+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470256699"
     },
     {
@@ -212,8 +546,8 @@
         "食物",
         "crom:series-10"
       ],
-      "rating": 4,
-      "vote_count": 4,
+      "rating": 7,
+      "vote_count": 7,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:8555259d996f2a5922253376be786a5bb1e016566bc7aa5f07cd0f24cb429213",
@@ -221,7 +555,7 @@
       "text_content_length": 12153,
       "first_seen_at_jst": "2026-12-11T19:53:30.372035+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470253146"
     },
     {
@@ -274,8 +608,8 @@
         "音波",
         "crom:series-9"
       ],
-      "rating": 13,
-      "vote_count": 13,
+      "rating": 14,
+      "vote_count": 14,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:298c13fcf83302c5a84bb95c77a29167f7e4cfa200aca9a25c06f4f0b7ced869",
@@ -483,8 +817,8 @@
         "jp",
         "アートワーク"
       ],
-      "rating": 60,
-      "vote_count": 62,
+      "rating": 61,
+      "vote_count": 63,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:e7a990d1fdc2d6ba9651ab3519032a4d44e2c77a2a704578fe45d0fd83a0238f",
@@ -1052,54 +1386,6 @@
       "baseline": false,
       "is_new_this_run": false,
       "notification_id": "1470186639"
-    },
-    {
-      "wikidot_id": "1470179918",
-      "page_name": "scp-4135-jp",
-      "url": "https://scp-jp.wikidot.com/scp-4135-jp",
-      "edition": "jp_original",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "jp_tag"
-      ],
-      "source_branch": "JP",
-      "source_branch_basis": "jp_tag",
-      "genre": "SCP報告書",
-      "article_title": "SCP-4135-JP",
-      "subtitle": "(フォーエバーレディーシャープペンシル)",
-      "authors": [
-        "Case_1991"
-      ],
-      "original_title": null,
-      "original_url": null,
-      "original_authors": [],
-      "original_year": null,
-      "translation_year": null,
-      "translation_responsible": [],
-      "translators": [],
-      "created_at_utc": "2026-12-04T09:00:07.000Z",
-      "created_at_jst": "2026-12-04T18:00:07+09:00",
-      "created_by": "Case_1991",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-4135-JPは██社が製造、販売する0.5mm芯のシャープペンシルに類似した外見を持つオブジェクトです。SCP-4135-JPは芯を交換することなく、同一の芯を出し続ける異常性を有しています。芯は最大25m以上まで確認されており、その長さに制限はないと考えられています。パーツの取り外し及び解体が不可能となっており、赤外線等による内部の状態確認は不可能でありはその構造及び原理は一切判明していまんが、上記の記録から内部は異常空間となっていると推測されます。",
-      "summary_basis_type": "description",
-      "tags": [
-        "jp",
-        "safe",
-        "scp",
-        "削除通知"
-      ],
-      "rating": -20,
-      "vote_count": 22,
-      "revision_count": 7,
-      "comment_count": 3,
-      "content_hash": "sha256:c08fc2628dd28d479aab2e5bcfa582e02bf682429f72f494d251e6bfd332ea36",
-      "has_text_content": true,
-      "text_content_length": 1618,
-      "first_seen_at_jst": "2026-12-05T11:52:45.406502+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470179918"
     }
   ]
 }
