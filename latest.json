@@ -1,9 +1,170 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-12T11:01:00.852234+00:00",
-  "generated_at_jst": "2026-12-12T20:01:00.852234+09:00",
+  "generated_at_utc": "2026-12-13T09:05:18.494959+00:00",
+  "generated_at_jst": "2026-12-13T18:05:18.494959+09:00",
   "window_days": 30,
   "articles": [
+    {
+      "wikidot_id": "1470295032",
+      "page_name": "scp-4118-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4118-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-4118-JP",
+      "subtitle": "SCP-XXXX-JP - リトル・ゴジラ",
+      "authors": [
+        "Case_1991"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-13T05:32:02.000Z",
+      "created_at_jst": "2026-12-13T14:32:02+09:00",
+      "created_by": "Case_1991",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-4118-JPはウクライナ首都キーウより北約110km地点に位置するチェルノブイリ原子力発電所事故によって廃墟となった都市であるプリピチャに生息するイヌ科の動物群です。SCP-4118-JPは1986/4/26に発生したチェルノブイリ原子力発電所事故によって漏れ出た放射能によって変異した野生の犬が繁殖したことが起源だとされています。身体的特徴としては体長1〜1.7m近く大型化し、肌は毛が生えておらず焦げ爛れたように黒く、血が滲んだような褐色混じりの赤の斑点が存在します。また放射能による影響で本来存在しない部位に不完全な脚や眼球、尻尾、及び未知の器官が存在します。性格は獰猛で警戒心が強く攻撃的であり、凡そ6〜8匹の群れで行動します。\nSCP-4118-JPはその起源から人体にとって致命的なレベルの放射能に長時間さらされても生存可能であり、むしろ放射能濃度がより強力であるほど活動的な様子2を見せます。またSCP-4118-JPは一般的な犬よりも高い身体能力を有し、\n・時速60kmで走行中の自動車を約█分間追跡する\n・3m近い塀を飛び越える\n・体当たりで厚さ10cm程度のコンクリート壁をヒビ割らせる\nなどが確認され、極めつけはその咬合力です。後述の食性から咬合力は平均的な犬の約██倍に相当すると推測されます。一方で多少の破壊耐性を見せるものの、財団が収容する前の時点で数体のSCP-4118-JPがウクライナ国境警備隊によって殺害されており、銃火器等によって終了自体は比較的容易に行えます。\nSCP-4118-JPは無機物、有機物を問わず噛み砕き体内に取り込み、活動源にしていることが確認されます。実際にプリピチャではそこに生息している樹木、一部の廃墟、住民避難時に残していった自動車や家具等の大型製品に噛み跡のような損傷が確認されます。食事をしたSCP-4118-JPは活動量を減少させ、最終的に眠り始めそのまま約5時間〜47時間かけて体内で取り込んだ物質を消化3を行っていると推測されます。これは体内にチェルノブイリ原子力発電所より漏れ出した放射能が蓄積した結果形成された炉心のような器官に取り込んでいることで活動エネルギーへと変換しているとみられます。SCP-4118-JPは死亡すると炉心は活動を停止し、急速に炉心内の放射能が失われます。体内の放射能は死後3日以内に人体に致死的な損傷を与える量を下回り、死後1週間以内にほぼ全て消失します。この現象は現在まで詳しく解析されれていません。上記の特性からSCP-4118JPは常に放射線を放っており、装備無しでの対象への接近は致命的です。一方でこの特性は放射線計測機器によるSCP-4118-JPのおおまかな位置の特定を可能としています。\n現在37匹のSCP-4118-JPが確認されています。SCP-4118-JPは繁盛能力自体はそこまで高くなく、個体数は現状維持で制御可能と判断されています。",
+      "summary_basis_type": "description",
+      "tags": [
+        "jp",
+        "neutralized",
+        "scp",
+        "削除通知"
+      ],
+      "rating": -16,
+      "vote_count": 16,
+      "revision_count": 9,
+      "comment_count": 3,
+      "content_hash": "sha256:7830210bce5ad7a08cdd0ad7b185014aeb1b24b459a45cf7dd623a172789c05c",
+      "has_text_content": true,
+      "text_content_length": 2715,
+      "first_seen_at_jst": "2026-12-13T18:05:18.494959+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470295032"
+    },
+    {
+      "wikidot_id": "1470294581",
+      "page_name": "scp-9234",
+      "url": "https://scp-jp.wikidot.com/scp-9234",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "SCP報告書",
+      "article_title": "SCP-9234",
+      "subtitle": "スイッチ。",
+      "authors": [],
+      "original_title": "SCP-9234 - The Switch.",
+      "original_url": "https://scp-wiki.wikidot.com/scp-9234",
+      "original_authors": [
+        "coldpostchud"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Uton 2008"
+      ],
+      "translators": [
+        "Uton 2008"
+      ],
+      "created_at_utc": "2026-12-13T05:23:06.000Z",
+      "created_at_jst": "2026-12-13T14:23:06+09:00",
+      "created_by": "Uton 2008",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-9234は、最近までバージニア州████‎█‎‎█町内で消費された食品すべてに影響を及ぼしていた異常現象に付けられた名称です。町内で摂取された食品は、以下を含む通常の物理的特性を維持していました。ただし、これらに限定されたものではありません:\n\n外観\n味\n食感\n栄養成分\n化学組成\n\nしかし、それらの品は何らかの形で物理的な枠を超え、人間の肉へと実体変化することになります。標準的な科学分析では、通常の食品との違いは検出されませんでした。",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "esoteric-class",
+        "scp",
+        "シリーズ0",
+        "ダーク",
+        "人間型",
+        "場所",
+        "変容",
+        "食物",
+        "crom:series-10"
+      ],
+      "rating": 7,
+      "vote_count": 7,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:7a5f31be4caad435bfc04302e29dafe431b0aa04f415071891d2d0d10aeee9a4",
+      "has_text_content": true,
+      "text_content_length": 1305,
+      "first_seen_at_jst": "2026-12-13T18:05:18.494959+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470294581"
+    },
+    {
+      "wikidot_id": "1470286047",
+      "page_name": "scp-box-jp-ex-j",
+      "url": "https://scp-jp.wikidot.com/scp-box-jp-ex-j",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-BOX-JP-EX-J",
+      "subtitle": "人 in the BOX",
+      "authors": [
+        "Mezashi legacy"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-12T17:01:36.000Z",
+      "created_at_jst": "2026-12-13T02:01:36+09:00",
+      "created_by": "Mezashi legacy",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-BOX-JP-EX-Jは、1体のヒト(Homo Sapiens)に対する指定です。特筆すべき点として、他のヒト個体と比べても、SCP-BOX-JP-EX-J実体に異常な点は見られません。\n収容室内のSCP-BOX-JP-EX-Jは、活動時間の大半で以下の文言を連呼しています。\n\nSCP-BOX-JP-EX-J: 私は唯の人間です。\n\n発見: SCP-BOX-JP-EX-Jは、████/██/██に、[編集済み]国[編集済み]地方で発見され、財団による審査の後に確保・収容・保護されました。",
+      "summary_basis_type": "description",
+      "tags": [
+        "euclid",
+        "explained",
+        "jp",
+        "scp",
+        "ジョーク",
+        "人間型",
+        "削除通知",
+        "壊された虚構"
+      ],
+      "rating": -19,
+      "vote_count": 25,
+      "revision_count": 14,
+      "comment_count": 2,
+      "content_hash": "sha256:07b796a9554c04d5ef3058c0e7574275de4bc6b834a73e62aee7abf462d3ed2d",
+      "has_text_content": true,
+      "text_content_length": 902,
+      "first_seen_at_jst": "2026-12-13T18:05:18.494959+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470286047"
+    },
     {
       "wikidot_id": "1470276650",
       "page_name": "scp-l599",
@@ -50,16 +211,16 @@
         "強制力",
         "通信"
       ],
-      "rating": 2,
-      "vote_count": 2,
+      "rating": 6,
+      "vote_count": 6,
       "revision_count": 1,
-      "comment_count": 1,
+      "comment_count": 2,
       "content_hash": "sha256:803a21a28d414a1874378bc6749d6b8a75cca76f4ab14021961c9e03d5accef9",
       "has_text_content": true,
       "text_content_length": 6712,
       "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470276650"
     },
     {
@@ -96,8 +257,8 @@
         "jp",
         "tale"
       ],
-      "rating": 3,
-      "vote_count": 7,
+      "rating": 4,
+      "vote_count": 14,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:94b71ab1def0641faa5f843c96772218721c404f7d44557badabc912c2af4640",
@@ -105,7 +266,7 @@
       "text_content_length": 10417,
       "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470273261"
     },
     {
@@ -152,8 +313,8 @@
         "scp",
         "共著"
       ],
-      "rating": 19,
-      "vote_count": 23,
+      "rating": 24,
+      "vote_count": 28,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:01a8ff279a499b39192245ceb5b61a2cb3454306f35ad3b0d9bab3d228fbcf35",
@@ -161,7 +322,7 @@
       "text_content_length": 1035,
       "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470267471"
     },
     {
@@ -221,7 +382,7 @@
       "text_content_length": 3298,
       "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470266606"
     },
     {
@@ -273,8 +434,8 @@
         "財団製",
         "crom:series-10"
       ],
-      "rating": 6,
-      "vote_count": 8,
+      "rating": 7,
+      "vote_count": 9,
       "revision_count": 2,
       "comment_count": 2,
       "content_hash": "sha256:9c647abe4c229af7687b7c33e8c98cca7e5abf62391ac2b207a9041b700651db",
@@ -282,7 +443,7 @@
       "text_content_length": 3168,
       "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470265409"
     },
     {
@@ -324,8 +485,8 @@
         "破壊不可能",
         "重力"
       ],
-      "rating": -23,
-      "vote_count": 23,
+      "rating": -25,
+      "vote_count": 25,
       "revision_count": 4,
       "comment_count": 1,
       "content_hash": "sha256:115f3d4f8814b40c70b9bbe912170510993c93bcb52a5bbd8df18f61679d319c",
@@ -333,7 +494,7 @@
       "text_content_length": 2737,
       "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470263951"
     },
     {
@@ -376,10 +537,10 @@
         "知性",
         "自己複製"
       ],
-      "rating": -49,
-      "vote_count": 49,
+      "rating": -54,
+      "vote_count": 56,
       "revision_count": 2,
-      "comment_count": 6,
+      "comment_count": 7,
       "content_hash": "sha256:d46a14433e981ab2a7a7d67038c63476617028b82d5785925994f95bf67282e1",
       "has_text_content": true,
       "text_content_length": 2261,
@@ -422,8 +583,8 @@
         "jp",
         "ニュース"
       ],
-      "rating": 39,
-      "vote_count": 39,
+      "rating": 44,
+      "vote_count": 44,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:d92fd14097273e15213c12dbf5e1ded108f18e1cf19640e7cc9e7a23e342bb49",
@@ -476,8 +637,8 @@
         "生命",
         "生殖"
       ],
-      "rating": -8,
-      "vote_count": 32,
+      "rating": -9,
+      "vote_count": 33,
       "revision_count": 4,
       "comment_count": 3,
       "content_hash": "sha256:896ac8dd521fce50b7ffbd5d05922ffa65310f4eb5e7f5710ad8c83870670079",
@@ -538,10 +699,10 @@
         "食物",
         "crom:series-10"
       ],
-      "rating": 7,
-      "vote_count": 7,
+      "rating": 8,
+      "vote_count": 8,
       "revision_count": 1,
-      "comment_count": 1,
+      "comment_count": 2,
       "content_hash": "sha256:8555259d996f2a5922253376be786a5bb1e016566bc7aa5f07cd0f24cb429213",
       "has_text_content": true,
       "text_content_length": 12153,
@@ -701,11 +862,13 @@
       "summary_basis_type": "description",
       "tags": [
         "jp",
-        "アートワーク"
+        "scpアート",
+        "アートワーク",
+        "セルシェーディング"
       ],
-      "rating": 61,
-      "vote_count": 63,
-      "revision_count": 1,
+      "rating": 63,
+      "vote_count": 65,
+      "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:e7a990d1fdc2d6ba9651ab3519032a4d44e2c77a2a704578fe45d0fd83a0238f",
       "has_text_content": true,
@@ -1365,11 +1528,13 @@
       "tags": [
         "en",
         "on-guard-43",
-        "アートワーク"
+        "scpアート",
+        "アートワーク",
+        "ポスター"
       ],
       "rating": 11,
       "vote_count": 11,
-      "revision_count": 1,
+      "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:0b48663014442e6fb0456f9d8d84a35aaac35fb7e993354f3b895e1f3a57d881",
       "has_text_content": true,
@@ -1419,11 +1584,14 @@
       "tags": [
         "en",
         "malo",
-        "アートワーク"
+        "scpアート",
+        "アートワーク",
+        "セルシェーディング",
+        "ポスター"
       ],
       "rating": 9,
       "vote_count": 11,
-      "revision_count": 5,
+      "revision_count": 6,
       "comment_count": 2,
       "content_hash": "sha256:9fd67d00f55279555526214f291cc3095f2666e887e24914fed387902279d926",
       "has_text_content": true,
@@ -1461,7 +1629,7 @@
       "created_at_jst": "2026-12-03T21:00:14+09:00",
       "created_by": "renerd",
       "content_warnings": [],
-      "summary_basis": "再び興せ、我らが礎\n\n折り畳む表示\n目次\n\nエントリーチーム\nイベント日程\nイベント概要\nコンテストへの参加\nテーマ条件\nチームエントリー\n作品参加\nメタタイトル併記について\nシェアボタンについて\n投稿クイックガイド\nルール / 推奨事項 / 免責事項\n部門と表彰\n総合得点算出方法\n総合部門\nサブ部門\n読者の方へ\nQ & A\n運営 & 連絡先\nイメージイラスト\n\nエントリーチーム\n\nチーム名: チーム名\nメンバー: (代表者役職名) Example User, Example User, Example User, Example User\nひとこと: ひとこと\nテーマ\n\n世界観設定\n\n作品\n\n作品 - Example User\n\n最小化\n新着順\n評価順\n\nSCP\n\nGoI-Format\n\nTale / サイト\n\nSCP\n\nGoI-Format\n\nTale / サイト\n\n}, \"dummy-ondomready-block\");\n\n//]]>\n\nイベント日程\nエントリー申請期間\n12/13 (日) 00:00 ~ 02/06 (土) 23:59\n投稿期間\n01/17 (日) 00:00 ~ 02/13 (土) 23:59\n投票期間\n01/17 (日) 00:00 ~ 03/06 (土) 20:59\n\nイベント概要\n\n総合テーマ: \"世界観設定復興\"\n\n2020年では今までにないアイデアによる「革新」を、2023年には未開の方向性への「発展」を求めました。そして今回は「復興」です。\nシェアード・ワールドであるSCP wikiでは、それぞれが独自の作品を展開しつつも、世界観を形作る多様な設定群を共有し、繋げていくことによって、単一の記事だけでは成し得ない豊かな物語の広がりが著されてきました。絶対的な正史が存在しない自由の中で、触れ合わせたり、混ぜ合わせたり、ちょい足ししたりできる無数の魅力的な世界観設定が転がっています。\nしかし、全ての世界観設定が受け継がれているわけではありません。十分に共有されず定着しなかったもの、一度は流行ったが今は見ることが少ないもの。大半のアイデアは長い歴史の中で埋もれ、再び掘り起こされる機会を待っているのです。\n当コンテストでは、世界観設定の「復興」をチームで行います。この「チーム」は参加者同士が大きな目標を共有し、ある設定の復興に対して熱意を保ち続けるための枠組みです。先人たちは、複数作家の参画こそが世界観の土壌を育むものだと証明してきました。つまり、復興をやりたいからこそ、我々は先人の歩みに倣ってチームを組むのです。そう！　これはシェアード・ワールドという文化そのものの、幾度にわたる再興でもあります。\nそして、もう1つ明確にしておきたいことがあります。それは「復興」とは乗っ取りではなく積み重ねである、ということです。当コンテストが志すのは、過去の礎を尊重し、その上に新たな設定を築いていくことです。漂白し塗りつぶすことでは決してありません。SCP-JPがこれまで積み上げてきた歴史と誠実に対話し、その精神を受け継いだ作品群が織りなされることを我々は期待しています。\n既存の物語を継承・拡張していくもよし。刺激的な再解釈や新機軸を打ち出すもよし。忘れ去られた過去に手を触れた時、あなたはそこにどんな未来を見出すのでしょうか？　新たな挑戦が始まります。\n\nコンテストへの参加\n\n当コンテストに参加するためには、さまざまなルールに則る必要があります。このうち、多少複雑で判例を要するテーマ条件・チームエントリー方法・作品参加方法を特に抜き出して、その流れとともに以下で示します。これらに当てはまらないルールおよび推奨事項 / 免責事項については、この下部にまとめています。\n\nテーマ条件\nチームコンテスト2026では、各チームはそれぞれテーマを何に取るか決定してからチームエントリー申請をする必要があります。今回のコンテストの総合テーマは「世界観設定の復興」であり、テーマに取ることのできる復興対象は、具体的な世界観設定 (カノン、Taleシリーズ / 連作、要注意団体、財団下部組織、キャラクター、ロケーション、超常技術、Kクラスシナリオ……など。タグの有無にかかわらない) のうち以下のフローチャートでOKになるものです。\n\n注意事項は以下の通りです。\n\nそれぞれの期間において「関連作」に含まれるのは、その期間中にSCP-JPに投稿 / 翻訳投稿された作品のうち、タグがある概念についてはタグが付与されている作品、ない場合は、仮にタグがあったとしたら付与されるであろう作品です。翻訳作品の原語版における投稿日時は参照されません。\n「著者数」は、以下のように計算します。期間②に2人共著のJP作品が1作、翻訳作品が3作ある場合は、2+1=3著者と計算されます。\n\nJP作品の場合、単に著者数を数えます。共著作品である場合は、その全員を数えます。\n翻訳作品の場合、何作品あっても著者数は合計で1とします。\n\n決定したテーマは、エントリー時に提示して、イベント委員会の承認を得る必要があります。テーマの具体例に関してはQ & Aを、テーマ承認に関してはチームエントリー項やQ & Aを参照してください。テーマ承認は厳しいものではありませんが、以下のような例の類型に当てはまる可能性のあるテーマは、不適切であるとして差し戻され得ます。\n\n1作品にのみ登場しているあまり特殊性のない機動部隊をテーマにして、名前だけを継承しつつも全く新しい設定を被せる。\n特異性がごく低いと考えられる小分類 (ex. クラスB記憶処理、レベルIII霊体) などをテーマにしつつ、それらの分類に殊更従わなくとも問題なく成立するような作品を投稿する。\nテーマ条件を満たさないカノンに登場する用語から条件に適合するものを探し、それをテーマにすることで、実質的にカノン自体をテーマにとる。\n\nチームエントリー\nチームの結成には少なくとも3人、最大4人のメンバーを集めてください。メンバー集めには個々人の連絡手段 (WikidotのPMでも、Discordでも、𝕏でも、Instagramでもなんでもいいです) を用いてください。誰にチームを組むお願いをしても自由ですが、却下もまた自由です。チームメンバーの全員が、以下の全条件を満たす必要があります。\n\n少なくとも本コンテストの全日程終了まで、SCP-JPのサイトメンバーであること。\n他のチームのメンバーとしてエントリーしていないこと。\n過去のイベントにおいて「永久欠格」(ルール > 共通ルール にて後述) に該当していないこと。\n\nチームが集まったら1名のキャプテンを決定して、チームエントリー申請のタイミング…",
+      "summary_basis": "再び興せ、我らが礎\n\n折り畳む表示\n目次\n\nエントリーチーム\nイベント日程\nイベント概要\nコンテストへの参加\nテーマ条件\nチームエントリー\n作品参加\nメタタイトル併記について\nシェアボタンについて\n投稿クイックガイド\nルール / 推奨事項 / 免責事項\n部門と表彰\n総合得点算出方法\n総合部門\nサブ部門\n読者の方へ\nQ & A\n運営 & 連絡先\nイメージイラスト\n\nエントリーチーム\n\n全チームを表示\n\nチーム名: 東京大学SCP同好会 博士課程\nメンバー: (代表) Snowy-Yukinko, broken-window, mochizkyy, renerd\nひとこと:\n†志ある卓越 II†\nテーマ\n\n博士(要注意団体-JP)\n\n作品\n関連作品\n\nチームをシェア\n\n(編集)\n\nチーム名: 博士への異常な愛情 または私たちは如何ゆえに新解釈に二代目を擁するようになったか\nメンバー: Kasugai_Kanagu (キャプテン), atApostle, roneatosu, stengan774\nひとこと: かわいいからです\nテーマ\n\n“博士”\nおよび、████████、██、████████████……\n＊“および”以降は演出であり、コンテストのテーマとしては“博士”のみです。黒塗りは順次外され、また追記/修整されます。\n\n作品\n\n順次追記",
       "summary_basis_type": "overview",
       "tags": [
         "jp",
@@ -1471,11 +1639,11 @@
       ],
       "rating": 56,
       "vote_count": 56,
-      "revision_count": 12,
+      "revision_count": 15,
       "comment_count": 2,
-      "content_hash": "sha256:6be96e182b864377ac4e983140ac8a70439e2c07ce645e8fdbe649e253b2b477",
+      "content_hash": "sha256:90831d93f6c3e4e9b7ea6775793a702d5088208118abf29c4852030fc756a7c9",
       "has_text_content": true,
-      "text_content_length": 29082,
+      "text_content_length": 30405,
       "first_seen_at_jst": "2026-12-04T05:58:40.481229+09:00",
       "baseline": false,
       "is_new_this_run": false,
@@ -1520,11 +1688,12 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
+        "taleアート",
         "アートワーク"
       ],
       "rating": 0,
       "vote_count": 6,
-      "revision_count": 2,
+      "revision_count": 3,
       "comment_count": 1,
       "content_hash": "sha256:2237daed136e90608d11063cce7d82e06599c62e9895bffcdc2ecce9b88cb602",
       "has_text_content": true,
@@ -1686,12 +1855,14 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
+        "scpアート",
         "くすぐりオバケ",
-        "アートワーク"
+        "アートワーク",
+        "ピクセル画"
       ],
       "rating": 10,
       "vote_count": 12,
-      "revision_count": 1,
+      "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:ecc226b9c466ba4d00c640b1344029d7c2619dd5b5054597cf5d666964006250",
       "has_text_content": true,
@@ -1805,11 +1976,14 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
-        "アートワーク"
+        "scpアート",
+        "アートワーク",
+        "セルシェーディング",
+        "ポスター"
       ],
       "rating": 9,
       "vote_count": 9,
-      "revision_count": 4,
+      "revision_count": 5,
       "comment_count": 2,
       "content_hash": "sha256:d4102134f62d88b218236c545f9d7537500bdc47543e03cb02af8fabb74da8ac",
       "has_text_content": true,
@@ -1858,11 +2032,13 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
-        "アートワーク"
+        "scpアート",
+        "アートワーク",
+        "塗彩色"
       ],
       "rating": -1,
       "vote_count": 7,
-      "revision_count": 1,
+      "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:d2e289238eea6ac4aec5b7ed0c1ec57525b95bc4356ca3b22132d2c0070efe20",
       "has_text_content": true,
@@ -1911,11 +2087,14 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
-        "アートワーク"
+        "scpアート",
+        "アートワーク",
+        "セルシェーディング",
+        "色鉛筆"
       ],
       "rating": 9,
       "vote_count": 11,
-      "revision_count": 4,
+      "revision_count": 5,
       "comment_count": 3,
       "content_hash": "sha256:23a6ed6dc8f8fd780c6ed796aad5fd0bd96c0662f88aba6c2a5e1e48ca2cab59",
       "has_text_content": true,
@@ -1965,11 +2144,13 @@
       "tags": [
         "en",
         "remixcon2023",
-        "アートワーク"
+        "scpアート",
+        "アートワーク",
+        "塗彩色"
       ],
       "rating": 9,
       "vote_count": 9,
-      "revision_count": 6,
+      "revision_count": 7,
       "comment_count": 1,
       "content_hash": "sha256:6a8026043dcc188bb1cb54bffc4f3e648e4a7aca5c0a1307e77ad8bf05c48cd5",
       "has_text_content": true,
@@ -2076,12 +2257,14 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
+        "goiアート",
         "アートワーク",
+        "塗彩色",
         "壊れた神の教会"
       ],
       "rating": 11,
       "vote_count": 13,
-      "revision_count": 2,
+      "revision_count": 3,
       "comment_count": 3,
       "content_hash": "sha256:a62795a7f1adf5d3633f217980db99571d84f3d5d5e839181a4f39e298f0dd7b",
       "has_text_content": true,
@@ -2130,11 +2313,13 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
-        "アートワーク"
+        "アートワーク",
+        "セルシェーディング",
+        "ポスター"
       ],
       "rating": 11,
       "vote_count": 13,
-      "revision_count": 1,
+      "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:8046dabe45bc6c2c7753e47fa47cc68f6ad6000b7414dc965a96b5b8b718ae13",
       "has_text_content": true,
@@ -2310,11 +2495,13 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
-        "アートワーク"
+        "scpアート",
+        "アートワーク",
+        "セルシェーディング"
       ],
-      "rating": 11,
-      "vote_count": 13,
-      "revision_count": 4,
+      "rating": 12,
+      "vote_count": 14,
+      "revision_count": 5,
       "comment_count": 1,
       "content_hash": "sha256:b1a5c6a05382aac4a5ec771526797413fddd5dc24c4edfe77d4aab865ea15747",
       "has_text_content": true,
@@ -2363,12 +2550,14 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
+        "scpアート",
         "アートワーク",
-        "オールドマン"
+        "オールドマン",
+        "塗彩色"
       ],
       "rating": 3,
       "vote_count": 9,
-      "revision_count": 1,
+      "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:4374a84a73c1f5209f402636fe37ac64a1af22cc730a754bbb15d3605f3b15b3",
       "has_text_content": true,
@@ -2417,13 +2606,15 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
+        "goiアート",
         "アートワーク",
         "サーキック",
-        "ヤルダバオート"
+        "ヤルダバオート",
+        "塗彩色"
       ],
       "rating": 10,
       "vote_count": 14,
-      "revision_count": 2,
+      "revision_count": 3,
       "comment_count": 1,
       "content_hash": "sha256:8816da4715311936a4bb23bd4ce71b381636dae0a7dcf09f6e0168fe5f7c2ddf",
       "has_text_content": true,
@@ -2465,11 +2656,14 @@
       "summary_basis_type": "description",
       "tags": [
         "jp",
-        "アートワーク"
+        "taleアート",
+        "アートワーク",
+        "塗彩色",
+        "職員アート"
       ],
       "rating": 43,
       "vote_count": 45,
-      "revision_count": 1,
+      "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:c55d2bc34135d433e7ef62c9249db5db36551efd1c08ffb3266c87e9c24b531b",
       "has_text_content": true,
@@ -2578,12 +2772,14 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
+        "scpアート",
         "アートワーク",
-        "オールドマン"
+        "オールドマン",
+        "セルシェーディング"
       ],
       "rating": -22,
       "vote_count": 24,
-      "revision_count": 2,
+      "revision_count": 3,
       "comment_count": 2,
       "content_hash": "sha256:1f583fd87df77dc4ab16bfc87f3fdac8bfe801500a61e2859e38d6d1eb562e7f",
       "has_text_content": true,
@@ -2632,11 +2828,13 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
-        "アートワーク"
+        "アートワーク",
+        "塗彩色",
+        "職員アート"
       ],
       "rating": 6,
       "vote_count": 12,
-      "revision_count": 2,
+      "revision_count": 3,
       "comment_count": 1,
       "content_hash": "sha256:476e2208e4f9a76021faf1d205912831dfc4bedba9b133dfa766300234334c73",
       "has_text_content": true,
@@ -2685,11 +2883,13 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
-        "アートワーク"
+        "scpアート",
+        "アートワーク",
+        "セルシェーディング"
       ],
       "rating": 6,
       "vote_count": 8,
-      "revision_count": 2,
+      "revision_count": 3,
       "comment_count": 1,
       "content_hash": "sha256:e8b1c145a8e25ae5bdf85043c8ccc4e93821e32ccdc45509a481fcb0256f04de",
       "has_text_content": true,
@@ -2738,11 +2938,13 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
-        "アートワーク"
+        "scpアート",
+        "アートワーク",
+        "塗彩色"
       ],
       "rating": 12,
       "vote_count": 16,
-      "revision_count": 1,
+      "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:b76bc1f6e65ee1e139c43b09090c594d84a89c71c886679f41d31345ab009e18",
       "has_text_content": true,
@@ -2791,11 +2993,14 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
-        "アートワーク"
+        "scpアート",
+        "アートワーク",
+        "セルシェーディング",
+        "画像編集"
       ],
       "rating": -2,
       "vote_count": 12,
-      "revision_count": 2,
+      "revision_count": 3,
       "comment_count": 1,
       "content_hash": "sha256:c7157519802a72361e45112ec42630fc85e6069fca6773549eac41332fa7f171",
       "has_text_content": true,
@@ -2844,12 +3049,15 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
+        "scpアート",
         "アートワーク",
+        "セルシェーディング",
+        "ポスター",
         "無限の家具店"
       ],
       "rating": 3,
       "vote_count": 11,
-      "revision_count": 2,
+      "revision_count": 3,
       "comment_count": 1,
       "content_hash": "sha256:e7f08ece845b716efffdb0f343531545dc53c0344e2cc7d855acf560a6b7d6a5",
       "has_text_content": true,
@@ -2954,12 +3162,15 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
+        "scpアート",
         "アートワーク",
-        "不死身の爬虫類"
+        "スケッチ",
+        "不死身の爬虫類",
+        "色鉛筆"
       ],
       "rating": -10,
       "vote_count": 14,
-      "revision_count": 3,
+      "revision_count": 4,
       "comment_count": 1,
       "content_hash": "sha256:af3cd5b8a6be308afbc4c694642a1358aaaae41b445726063bfde9769e6c64bb",
       "has_text_content": true,
@@ -3008,12 +3219,14 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
+        "scpアート",
         "アートワーク",
+        "セルシェーディング",
         "ペスト医師"
       ],
       "rating": 14,
       "vote_count": 14,
-      "revision_count": 6,
+      "revision_count": 7,
       "comment_count": 1,
       "content_hash": "sha256:2b431b1a5264002398970f4e2918fdbf582c1a8a8ee9a6d19224e955fd8b2a43",
       "has_text_content": true,
@@ -3107,13 +3320,15 @@
       "summary_basis": "SCP-131-AとB。Blender 5.0を使用して約2日間で作成しました。",
       "summary_basis_type": "description",
       "tags": [
+        "3dレンダリング",
         "en",
+        "scpアート",
         "アイポッド",
         "アートワーク"
       ],
       "rating": 16,
       "vote_count": 18,
-      "revision_count": 3,
+      "revision_count": 4,
       "comment_count": 2,
       "content_hash": "sha256:6e3653e379dd2383809a09aaf0b35613b214bba9c74c67e3139d0f67d32ac1d2",
       "has_text_content": true,
@@ -3163,11 +3378,13 @@
       "tags": [
         "en",
         "scp-2521",
-        "アートワーク"
+        "scpアート",
+        "アートワーク",
+        "塗彩色"
       ],
       "rating": 17,
       "vote_count": 17,
-      "revision_count": 3,
+      "revision_count": 4,
       "comment_count": 1,
       "content_hash": "sha256:b3ac01136dc37698e873e15fee0cc48ed3e07de7e204190e33e74c3d34e61827",
       "has_text_content": true,
@@ -3276,11 +3493,12 @@
       "tags": [
         "en",
         "アートワーク",
-        "オールドai"
+        "オールドai",
+        "スケッチ"
       ],
       "rating": 11,
       "vote_count": 15,
-      "revision_count": 1,
+      "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:3d1134ae0cc074216d3d7b1dbfad6cd6b8fbc3ff61d4dd570bd5b29a434bd0f1",
       "has_text_content": true,
@@ -3329,11 +3547,13 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
-        "アートワーク"
+        "scpアート",
+        "アートワーク",
+        "塗彩色"
       ],
       "rating": 10,
       "vote_count": 14,
-      "revision_count": 1,
+      "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:b367dc6a9db72db55db4a8049737b7eb92ace33d72b2fea7c4276ad3b8594d9b",
       "has_text_content": true,
@@ -3443,13 +3663,15 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
+        "scpアート",
         "アートワーク",
+        "スケッチ",
         "不死身の爬虫類",
         "深淵目録"
       ],
       "rating": 4,
       "vote_count": 14,
-      "revision_count": 4,
+      "revision_count": 5,
       "comment_count": 3,
       "content_hash": "sha256:284df361cdc50878a0529c98774f003f8a7ce0ba61970ad32c21b33f9bee94c6",
       "has_text_content": true,
@@ -3498,11 +3720,13 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
-        "アートワーク"
+        "scpアート",
+        "アートワーク",
+        "セルシェーディング"
       ],
       "rating": 10,
       "vote_count": 10,
-      "revision_count": 1,
+      "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:ba4c29392552bec607e6b93b50873f92efef7506ae68e07776cdc990baf70e2e",
       "has_text_content": true,
@@ -3551,12 +3775,14 @@
       "summary_basis_type": "description",
       "tags": [
         "en",
+        "scpアート",
         "アートワーク",
-        "オールドai"
+        "オールドai",
+        "ピクセル画"
       ],
       "rating": 6,
       "vote_count": 10,
-      "revision_count": 4,
+      "revision_count": 5,
       "comment_count": 1,
       "content_hash": "sha256:2e15f1bed7e7342aeb3039c1cb30ce3c7d381f1bb5dbe0e156fc33e9b766c12e",
       "has_text_content": true,
@@ -3655,8 +3881,8 @@
         "変容",
         "_イベント1"
       ],
-      "rating": 0,
-      "vote_count": 32,
+      "rating": -1,
+      "vote_count": 33,
       "revision_count": 3,
       "comment_count": 2,
       "content_hash": "sha256:6ee29f9e27b1270ae32062f5ef6dd87de68bd603c7949d6ef82019ca69a780a0",
@@ -3825,14 +4051,16 @@
       "tags": [
         "en",
         "goicon-2026",
+        "goiアート",
         "アートワーク",
+        "セルシェーディング",
         "マクスウェリズム",
         "壊れた神の教会",
         "聖ヘドウィグ"
       ],
       "rating": 7,
       "vote_count": 7,
-      "revision_count": 4,
+      "revision_count": 5,
       "comment_count": 3,
       "content_hash": "sha256:399b95af9fbb4df61e7af0e613fbc050b90024ef8b862924069cf6f7185792be",
       "has_text_content": true,
@@ -4531,11 +4759,12 @@
       "summary_basis_type": "description",
       "tags": [
         "jp",
+        "taleアート",
         "アートワーク"
       ],
       "rating": 73,
       "vote_count": 77,
-      "revision_count": 1,
+      "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:99916ee33134201f2e622bb1bc980d39387e866b1d7bffcb39c3812b87c243bb",
       "has_text_content": true,
@@ -5239,8 +5468,8 @@
         "夜行性",
         "_イベント4"
       ],
-      "rating": 48,
-      "vote_count": 50,
+      "rating": 49,
+      "vote_count": 51,
       "revision_count": 3,
       "comment_count": 1,
       "content_hash": "sha256:04d33ed7ab8da4162088108dcc1ed6af123f27e801ce12f863bb7792eed30e32",
@@ -6028,8 +6257,8 @@
         "_イベント2",
         "_イベント3"
       ],
-      "rating": 7,
-      "vote_count": 27,
+      "rating": 8,
+      "vote_count": 28,
       "revision_count": 2,
       "comment_count": 2,
       "content_hash": "sha256:0edac568791a065a199207c5a7a02cb10841881b096765a078b2fcc3588f2fc2",
@@ -6318,8 +6547,8 @@
         "ダーク",
         "日常系"
       ],
-      "rating": 9,
-      "vote_count": 9,
+      "rating": 11,
+      "vote_count": 11,
       "revision_count": 3,
       "comment_count": 0,
       "content_hash": "sha256:f5a784992b923dea03adbc90655267876264314894a828a881641a59406e30c1",
@@ -6743,8 +6972,8 @@
         "自己複製",
         "自律"
       ],
-      "rating": 42,
-      "vote_count": 48,
+      "rating": 43,
+      "vote_count": 49,
       "revision_count": 2,
       "comment_count": 3,
       "content_hash": "sha256:7e9645a32fc18ef250302ee5d70dce444080a8e5019b2819836f8882dadabb9d",
@@ -6908,8 +7137,8 @@
         "適応",
         "_イベント2"
       ],
-      "rating": 111,
-      "vote_count": 127,
+      "rating": 115,
+      "vote_count": 131,
       "revision_count": 4,
       "comment_count": 7,
       "content_hash": "sha256:26fbd9ec2024884480df681b720f9ef76e1b80c34361099be3bc6d6e38c8a83a",
@@ -6960,8 +7189,8 @@
         "xmas2026",
         "_イベント3"
       ],
-      "rating": 24,
-      "vote_count": 60,
+      "rating": 25,
+      "vote_count": 61,
       "revision_count": 7,
       "comment_count": 3,
       "content_hash": "sha256:39eb8964b96159c12735a2e5f0be55b72d76829eb32b1f68d51e454822d12c23",
@@ -7124,8 +7353,8 @@
         "死体",
         "認識災害"
       ],
-      "rating": 25,
-      "vote_count": 59,
+      "rating": 26,
+      "vote_count": 60,
       "revision_count": 5,
       "comment_count": 0,
       "content_hash": "sha256:0192947238fc8b36ee99e1c5eaee69ab90d300d0c3f7f493ba3ec1e4ab1ffa2d",
@@ -7135,347 +7364,6 @@
       "baseline": false,
       "is_new_this_run": false,
       "notification_id": "1469856430"
-    },
-    {
-      "wikidot_id": "1469855022",
-      "page_name": "scp-2629",
-      "url": "https://scp-jp.wikidot.com/scp-2629",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "SCP報告書",
-      "article_title": "SCP-2629",
-      "subtitle": "ペイントボール29年戦争",
-      "authors": [],
-      "original_title": "SCP-2629 - The Twenty-Nine Year Paintball War",
-      "original_url": "https://scp-wiki.wikidot.com/scp-2629",
-      "original_authors": [
-        "rockyred9"
-      ],
-      "original_year": "2017",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "Fumi_Sagara"
-      ],
-      "translators": [
-        "Fumi_Sagara"
-      ],
-      "created_at_utc": "2026-11-13T08:32:47.000Z",
-      "created_at_jst": "2026-11-13T17:32:47+09:00",
-      "created_by": "Fumi_Sagara",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-2629は、ポーランドのクラクフ郊外に位置する、以前は「████████ █████████」として知られていた閉鎖された屋内ペイントボール場です。SCP-2629には、SCP-2629-Aと指定された5体のクラスⅢ霊的実体が定着しています。個々のSCP-2629-A実体には、SCP-2629-A-1からSCP-2629-A-5までの指定番号が振られています。顔認証ソフトウェアによると、SCP-2629-Aはクラクフの約5キロメートル郊外で飲酒運転事故により死亡した5人の10代の若者（名前および写真による身元確認については、ドキュメント2629-2「SCP-2629-Aの起源の可能性」を参照）と酷似しています。これら5人の若者がペイントボール場として営業していた時期のSCP-2629を訪れたという記録は存在しません。\n通常、SCP-2629-Aは目視可能な状態で出現している間も非実体ですが、いくつかの例外が存在します。SCP-2629-Aの武器から発射されたペイントボールは、物理的に触れられる実体を持つだけでなく、SCP-2629-Aの消失とともに消失することもありません。SCP-2629-Aによって発射されたペイントボールの化学分析では、異常な特性は検出されませんでした。さらに、SCP-2629-Aに向けて発射されたペイントボールは、他のあらゆる固形物に対する場合と同様に実体に命中します。\nSCP-2629-Aは通常、毎日午後1時にSCP-2629内に出現します。放置された場合、SCP-2629-AはSCP-2629を離れて周辺地域を徘徊し始め、ペイントボールガンで人々や所有物にペイントを吹き付けます。これは「Aleph-2629シナリオ」と呼ばれます。（注: 時間の経過に伴うAleph-2629シナリオの変化については、2629-イベントタイムラインを参照してください）。Aleph-2629シナリオは通常数時間続き、その後SCP-2629-Aは消失し始めます。Aleph-2629シナリオが発生したかどうかにかかわらず、SCP-2629-Aは常に午後1時にSCP-2629内に再出現します。\nこれまでのところ、SCP-2629-AによるAleph-2629シナリオを阻止する唯一の方法は、彼らの出現直後に「フラッグ戦」のペイントボールゲームに巻き込むことです。機動部隊イオタ-17が試合に勝利した場合、SCP-2629-Aは平和裏に消失し、翌日の午後1時になるまで再出現しません。機動部隊イオタ-17が敗北するか、ペイントボールの従来のルールを破った場合、Aleph-2629シナリオが発生します。\nインタビューログ:\nSCP-2629-Aとの対話の試みは、非常に困難を極めています。SCP-2629-Aは機動部隊イオタ-17とのゲーム中の軽口には快く応じますが、ペイントボール以外の主題についての会話には関心を示しません。それにもかかわらず、ペイントボールの試合中に彼らとコミュニケーションを図る試みがこれまでに何度も行われています。\n\nベン・カスジサック博士は、SCP-2629-Aとの毎日の試合において機動部隊イオタ-17のメンバーの1人と交代しました。カスジサック博士は機動部隊イオタ-17の標準的なペイントボール装備を着用しています。すべての会話はポーランド語から翻訳されています。\nカスジサック博士: おい、俺はただ——[カスジサック博士はSCP-2629-A-2からのペイントボールを数発浴びる]\nSCP-2629-A-2: 試合を始めるか、黙ってろ！おい、お前はいつもの仲間じゃないな。\nカスジサック博士: 少し聞きたいんだが、なんでアンタは永遠にペイントボールの会場で過ごしてるんだ？\nSCP-2629-A-2: いいじゃないか？[SCP-2629-A-2が走り去る]\n\n2629-イベントタイムライン\n1988/1/20: クラクフ郊外の小さな地域から、奇妙な器物破損や幽霊の目撃情報が寄せられた。財団は正式に調査を開始。\n1988/1/22: SCP-2629が発見された。\n1988/1/24: 収容プロトコルの策定に伴い、SCP-2629の至近距離からの避難が実施された。\n1988/2/1: 機動部隊イオタ-17とSCP-2…",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "keter",
-        "scp",
-        "ゲーム",
-        "人間型",
-        "地下",
-        "場所",
-        "知性",
-        "非実体",
-        "crom:series-3"
-      ],
-      "rating": 13,
-      "vote_count": 13,
-      "revision_count": 6,
-      "comment_count": 3,
-      "content_hash": "sha256:dbe99eb31bfd743e75488f84597fb4a3f2b2b47762fb9d76de0220f22acee793",
-      "has_text_content": true,
-      "text_content_length": 6209,
-      "first_seen_at_jst": "2026-11-14T10:25:32.803416+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1469855022"
-    },
-    {
-      "wikidot_id": "1469850874",
-      "page_name": "scp-3294-jp",
-      "url": "https://scp-jp.wikidot.com/scp-3294-jp",
-      "edition": "jp_original",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "jp_tag"
-      ],
-      "source_branch": "JP",
-      "source_branch_basis": "jp_tag",
-      "genre": "SCP報告書",
-      "article_title": "SCP-3294-JP",
-      "subtitle": "犬又",
-      "authors": [
-        "Akinagatuka"
-      ],
-      "original_title": null,
-      "original_url": null,
-      "original_authors": [],
-      "original_year": null,
-      "translation_year": null,
-      "translation_responsible": [],
-      "translators": [],
-      "created_at_utc": "2026-11-13T04:50:50.000Z",
-      "created_at_jst": "2026-11-13T13:50:50+09:00",
-      "created_by": "Akinagatuka",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-3294-JPは、日本の民話に登場する妖怪「猫又」に類似した特徴を持つ、極めて長寿な柴犬です。\n外見は全体的に白髪の混じった柴犬に酷似していますが、尾が根元から2本に分岐しています。X線検査の結果、尾骨そのものが2系統に分かれて発達していることが確認されており、それぞれ自立して動かすことが可能です。\nSCP-3294-JPの証言と回収された記録により120年前から生きていることが判明していますが、なぜこれほど長寿なのかは現在も調査中です。なお、歯の状態や毛並み、獣医による専門的な検査により、SCP-3294-JPの体年齢は一般的な中型犬の15歳であることが判明しており、収容開始から現在に至るまで外見および体内年齢の変化はありません。\n知能は人間と同等であり、人間の言語1を完全に理解しています。不完全ながらも発声器官を用いて喋ることが可能です。\nまた、SCP-3294-JPは微弱な知覚操作能力2を有しています。機嫌が良い、または周囲に甘えたいと感じた際、周囲の人間に対して「自分がまだ生後3ヶ月の愛くるしい子犬である」かのような幻覚・認識の錯覚を抱かせます。",
-      "summary_basis_type": "description",
-      "tags": [
-        "euclid",
-        "jp",
-        "scp",
-        "イヌ",
-        "動物",
-        "知性",
-        "精神影響",
-        "認識災害"
-      ],
-      "rating": 6,
-      "vote_count": 38,
-      "revision_count": 5,
-      "comment_count": 4,
-      "content_hash": "sha256:01f901456013a4736df278df0886a91d4c7badd6dc149971f6f41692623609de",
-      "has_text_content": true,
-      "text_content_length": 2861,
-      "first_seen_at_jst": "2026-11-14T10:25:32.803416+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1469850874"
-    },
-    {
-      "wikidot_id": "1469838006",
-      "page_name": "scp-l135-j",
-      "url": "https://scp-jp.wikidot.com/scp-l135-j",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "SCP報告書",
-      "article_title": "SCP-L135-J",
-      "subtitle": "超強力超能力者",
-      "authors": [],
-      "original_title": "Very Powerful Psychic Man",
-      "original_url": "https://scp-wiki.wikidot.com/scp-l135-j",
-      "original_authors": [
-        "trennerdios"
-      ],
-      "original_year": "2017",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "samoyedkamen"
-      ],
-      "translators": [
-        "samoyedkamen"
-      ],
-      "created_at_utc": "2026-11-12T16:35:23.000Z",
-      "created_at_jst": "2026-11-13T01:35:23+09:00",
-      "created_by": "samoyedkamen",
-      "content_warnings": [],
-      "summary_basis": "説明: これは……男性の声、ですね。はい、男性です。若そうですが、とても聡明な響きがします。年齢は、そうですね……9歳から、42歳の間、といったところでしょうか、まだはっきりしませんね。どなたか、そういう方をご存じありませんか？　少年、それとも中年男性、でしょうか？\n感じてきました……その人はどうやら、人、もしくは物に関する業界で働いているようですね。人か物、どちらかですね。たとえば、建設業とか、小売業でしょうか？　おっ、反応がありましたね、小売業のお知り合いですか？　あ、違う。じゃあ建設、いわゆる架設関係？　これも違う？　では、架……架空請求？　そう、それです！　サギ師！　そうですね、サギだって人に関わるお仕事ですからね。はい、声が教えてくれました、間違いなくサギ師だったそうです。その人はおいくつでした？　57歳？　なるほど、間違いなくその方です！　57歳だと声が教えてくれました、なるほど、そうですか。\n今度はいろんな声が聞こえてきています。そのほとんどが、この人物には何か特別な趣味、あるいは能力、性格的な特徴……まあ、とにかく何かがあったと言っています。あなたが思い浮かべているその人には、そういったものが何かありましたか？　なるほど？　いやな人だった？　わかりました。今聞こえている声によると、少し違うようですが、まあ、あなたはそう感じたんでしょうね。その方には、何か能力がありましたか？　なるほど。ええ、聞こえます。今、声が聞こえてきました。その方は……何かに影響を及ぼすことができたそうです。心当たりはありますか？　何か単語が浮かんできます。最初の文字は……R……いや、Pかもしれません。パイロット？　その方はパイロットでしたか？　それともペーパー？　紙に関わる仕事をしていましたか？　はい？　ああ、文書に影響を及ぼすことができた？　そうです！　まさに今、声がそう教えてくれています。文書に影響を及ぼすことができたんですね。文書は普通、紙に書かれていますからね。え？　紙じゃない？　電子文書だけ？　なるほど、問題ありません、声によると、結局は電子文書に移行しないといけなかったそうです。声がそう言っています。私は声が教えてくれるとおりに話しているだけですよ。ええ、もしかしたら皆様、少し勘違いがあったのかもしれませんね。過去には紙の文書も扱っていたような言い方をしてるんです、この声が。私にはわかりません、声のとおりに話しているだけなんです。\nそちらの方？　あなたもこの人物をご存じなんですか？　おそらくそう？　どういうご関係だったんでしょう？　いえ、それはできません。私から直接質問することはできないんです。声のほうから話してもらうしかないんです。いえ、そういう仕組みじゃないんですよ、お客様。すみませんが、そういう仕組みではないんです。そちらの方。ええ、あなたです。あなたもこの人物をご存じでしたか？　どうも、あなたはこの声の主を知っているような気がするんです。ええ、声が教えてくれます、あなたはスターバックスで働いていますね。いえいえ、違いますよ、私はただ、声が教えてくれることを伝えているだけです。「うちのスタッフ」？　何のことか分かりませんね。誰もあなたの会話を盗み聞きなんてしていませんよ。声が教えてくれたんです、あなたがスターバックスで働いていると。それから、あなたはウィスコンシン州の出身だとも言っています。当たっていますか？　あなたの訛りなんて、全然気づきませんでしたよ、お客様。本当に、私はただ……いえ、違います。違いますよ。声が教えてくれたんです、あなたにはほとんど訛りがないそうです。でも、今なら確かに聞き取れます。ええ。声の主もスターバックスで働いていた？　なるほど、それならお知り合いでも納得ですね。いえ、違いますよ、そういう仕組みじゃないんです。え？　ダメ人間？　声によると、本人はダメ人間ではないらしいですよ。あなたと一緒にウィスコンシン州のスターバックスで働いていたとき、自分の能力を発見したそうです。ええ、そう言っています。何か心当たりはありますか？　ない？　そうですか。さて、皆さん、この素晴らしい体験を共有してくださって、本当にありがとうございました。残念ながら、そろそろお時間となってしまいました。",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "euclid",
-        "scp",
-        "ジョーク",
-        "メタ",
-        "予知",
-        "人間型",
-        "知性"
-      ],
-      "rating": 5,
-      "vote_count": 13,
-      "revision_count": 1,
-      "comment_count": 4,
-      "content_hash": "sha256:2aebc1137149ed9c15eeda67c8f6e61372551b88948dc112f3abb8e343a19baa",
-      "has_text_content": true,
-      "text_content_length": 2503,
-      "first_seen_at_jst": "2026-11-13T10:47:19.092610+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1469838006"
-    },
-    {
-      "wikidot_id": "1469835917",
-      "page_name": "fuhen-no-aka",
-      "url": "https://scp-jp.wikidot.com/fuhen-no-aka",
-      "edition": "jp_original",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "jp_tag"
-      ],
-      "source_branch": "JP",
-      "source_branch_basis": "jp_tag",
-      "genre": "Tale",
-      "article_title": "不変の朱",
-      "subtitle": null,
-      "authors": [
-        "terukami"
-      ],
-      "original_title": null,
-      "original_url": null,
-      "original_authors": [],
-      "original_year": null,
-      "translation_year": null,
-      "translation_responsible": [],
-      "translators": [],
-      "created_at_utc": "2026-11-12T14:40:23.000Z",
-      "created_at_jst": "2026-11-12T23:40:23+09:00",
-      "created_by": "terukami",
-      "content_warnings": [],
-      "summary_basis": "この著者の他の作品\n\n彼女は、静寂の中で人形を愛でていた。\n余分な肉も、寸分の狂いも存在しない関節の収まり。幾年の年月が流れようとも、決して色褪せず、朽ち果てることのない磁器の肌。\n西日の射し込む広大な屋敷の書斎で、古びた革装の洋書を膝に載せたまま窓外を眺める彼女の横顔は、いつ見てもこの世のものとは思えぬほど儚く、そして美しかった。帝都の金融界を牛耳る名家の令嬢として、文字通り蝶よ花よと育てられてきた彼女は、社交界の喧騒からひっそりと身を引くようにして、この静謐な箱庭に暮らしていた。\n「本がお好きなんですか」\nまだ彼女とろくに言葉も交わせなかった頃、古い蔵書の並ぶ棚の前で僕が問いかけると、彼女は読書の指を止め、薄く唇を綻ばせた。その表情には、どこか現実離れした透明な冷たさがあった。\n「ええ。何度開いても、ここに書かれた言葉は決して変わりませんもの」\nその声には、移りゆく世の憂いから遠く離れた、遠い世界の約束を慈しむような響きがあった。\n誰一人として気安く近づくことのできない「高嶺の花」として崇められてきた彼女にとって、文字の綴る筋書きと、決して老いることのない人形の世界だけが、唯一心を癒せる絶対の安らぎだったのだろう。老いてゆくことへの底知れぬ恐怖、そして自らの美貌や日常が変わってしまうことへの耐え難い拒絶。それらはすべて、彼女の心の奥深くに澱のように沈んでいたはずだった。\nそんな彼女が、何故僕のような男の求婚を受け入れたのか。\nいまだにそれはわからない。ただ、閉じられた箱庭に迷い込んだ僕という異物は、彼女にとって退屈を紛らわせるための、あるいは初めて知る「色恋」という未知の演劇の台本に過ぎなかったのかもしれない。\n「私のこと、ずっと好きでいて頂戴ね？」\nあの爛漫たる春の夜、僕の手を冷ややかに握り返した彼女の指先は、ひどく熱がなく、むしろ凍てつくほどに冷たかった。\n僕はその冷たさを、ただ純粋な恋の恥じらいだとばかり思い込んでいたのだ。彼女が抱えている破滅的なまでの「不変への執着」の深さにも気づかず、僕はのこのこと、その美しき呪縛の網にかかりに行った。\n\n最初に違和の針が胸を刺したのは、秋の初吉しょきつであった。\n庭木を揺らす風が冷たさを帯び始めてきた頃、二人で帝都の街へ出かけようと玄関の三和土に立った折のことだった。彼女が羽織の袖を濡らしたのを拭おうと、僕はふと、その腕に手を伸ばした。\nそうして触れた瞬間、僕のてのひらは奇妙な硬さに阻まれた。\n「……気づかれたかしら」\n彼女は振り返りもせず、おもむろにつま先でコンコンと板敷きを叩いた。硬質で、生命の温もりの一切を欠いた乾いた音が、静まり返った廊下に寂しく響く。解けた袖口から覗いていたのは、熟練の職人の手で幾重にも刻印が打ち込まれた、冷たい真鍮と白磁の関節であった。\n「不便ではありませんか、そんな……」\n「いいえ。以前の腕よりも遥かに正確に動きますわ。……それに、老いて朽ちてゆくものにしがみつく理由なんて、どこにもないでしょう？」\n彼女は事もなげにそう言った。\n莫大な財力を背景に、誰の許可をも得ず、自分の身体に外科もメスを入れさせる。僕の知らぬ間に生身の肉体を切り落とし、冷酷な機械へと置き換えていくその身勝手さに、身を切られるような思いと、激しい裏切りの感情が胸を焼いた。\n──そして、それと同時に、僕の醜い内臓は、別の熱を帯びて痙攣していた。\n西日の斜光に照らされた真鍮の袖口、寸分の歪みもない磁器の指先。\n僕が恋い慕ったあの端正な顔立ちと物憂げな儚さが、永遠に老いない人形という美の象徴へとゆるやかに変化していく。その背徳的な人工美に、僕は激しい悪寒と共に、ゾクリとするほどの恍惚を覚えてしまっていた。怖い。彼女が人間でなくなってしまうのが怖い。しかし、それ以上に、このまま美しく仕上がっていく彼女を見ていたいという、歪んだ疼きが心の底から湧き上がってくる。\n僕は恐怖に引き攣る顔を懸命に宥め、引き攣った笑顔をその場に貼り付けるしかなかった。\n\nそれから、僕たちの暮らす屋敷の中の「匂い」が少しずつ、しかし決定的に変わり果てていった。\nかつて、静かな書斎を満たしていた古い紙の匂いと微かな薔薇の芳香は、次第に工業的な機械油と消毒液のツンとした、独特な匂いに塗り替えられていった。午後の茶会ティータイム…",
-      "summary_basis_type": "opening",
-      "tags": [
-        "jp",
-        "tale",
-        "xmas2026",
-        "大正150年",
-        "_イベント3",
-        "_イベント4"
-      ],
-      "rating": 26,
-      "vote_count": 30,
-      "revision_count": 1,
-      "comment_count": 1,
-      "content_hash": "sha256:21210157efbbc2cd298da85f90cfe8cd459aa10e984b62ac76e72f9e5e62033e",
-      "has_text_content": true,
-      "text_content_length": 3655,
-      "first_seen_at_jst": "2026-11-13T10:47:19.092610+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1469835917"
-    },
-    {
-      "wikidot_id": "1469833473",
-      "page_name": "scp-4461-jp",
-      "url": "https://scp-jp.wikidot.com/scp-4461-jp",
-      "edition": "jp_original",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "jp_tag"
-      ],
-      "source_branch": "JP",
-      "source_branch_basis": "jp_tag",
-      "genre": "SCP報告書",
-      "article_title": "SCP-4461-JP",
-      "subtitle": "あなたの耳の中にいるキモい虫 〜カタツムリの巻〜",
-      "authors": [
-        "Tutu-sh"
-      ],
-      "original_title": null,
-      "original_url": null,
-      "original_authors": [],
-      "original_year": null,
-      "translation_year": null,
-      "translation_responsible": [],
-      "translators": [],
-      "created_at_utc": "2026-11-12T12:33:26.000Z",
-      "created_at_jst": "2026-11-12T21:33:26+09:00",
-      "created_by": "Tutu-sh",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-4461-JPは大多数の哺乳類の体内に生息する陸棲有殻巻貝です。体サイズは宿主の種によって異なり、ヒト（Homo sapiens）の場合は一般的に直径約1 cmの個体が認められます。SCP-4461-JPは確認された範囲内で全ての獣類の種と共生関係を構築しており、体内に認められない事例は先天的な身体障害を持つ個体や特定の外傷を負った個体等に限られます。\nSCP-4461-JPの構造は、一般的な生物学・医学・解剖学の文献で解説される蝸牛の構造に類似します。獣類はSCP-4461-JPが頭蓋内に共生していない場合、振動を電気信号に変換することが不可能です。このため獣類はSCP-4461-JPの影響なしに鼓膜および耳小骨あるいはその他の骨による伝導を受容することが不可能であり、聴覚において大きく依存しています。\n\n形態と生態\n\n基本構造\n\n一般的なカタツムリ（上）とその解剖図（下）\n\nSCP-4461-JPの殻は炭酸カルシウム骨格でなくリン酸カルシウム骨格で構成されており、特にヒドロキシアパタイトを主体とします。これは一般的なカタツムリの殻と異なり脊椎動物の硬骨と類似する組成および構造であり、宿主の内耳領域のうち前庭と癒合しています。殻が宿主体の骨迷路を形成する一方で外套膜が膜迷路を形成しており、外套膜内部の内臓嚢が聴覚器官としての機能を果たします。\n生態と生活環\nSCP-4461-JPの形状は一般的なカタツムリのものと外見上類似しますが、内部構造が大きく異なります。内臓嚢に収納された器官系のうち、排出系および呼吸系は宿主体の機能に取り込まれており、SCP-4461-JPが独自に持つ器官系としては著しく退化しています。また消化系も従来の機能の大部分を喪失していると見られます（後述）。SCP-4461-JPは宿主の血管から血液を供給されており、生命活動の維持に必要な酸素や栄養分は宿主の血液中から摂取していると推測されます。また代謝に際して生じる老廃物は宿主の血液中に分泌していると考えられます。\n寄生性の動物は自由生活性の動物と比較して生殖能力が発達する傾向がありますが、SCP-4461-JPにも同様の傾向が認められます。SCP-4461-JPは直接的な交尾行動を行わないものの、生産した精子や卵子を生殖孔から放出して宿主体内の血流に乗せ、血管内で接合させます。発生した胚は膀胱に到達し、膀胱壁の組織を通過して尿中に排出されます。膀胱や尿道を経由しての排出が不能な粒径まで胚が成長する事例や、体内で無分別に増殖して血管やその他の器官・組織に侵襲する事例は稀です。\nSCP-4461-JPおよびその胚は宿主のMHC抗原分子を取り込んで利用することで、免疫細胞により自己として認識されます。またSCP-4461-JPは宿主の血液中に自己の配偶子を放出しているため、宿主が雌個体である場合にはその胎児にも胚が侵入します。こうしてSCP-4461-JPは宿主個体内で共生関係を維持し、また宿主個体間で世代を継承します。\n宿主体の一部として\n\nSCP-4461-JPの断面図\n\nSCP-4461-JPは消化系およびその周囲を取り巻く体腔の位置関係が変異しており、消化管が中央階相当管、体腔が前庭階および鼓室階に相当する管を構成します。これらの管は宿主体に起源を持つリンパ液とSCP-4461-JPに起源を持つ体液との混合液により充填されています。SCP-4461-JPが前庭階で鐙骨からの振動を受け取ると、この振動は内部の液体の圧力波を発生させ、中央階を通じて鼓室階へ伝導されます。\nSCP-4461-JPの中央階すなわち消化管において、消化管内壁を構成する細胞は振動により微柔毛が屈曲します。この屈曲の動作により内壁の細胞で活動電位が発生し、SCP-4461-JPの感覚ニューロンから宿主の聴神経に興奮が伝達されます。当該の刺激を宿主の脳は音として解釈します。\n通常SCP-4461-JPは左右の内耳領域においてそれぞれ1匹共生しており、3匹以上の個体が1体の宿主体内に存在する事例は稀です。これは生息可能個体数が宿主による調整を受けている、あるいは資源を共有する同種他個体を排除している可能性が予察されています。ただし、尿の飲用や注射などによって胚を取り込んだ場合、宿…",
-      "summary_basis_type": "description",
-      "tags": [
-        "jp",
-        "scp",
-        "ticonderoga",
-        "xmas2026",
-        "動物",
-        "寄生",
-        "排泄",
-        "擬態",
-        "無脊椎動物",
-        "生命",
-        "神経",
-        "種族",
-        "聴覚",
-        "血液",
-        "骨格",
-        "_イベント2",
-        "_イベント3"
-      ],
-      "rating": 51,
-      "vote_count": 61,
-      "revision_count": 7,
-      "comment_count": 2,
-      "content_hash": "sha256:366642e2e1f8da318eb1a337eb7a9d8a83c7e888a40485fc09ca126b033bf573",
-      "has_text_content": true,
-      "text_content_length": 3559,
-      "first_seen_at_jst": "2026-11-13T10:47:19.092610+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1469833473"
-    },
-    {
-      "wikidot_id": "1469833471",
-      "page_name": "scp-1638-j",
-      "url": "https://scp-jp.wikidot.com/scp-1638-j",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "SCP報告書",
-      "article_title": "SCP-1638-J",
-      "subtitle": "謎に包まれし漆黒の印刷版",
-      "authors": [],
-      "original_title": "A Dark and Mysterious Printing Plate",
-      "original_url": "https://scp-wiki.wikidot.com/scp-1638-j",
-      "original_authors": [
-        "Zekky"
-      ],
-      "original_year": "2012",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "samoyedkamen"
-      ],
-      "translators": [
-        "samoyedkamen"
-      ],
-      "created_at_utc": "2026-11-12T12:31:41.000Z",
-      "created_at_jst": "2026-11-12T21:31:41+09:00",
-      "created_by": "samoyedkamen",
-      "content_warnings": [],
-      "summary_basis": "説明: 回りくどい話は抜きにしよう。SCP-1638-Jは21cm×30cmの鉛製印刷版で、石炭みたいに真っ黒な色をしている。かいつまんで言うと、版面の大部分は4冊の異なる小説に関する英語の広告のようなんだが、それで決まりって言うにはまだ早い。白黒はっきりさせるために、SCP-1638-Jに記されている英文の内容を以下に用意した。\n\n切り札の十八番\nジェリーは盛りを過ぎたゴルファーだが、未だにメジャートーナメントの優勝経験がない。ジェフは定年まであと1週間のベテラン警察官。プレザント・スプリングス・ゴルフクラブの有力会員が殺害される事件が起き、捜査に駆り出されたのはジェフ。そこにジェリーが助け舟を出す。条件はひとつ、毎年恒例のペア・ゴルフトーナメントで自分と組むこと。一匹狼で鳴らしたジェフは、渋々ながら話に乗る。まさかのタッグ、ぶつかり合う二人の共闘、果たして結末やいかに？\n愛しのビッグ・アップル[訳注1]\nニューヨーク暮らしの女性、サラは変化を求め、高給取りの座を自ら捨てる。果樹園で第二の人生を歩もうと田舎に移り住むも、田舎暮らしにはなかなか馴染めない。そんな彼女の前に現れたのは、経験豊富な農夫のジム、彼の助けでサラの暮らしは大きく変わる。そんな中、かつての雇い主から新たな仕事の誘いがかかり、サラは選択を迫られる。ニューヨークに舞い戻るか、ジムと果樹園に残るか？\n一難去ってフライパン\nエドワード・ブランはある日突然記憶を失い、彼の会社「ブランズパンズ」はたちまち経営の危機。世界に名だたるブランズパンズ、そのフライパンの秘伝の製法を知る者はわずか2人。エドワードの記憶が失われた以上、事態は一刻を争う。最後の頼みはかつての共同経営者、フアン・エスターボ。ところが運命の女神は微笑まない、フアンは身に覚えのない罪で塀の中。型破りの若手弁護士ジョセフ・ゲルドバウムは、フアンの身柄を取り戻してブランズパンズを倒産の危機から救えるか？\n何でも屋ジャック\nジャックは小さな農村で暮らす青年。ある日、村がゴブリンに襲われて壊滅し、逃げ延びたジャックはやがて大帝国の首都に流れ着く。城の厨房で料理人として働く彼に、ある日、運命の転機が訪れる。暗殺者の魔の手からアンナ姫を救った彼は、褒美として騎士の称号を打診されたのだ。ところがアンナ姫がドラゴンにさらわれてしまう。ジャックは軽口が売りの宮廷道化師アルバートを相棒に、ドラゴン退治と王女救出の旅に出る。\n\nSCP-1638-Jにはほかにも何やら文字が刻まれているが、あいにく何が記されているか、さっぱりわからない。\nSCP-1638-Jの製造年代は記載がなく、製造国もわかっていない。回収されたのは████年██月██日、場所はウィーンの印刷所。それは暗くて嵐の夜だった[訳注2]。\nSCP-1638-Jについて記述する者は、使い古された決まり文句を掃いて捨てるほど使うようになる[訳注3]。この効果は本人の意思とは無関係に生じ、当人は自分の文体が変わっていることを知らない。なぜSCP-1638-Jがこのような力を持つか。それは神のみぞ知る。\n最後にひとつ、大事なことを言っておこう。SCP-1638-Jで宣伝されている小説は、████年██月██日時点で1冊たりとも見つかっていない。調査が何の成果も得られなかった結果、財団は白旗を上げて捜索を打ち切った。\nまあ、世の中そんなものさ。\n注記:\nSCP-1638-Jについては、見たままが全てだよ。何も、ロケット工学をやろうって話じゃない。財団のリソースは限界、息つく暇もないさ。いよいよ手が回らないっていうのなら、SCP-1638-Jの追加実験なんて今やらなくてもいいだろう。█████████博士\nそれはどうかな。表紙だけで、本の価値はわからないぜ。████博士\n\n訳注\n1. 訳注: 「ビッグ・アップル(Big Apple)」はニューヨークの愛称。\n2. 訳注: イギリスの小説家エドワード・ブルワー＝リットンが1830年に発表した小説『ポール・クリフォード』の冒頭の一節。原典はさらに長大で、情景描写や解説が重ねられており、「メロドラマチックで装飾過多な悪文」の代名詞。\n3. 訳注: ありきたりな表現を意味する「クリシェ(cliché)」はもともと、鉛製の印刷版を指す言葉。",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "safe",
-        "scp",
-        "ジョーク",
-        "メタ",
-        "人工",
-        "情報災害"
-      ],
-      "rating": 4,
-      "vote_count": 12,
-      "revision_count": 5,
-      "comment_count": 1,
-      "content_hash": "sha256:7806773b61542acd3b129d85a11a3ce3c432f9735fb87e1b0057218a03c88ebd",
-      "has_text_content": true,
-      "text_content_length": 2153,
-      "first_seen_at_jst": "2026-11-13T10:47:19.092610+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1469833471"
     }
   ]
 }

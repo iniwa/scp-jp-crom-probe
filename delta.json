@@ -1,17 +1,175 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-12T11:01:00.852234+00:00",
-  "generated_at_jst": "2026-12-12T20:01:00.852234+09:00",
+  "generated_at_utc": "2026-12-13T09:05:18.494959+00:00",
+  "generated_at_jst": "2026-12-13T18:05:18.494959+09:00",
   "retention_hours": 168,
   "new_this_run_ids": [
-    "1470263951",
-    "1470265409",
-    "1470266606",
-    "1470267471",
-    "1470273261",
-    "1470276650"
+    "1470286047",
+    "1470294581",
+    "1470295032"
   ],
   "articles": [
+    {
+      "wikidot_id": "1470295032",
+      "page_name": "scp-4118-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4118-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-4118-JP",
+      "subtitle": "SCP-XXXX-JP - リトル・ゴジラ",
+      "authors": [
+        "Case_1991"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-13T05:32:02.000Z",
+      "created_at_jst": "2026-12-13T14:32:02+09:00",
+      "created_by": "Case_1991",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-4118-JPはウクライナ首都キーウより北約110km地点に位置するチェルノブイリ原子力発電所事故によって廃墟となった都市であるプリピチャに生息するイヌ科の動物群です。SCP-4118-JPは1986/4/26に発生したチェルノブイリ原子力発電所事故によって漏れ出た放射能によって変異した野生の犬が繁殖したことが起源だとされています。身体的特徴としては体長1〜1.7m近く大型化し、肌は毛が生えておらず焦げ爛れたように黒く、血が滲んだような褐色混じりの赤の斑点が存在します。また放射能による影響で本来存在しない部位に不完全な脚や眼球、尻尾、及び未知の器官が存在します。性格は獰猛で警戒心が強く攻撃的であり、凡そ6〜8匹の群れで行動します。\nSCP-4118-JPはその起源から人体にとって致命的なレベルの放射能に長時間さらされても生存可能であり、むしろ放射能濃度がより強力であるほど活動的な様子2を見せます。またSCP-4118-JPは一般的な犬よりも高い身体能力を有し、\n・時速60kmで走行中の自動車を約█分間追跡する\n・3m近い塀を飛び越える\n・体当たりで厚さ10cm程度のコンクリート壁をヒビ割らせる\nなどが確認され、極めつけはその咬合力です。後述の食性から咬合力は平均的な犬の約██倍に相当すると推測されます。一方で多少の破壊耐性を見せるものの、財団が収容する前の時点で数体のSCP-4118-JPがウクライナ国境警備隊によって殺害されており、銃火器等によって終了自体は比較的容易に行えます。\nSCP-4118-JPは無機物、有機物を問わず噛み砕き体内に取り込み、活動源にしていることが確認されます。実際にプリピチャではそこに生息している樹木、一部の廃墟、住民避難時に残していった自動車や家具等の大型製品に噛み跡のような損傷が確認されます。食事をしたSCP-4118-JPは活動量を減少させ、最終的に眠り始めそのまま約5時間〜47時間かけて体内で取り込んだ物質を消化3を行っていると推測されます。これは体内にチェルノブイリ原子力発電所より漏れ出した放射能が蓄積した結果形成された炉心のような器官に取り込んでいることで活動エネルギーへと変換しているとみられます。SCP-4118-JPは死亡すると炉心は活動を停止し、急速に炉心内の放射能が失われます。体内の放射能は死後3日以内に人体に致死的な損傷を与える量を下回り、死後1週間以内にほぼ全て消失します。この現象は現在まで詳しく解析されれていません。上記の特性からSCP-4118JPは常に放射線を放っており、装備無しでの対象への接近は致命的です。一方でこの特性は放射線計測機器によるSCP-4118-JPのおおまかな位置の特定を可能としています。\n現在37匹のSCP-4118-JPが確認されています。SCP-4118-JPは繁盛能力自体はそこまで高くなく、個体数は現状維持で制御可能と判断されています。",
+      "summary_basis_type": "description",
+      "tags": [
+        "jp",
+        "neutralized",
+        "scp",
+        "削除通知"
+      ],
+      "rating": -16,
+      "vote_count": 16,
+      "revision_count": 9,
+      "comment_count": 3,
+      "content_hash": "sha256:7830210bce5ad7a08cdd0ad7b185014aeb1b24b459a45cf7dd623a172789c05c",
+      "has_text_content": true,
+      "text_content_length": 2715,
+      "first_seen_at_jst": "2026-12-13T18:05:18.494959+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470295032"
+    },
+    {
+      "wikidot_id": "1470294581",
+      "page_name": "scp-9234",
+      "url": "https://scp-jp.wikidot.com/scp-9234",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "SCP報告書",
+      "article_title": "SCP-9234",
+      "subtitle": "スイッチ。",
+      "authors": [],
+      "original_title": "SCP-9234 - The Switch.",
+      "original_url": "https://scp-wiki.wikidot.com/scp-9234",
+      "original_authors": [
+        "coldpostchud"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Uton 2008"
+      ],
+      "translators": [
+        "Uton 2008"
+      ],
+      "created_at_utc": "2026-12-13T05:23:06.000Z",
+      "created_at_jst": "2026-12-13T14:23:06+09:00",
+      "created_by": "Uton 2008",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-9234は、最近までバージニア州████‎█‎‎█町内で消費された食品すべてに影響を及ぼしていた異常現象に付けられた名称です。町内で摂取された食品は、以下を含む通常の物理的特性を維持していました。ただし、これらに限定されたものではありません:\n\n外観\n味\n食感\n栄養成分\n化学組成\n\nしかし、それらの品は何らかの形で物理的な枠を超え、人間の肉へと実体変化することになります。標準的な科学分析では、通常の食品との違いは検出されませんでした。",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "esoteric-class",
+        "scp",
+        "シリーズ0",
+        "ダーク",
+        "人間型",
+        "場所",
+        "変容",
+        "食物",
+        "crom:series-10"
+      ],
+      "rating": 7,
+      "vote_count": 7,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:7a5f31be4caad435bfc04302e29dafe431b0aa04f415071891d2d0d10aeee9a4",
+      "has_text_content": true,
+      "text_content_length": 1305,
+      "first_seen_at_jst": "2026-12-13T18:05:18.494959+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470294581"
+    },
+    {
+      "wikidot_id": "1470286047",
+      "page_name": "scp-box-jp-ex-j",
+      "url": "https://scp-jp.wikidot.com/scp-box-jp-ex-j",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-BOX-JP-EX-J",
+      "subtitle": "人 in the BOX",
+      "authors": [
+        "Mezashi legacy"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-12T17:01:36.000Z",
+      "created_at_jst": "2026-12-13T02:01:36+09:00",
+      "created_by": "Mezashi legacy",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-BOX-JP-EX-Jは、1体のヒト(Homo Sapiens)に対する指定です。特筆すべき点として、他のヒト個体と比べても、SCP-BOX-JP-EX-J実体に異常な点は見られません。\n収容室内のSCP-BOX-JP-EX-Jは、活動時間の大半で以下の文言を連呼しています。\n\nSCP-BOX-JP-EX-J: 私は唯の人間です。\n\n発見: SCP-BOX-JP-EX-Jは、████/██/██に、[編集済み]国[編集済み]地方で発見され、財団による審査の後に確保・収容・保護されました。",
+      "summary_basis_type": "description",
+      "tags": [
+        "euclid",
+        "explained",
+        "jp",
+        "scp",
+        "ジョーク",
+        "人間型",
+        "削除通知",
+        "壊された虚構"
+      ],
+      "rating": -19,
+      "vote_count": 25,
+      "revision_count": 14,
+      "comment_count": 2,
+      "content_hash": "sha256:07b796a9554c04d5ef3058c0e7574275de4bc6b834a73e62aee7abf462d3ed2d",
+      "has_text_content": true,
+      "text_content_length": 902,
+      "first_seen_at_jst": "2026-12-13T18:05:18.494959+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470286047"
+    },
     {
       "wikidot_id": "1470276650",
       "page_name": "scp-l599",
@@ -58,16 +216,16 @@
         "強制力",
         "通信"
       ],
-      "rating": 2,
-      "vote_count": 2,
+      "rating": 6,
+      "vote_count": 6,
       "revision_count": 1,
-      "comment_count": 1,
+      "comment_count": 2,
       "content_hash": "sha256:803a21a28d414a1874378bc6749d6b8a75cca76f4ab14021961c9e03d5accef9",
       "has_text_content": true,
       "text_content_length": 6712,
       "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470276650"
     },
     {
@@ -104,8 +262,8 @@
         "jp",
         "tale"
       ],
-      "rating": 3,
-      "vote_count": 7,
+      "rating": 4,
+      "vote_count": 14,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:94b71ab1def0641faa5f843c96772218721c404f7d44557badabc912c2af4640",
@@ -113,7 +271,7 @@
       "text_content_length": 10417,
       "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470273261"
     },
     {
@@ -160,8 +318,8 @@
         "scp",
         "共著"
       ],
-      "rating": 19,
-      "vote_count": 23,
+      "rating": 24,
+      "vote_count": 28,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:01a8ff279a499b39192245ceb5b61a2cb3454306f35ad3b0d9bab3d228fbcf35",
@@ -169,7 +327,7 @@
       "text_content_length": 1035,
       "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470267471"
     },
     {
@@ -229,7 +387,7 @@
       "text_content_length": 3298,
       "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470266606"
     },
     {
@@ -281,8 +439,8 @@
         "財団製",
         "crom:series-10"
       ],
-      "rating": 6,
-      "vote_count": 8,
+      "rating": 7,
+      "vote_count": 9,
       "revision_count": 2,
       "comment_count": 2,
       "content_hash": "sha256:9c647abe4c229af7687b7c33e8c98cca7e5abf62391ac2b207a9041b700651db",
@@ -290,7 +448,7 @@
       "text_content_length": 3168,
       "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470265409"
     },
     {
@@ -332,8 +490,8 @@
         "破壊不可能",
         "重力"
       ],
-      "rating": -23,
-      "vote_count": 23,
+      "rating": -25,
+      "vote_count": 25,
       "revision_count": 4,
       "comment_count": 1,
       "content_hash": "sha256:115f3d4f8814b40c70b9bbe912170510993c93bcb52a5bbd8df18f61679d319c",
@@ -341,7 +499,7 @@
       "text_content_length": 2737,
       "first_seen_at_jst": "2026-12-12T20:01:00.852234+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470263951"
     },
     {
@@ -384,10 +542,10 @@
         "知性",
         "自己複製"
       ],
-      "rating": -49,
-      "vote_count": 49,
+      "rating": -54,
+      "vote_count": 56,
       "revision_count": 2,
-      "comment_count": 6,
+      "comment_count": 7,
       "content_hash": "sha256:d46a14433e981ab2a7a7d67038c63476617028b82d5785925994f95bf67282e1",
       "has_text_content": true,
       "text_content_length": 2261,
@@ -430,8 +588,8 @@
         "jp",
         "ニュース"
       ],
-      "rating": 39,
-      "vote_count": 39,
+      "rating": 44,
+      "vote_count": 44,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:d92fd14097273e15213c12dbf5e1ded108f18e1cf19640e7cc9e7a23e342bb49",
@@ -484,8 +642,8 @@
         "生命",
         "生殖"
       ],
-      "rating": -8,
-      "vote_count": 32,
+      "rating": -9,
+      "vote_count": 33,
       "revision_count": 4,
       "comment_count": 3,
       "content_hash": "sha256:896ac8dd521fce50b7ffbd5d05922ffa65310f4eb5e7f5710ad8c83870670079",
@@ -546,10 +704,10 @@
         "食物",
         "crom:series-10"
       ],
-      "rating": 7,
-      "vote_count": 7,
+      "rating": 8,
+      "vote_count": 8,
       "revision_count": 1,
-      "comment_count": 1,
+      "comment_count": 2,
       "content_hash": "sha256:8555259d996f2a5922253376be786a5bb1e016566bc7aa5f07cd0f24cb429213",
       "has_text_content": true,
       "text_content_length": 12153,
@@ -815,11 +973,13 @@
       "summary_basis_type": "description",
       "tags": [
         "jp",
-        "アートワーク"
+        "scpアート",
+        "アートワーク",
+        "セルシェーディング"
       ],
-      "rating": 61,
-      "vote_count": 63,
-      "revision_count": 1,
+      "rating": 63,
+      "vote_count": 65,
+      "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:e7a990d1fdc2d6ba9651ab3519032a4d44e2c77a2a704578fe45d0fd83a0238f",
       "has_text_content": true,
