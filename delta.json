@@ -1,16 +1,289 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-14T09:28:31.746221+00:00",
-  "generated_at_jst": "2026-12-14T18:28:31.746221+09:00",
+  "generated_at_utc": "2026-12-15T15:22:31.906799+00:00",
+  "generated_at_jst": "2026-12-16T00:22:31.906799+09:00",
   "retention_hours": 168,
   "new_this_run_ids": [
-    "1470249284",
-    "1470300879",
-    "1470301869",
-    "1470302280",
-    "1470302370"
+    "1470258391",
+    "1470316863",
+    "1470317298",
+    "1470317692",
+    "1470329826",
+    "1470330076"
   ],
   "articles": [
+    {
+      "wikidot_id": "1470330076",
+      "page_name": "scp-4117-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4117-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-4117-JP",
+      "subtitle": "予後良好",
+      "authors": [
+        "WebWeaver"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-15T13:06:23.000Z",
+      "created_at_jst": "2026-12-15T22:06:23+09:00",
+      "created_by": "WebWeaver",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-4117-JPは、サイト-81██のDクラス職員複数名によって存在が報告されている詳細不明の実体です。各種観測機器による探査では捉えられておらず、認識者本人も外見・所在・大きさや、何をもって存在を知覚しているのかを説明できません。\n認識者は例外なくSCP-4117-JPへ好意的な感情を抱き、特に「かわいい」という表現を頻用します。認識は数日から数週間続いた後に突発的に終了しますが、喪失感を訴えた例はなく、大半は面接で指摘されるまで終了に気付きません。\n認識終了者には攻撃性および易怒性の顕著な低下が確認されています。意欲の減退や判断能力の低下、情動の鈍麻などは伴わず、効果が減衰した事例も今のところ確認されていません。認識者との間に共生関係を形成する生物、あるいはそれに類する存在と推測されています。",
+      "summary_basis_type": "description",
+      "tags": [
+        "jp",
+        "keter",
+        "scp"
+      ],
+      "rating": 3,
+      "vote_count": 5,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:1537eefe42d3708d9784286ebfcd7d80895fc578b4c7829b139e6a667e5ed35f",
+      "has_text_content": true,
+      "text_content_length": 5415,
+      "first_seen_at_jst": "2026-12-16T00:22:31.906799+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470330076"
+    },
+    {
+      "wikidot_id": "1470329826",
+      "page_name": "heres-a-beer",
+      "url": "https://scp-jp.wikidot.com/heres-a-beer",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "Tale",
+      "article_title": "ビールをやるよ、さあ見せてくれ。",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "Here's A Beer, Now Show Me",
+      "original_url": "https://scp-wiki.wikidot.com/heres-a-beer",
+      "original_authors": [
+        "thefriendlyvandal"
+      ],
+      "original_year": "2025",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "InsomniaNEMU"
+      ],
+      "translators": [
+        "InsomniaNEMU"
+      ],
+      "created_at_utc": "2026-12-15T11:51:00.000Z",
+      "created_at_jst": "2026-12-15T20:51:00+09:00",
+      "created_by": "InsomniaNEMU",
+      "content_warnings": [],
+      "summary_basis": "「まあ聞けよ」クレフは彼を見上げることなく言った。「お前が何を考えてるかは分かってる。説明させてくれ。」\nコンドラキはバスルームの灯りの下で、眠たげにゆっくりと瞬きしながら彼を見ていた。それは真夜中だった。同棲2日目の。クレフには、いずれこの話題が持ち上がるだろうことは十分に分かっていたが、それがいつのことになるかは分かっていなかった。ベンが知らない彼のことなどほとんどなかった。2人はどういうわけか25年もの間、正式な関係とは言えないながらも、くっついたり離れたりしてきたのだ。しかし、クレフが同棲を先延ばしにしてきたのにはそれ相応の理由があった。\n「とりあえず聞いてもいいか。」とコンドラキが尋ねた。それは「ザ・管理官様」とでも言うような声で、クレフはこの状況でそんなものを聞かされることに死ぬほど嫌気が刺していた。「お前、本当に大丈夫なのか？医務室に行った方がいいんじゃないか？」\nクレフは血の混じった嘔吐物を便器に吐き出し、顔をごしごしこすった。「いや、いい。」\n「ひどい顔色だぞ。」コンドラキは言った。\n「そりゃどうも。」とクレフはそっけなく言った。寝るときに着ていたタンクトップは汗と血の筋でぐっしょり濡れていた。シャワールームにも血の跡が筋状に残っている。キッチンはもはやコンドラキのものではない、確認するまでもなく明らかなことだった。廊下がどこまでも延々と延び続けているかどうかなんて、誰に分かるものか。畜生。\n「俺たちの部屋のドアはどこなんだ？」コンドラキは尋ねた。\n「お前のアパートだろ、こっちが聞きたいね。」とクレフは言った。それは冗談のつもりだったが半ば投げやりなもので本人にしか意味が分からなかった。\n「無くなってるんだよ。」まただ。管理官の声。コンドラキは説明を求めており、クレフは自分に残された選択肢について考えを巡らせた。コンドラキが権威ある職にさえ就かなければ、こんな2人きりのときにまでわざわざ管理官の声で話しかけてくることなんてなかったのに、と思った。\n「分かった。」とクレフは言った。口にするだけでもひどく骨が折れた。彼はこんなことを言いたくはなかった。「私がタイプグリーンだってことは知ってるよな？」\n「…まあ、なんとなくはな。」コンドラキは言った。まさにクレフが知っておいて欲しいと望んだ程度の答えだった。\n「そうだ。だから私は時折、酷い悪夢を見るわけだ、上手く説明出来ないが。ずっと一緒に暮らすのを避けてきたのはそのせいなんだよ。」\nこれでいい。きっと、彼なら今伝えた最低限の情報を組み立てて理解できるはずだ。クレフはいつまでもクヨクヨ悩みたくもなかったし、これ以上どんな質問にも答えたくもなかった。\n「そんなことが可能だなんて知らなかった。」コンドラキは少し困惑した様子で言った。\n「そう、可能なんだな。」クレフは言った。「残念ながら。」彼はため息をついた。「なあコニー、率直に言うぞ。私はまだ自分の部屋を借りっぱなしなんだ。この先もこんなことが起こるたびにお前さんの気ままな根城を滅茶苦茶にされたくないってんなら私は理解する、この機会に手を引いておくのもありだと思うよ。」\n返事はなかった。コンドラキはクレフのそばに膝をついた。彼の白髪交じりの黒髪はくしゃくしゃだった。彼は腕を組み、壁にもたれかかってクレフのことを見つめていた。クレフは彼を殴りつけてやりたかったがそうはしなかった。それに、目を合わせることもなかった。こういう厄介なことにどういうふうに対処すればいいのか、クレフには分からなかったし、解決策を見つけられたこともなかった。\n「差し支えなければ聞きたいんだが―」\n「差し支えあるかもな。」クレフは言った。あらかじめ釘を刺しておくためだった。\n「分かった。お前には…いやその。なあ、こんなこと聞きたくないんだが…お前にはSCPの登録番号とか収容手順とか、そういう…ものはあるのか？現実改変者に対する何かとか？」とコンドラキは尋ねた。\n「ふざけんなよ、ベン」とクレフは唸るように言った。クソ野郎、クレフはこの野郎が死ぬほど憎らしかった。あんな風に収容されて記録されるのがどんなものなのか、彼がまるで分かっていないことも腹立たしかった。そして何より、クレフ自身は深く傷ついていた。それを知ることは彼にとって痛みを伴うものであり、どうすればい…",
+      "summary_basis_type": "opening",
+      "tags": [
+        "en",
+        "tale",
+        "クレフ博士",
+        "コンドラキ博士",
+        "ボトルシップ"
+      ],
+      "rating": 5,
+      "vote_count": 5,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:f9c3b13a7f22957f1743678e44fe10852f7c2c04e8e127e22915f918183601a8",
+      "has_text_content": true,
+      "text_content_length": 9704,
+      "first_seen_at_jst": "2026-12-16T00:22:31.906799+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470329826"
+    },
+    {
+      "wikidot_id": "1470317692",
+      "page_name": "scp-9829",
+      "url": "https://scp-jp.wikidot.com/scp-9829",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "SCP報告書",
+      "article_title": "SCP-9829",
+      "subtitle": "円周率の日: まんまるないのち",
+      "authors": [],
+      "original_title": "SCP-9829 - Pi Day: Circle of Life",
+      "original_url": "https://scp-wiki.wikidot.com/scp-9829",
+      "original_authors": [
+        "Cathy Autumn"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "C-Dives"
+      ],
+      "translators": [
+        "C-Dives"
+      ],
+      "created_at_utc": "2026-12-14T15:22:16.000Z",
+      "created_at_jst": "2026-12-15T00:22:16+09:00",
+      "created_by": "C-Dives",
+      "content_warnings": [
+        "翻訳者によるコンテンツ警告:",
+        "⚠️翻訳者によるコンテンツ警告:"
+      ],
+      "summary_basis": "説明: SCP-9829は、12歳から50歳の女性に影響を及ぼす、既知の要因やパターンが認められない異常現象です。影響を受けた女性が妊娠した場合、妊娠初期または後期 (初期ならば妊娠3週目頃、後期ならば31周目頃) の胎児発育中に合併症が生じます。全ての事例において、被影響女性は早産となり、SCP-9829-Aと指定される胎児を排出します。\nSCP-9829-Aは、機能性を有する気道系に繋がった奇形の鼻腔と、ある種の消化管に繋がった括約筋を除けば、肉体が数学的に完全な球体を形成するように異常な発育を遂げたヒト乳児の総称です。口部は膨張・湾曲していますが、皮膚と一体化し、位相幾何学的な一貫性を保っています。死亡した個体の検死解剖では、出生時の妊娠週数に応じた胎児の発育段階と一致する、完全に無傷の臓器系が確認されています。SCP-9829-A個体には授乳が可能ですが、初乳のみを摂取します。SCP-9829-A個体はヒトの身体機能の大多数を遂行することができず、生存維持のために専用の施設を建設する必要があります。これは倫理委員会の現行方針に準拠した措置です。\nSCP-9829-A個体は半径の拡大という形式でのみ成長し、記録上最大の個体は半径約2mです。脳波検査の結果は、SCP-9829-A個体の体内における、同年齢の幼児に相当する複雑な脳活動パターンの存在を示唆しています。記録上最高齢の個体の場合、この電気的活動に見られる質と反復性は、13歳のヒトのそれに類似しています。\n子宮はSCP-9829-A個体を産む際に変形しないため、出産直後に医療処置が必要となります。幾つかの事例において、SCP-9829-A個体の形状は即時の閉塞性分娩、深刻な子宮破裂、もしくは致命的な出血を引き起こす恐れがあります。緊急帝王切開が必要となります。\nSCP-9829-A個体を中絶することは可能ですが、倫理委員会の現行方針は可能であればこれを阻止するよう求めています。これは決議EC#34に則っています。1",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "keter",
+        "scp",
+        "ホラー",
+        "ボディホラー",
+        "数学",
+        "球体",
+        "生命",
+        "生殖",
+        "crom:series-10"
+      ],
+      "rating": 2,
+      "vote_count": 8,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:cf999e1586d5ec9bf4293f79025c678db4d0c68c4715e914c9414a076eaf20b2",
+      "has_text_content": true,
+      "text_content_length": 3605,
+      "first_seen_at_jst": "2026-12-16T00:22:31.906799+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470317692"
+    },
+    {
+      "wikidot_id": "1470317298",
+      "page_name": "scp-4102-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4102-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-4102-JP",
+      "subtitle": "枯因",
+      "authors": [
+        "wavekey"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-14T13:10:06.000Z",
+      "created_at_jst": "2026-12-14T22:10:06+09:00",
+      "created_by": "wavekey",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-4102-JPは異常なカネノナルキ(Crassula ovata)です。カネノナルキとはベンケイソウ科の多肉植物であり、硬貨に類似する円い葉を生やすことからその名で呼ばれています。SCP-4102-JPはプランターに植えられた状態で回収されました。\nSCP-4102-JPの茎からは、葉ではなく硬貨が形成されます。形成される硬貨(SCP-4102-JP-A)は、日本で発行されている通常貨幣、すなわち一円硬貨・五円硬貨・十円硬貨・五十円硬貨・百円硬貨・五百円硬貨のいずれかです。SCP-4102-JP-Aの寸法や材質は本来の硬貨のものと一致しており、外見的・質感的特徴から区別することは不可能と結論付けられいます。なお、SCP-4102-JPからSCP-4102-JP-Aを採取した後には、徐々に新たなSCP-4102-JP-Aが形成されます。\nSCP-4102-JPを通常のカネノナルキと同様に育成した場合、形成されるSCP-4102-JP-Aは一般的な硬貨と区別不可能な外見となるようです。一方で、不適切な方法で育成(多湿な暗所で育てるなど)した場合や、外部から損傷が加わった場合などには、SCP-4102-JP-Aの外見的特徴は通常とは異なったものとなります。\n発見経緯: SCP-4102-JPは、埼玉県██市の家宅から回収されました。SCP-4102-JPの所有者は、SCP-4102-JP-Aを得ることを目的としてSCP-4102-JPを育てていたようです。\n当初、所有者は、SCP-4102-JPを適切な方法で育成し、そこからSCP-4102-JP-Aを採取することにより収入を得ていました。\nしかし、後に同氏は、SCP-4102-JPを不適切に育成すると異常な外見のSCP-4102-JP-Aが得られることを発見しました。このSCP-4102-JP-Aの外見は、いわゆるエラーコインに類似していました。エラーコインとは、製造時に不具合が生じた硬貨がそのまま流通したものを指します。このような硬貨には希少価値があるとされており、数十万円の価値を有するものもあります。\n同氏は、通常の硬貨の外見をしたSCP-4102-JP-Aを得るのではなく、エラーコインに類似するSCP-4102-JP-Aを得る方が効率的に収入を得られると判断したようです。同氏は、SCP-4102-JPを不適切な環境で、かつ外部からの損傷を与えつつ育成し始めました。\n結果として、SCP-4102-JPは枯死しました。",
+      "summary_basis_type": "description",
+      "tags": [
+        "jp",
+        "neutralized",
+        "scp",
+        "外部エントロピー",
+        "植物",
+        "樹木",
+        "死体",
+        "生物学",
+        "貨幣",
+        "金属"
+      ],
+      "rating": 37,
+      "vote_count": 45,
+      "revision_count": 4,
+      "comment_count": 4,
+      "content_hash": "sha256:7571a98e745d03dbfcc19afdd0967228bb893c175f3d2e1037a9f4ab399e6def",
+      "has_text_content": true,
+      "text_content_length": 1216,
+      "first_seen_at_jst": "2026-12-16T00:22:31.906799+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470317298"
+    },
+    {
+      "wikidot_id": "1470316863",
+      "page_name": "scp-4901-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4901-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-4901-JP",
+      "subtitle": "ただ触れ合って欲しいだけ",
+      "authors": [
+        "WackyBasilo0519"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-14T11:38:51.000Z",
+      "created_at_jst": "2026-12-14T20:38:51+09:00",
+      "created_by": "WackyBasilo0519",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-4901-JPは、ヨツユビハリネズミ（Atelerix albiventris）に分類される雄の個体です。体色はパイドであり、体重は標準よりやや軽い値を示しています。体長は平均的であり、他は一般個体と差異はありません。\nSCP-4901-JPは反ミーム性および認識災害性を有しており、対象がSCP-4901-JPを直接視認するなど、SCP-4901-JPを認識することで異常性に曝露します。曝露から約5分以内に認識障害が発生し、時間の経過とともに認識可能な生物（哺乳類、爬虫類、鳥類等）が段階的に減少します。\n曝露後、約5分が経過すると、対象はハリネズミ科に属する生物を認識できなくなります。約3時間後には鳥類、爬虫類、および人間以外の全ての哺乳類を認識できなくなります。約6時間後には人間を含む全ての生物を認識できなくなり、さらに他者から提示された文書に記載された文字情報も認識できなくなります。これにより、文字による意思疎通も不可能になります。\n以降、対象をSCP-4901-JP曝露者と記載します。SCP-4901-JP曝露者は自身の身体も認識できなくなりますが、食品や家具といった非生物に対する認識は継続し、失われることはありません。曝露から約6時間が経過するまでは文字情報を認識できるため、文字による意思疎通が可能です。\n認識障害を発症したSCP-4901-JP曝露者は、該当する生物が視界内に存在していても、その存在を認識できません。また、鳴き声や文字による意思疎通も成立しなくなります。文書を用いた会話や実験は無意味とされ、以降却下されます。\nこの認識障害は不可逆的であり、現在まで回復した事例は確認されていません。\nSCP-4901-JPは自身が異常性を有していることを理解していると考えられていますが、知能や行動に関しては通常のヨツユビハリネズミと同程度であり、人間の言語を理解・使用する能力は確認されていません。ただし、「ご飯」といった特定の言葉には反応を示す場合があります。SCP-4901-JPは「ご飯」という言葉と食事の関連性を学習していると考えられています。\nSCP-4901-JPは人間や玩具などに自発的に接近する傾向があります。この行動は通常のヨツユビハリネズミとは異なっており、個体の性格に起因するとされています。周囲からの注目を集め、撫でられるなどの接触を求める行動であると推測されています。この行動は常時繁殖行動への欲求に起因すると考えられており、繁殖相手を求めるためのアピールであると推測されています。\nSCP-4901-JPには、事件発生以前、財団職員の間で「ポン」という愛称が付けられていました。詳細は事件記録SCP-4901-JP-1を参照してください。事件後、当該愛称が使用されることはなくなりました。\nSCP-4901-JPを用いた実験は、このオブジェクトの研究を担当する職員3名全員からの承認を得た上で実施してください。承認を得ずに実験を行った職員は、直ちに担当から除外され、記憶処理を施された後に隔離されます。\nSCP-4901-JPと同様の異常性を有する個体が、他にも複数存在すると考えられています。財団はペットショップ等におけるヨツユビハリネズミの流通情報を継続的に監視しています。\nしかし、流通している全個体の確認および確保・収容は極めて困難であると判断されました。このため、SCP-4901-JPのオブジェクトクラスはEuclidからKeter引き上げられました。\n\n+ 事件記録 SCP-4901-JP-1 を表示\n\n- 事件記録を閉じる\n\n発生日時: 20██/12/█\nSCP-4901-JPに対して「ポン」という愛称を付けた███研究員が異常性に曝露し、同様に当該名称を使用していたエージェント3名および研究員7名が、時間差で異常性に曝露しました。\n調査の結果、SCP-4901-JPが「ポン」という名称を自身の名前として認識したことにより、当該名称にも異常性が付与された可能性が示唆されています。\n本件を受け、財団は反ミーム部門と共同で以下の対策を提示しました。\n- SCP-4901-JPには愛称を付与しないこと。\n- 既に付与されている場合、SCP-4901-JPの前で呼ばないこと。\n- SCP-4901-…",
+      "summary_basis_type": "description",
+      "tags": [
+        "jp",
+        "keter",
+        "scp",
+        "削除通知",
+        "動物",
+        "反ミーム",
+        "精神影響"
+      ],
+      "rating": -18,
+      "vote_count": 20,
+      "revision_count": 4,
+      "comment_count": 2,
+      "content_hash": "sha256:bed4d59aeedb0442e29d860c8c4c0ca1e6cf64f7fad2c5cf72cd026d1ec92e67",
+      "has_text_content": true,
+      "text_content_length": 2927,
+      "first_seen_at_jst": "2026-12-16T00:22:31.906799+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470316863"
+    },
     {
       "wikidot_id": "1470302370",
       "page_name": "scp-9754",
@@ -70,16 +343,16 @@
         "都市",
         "crom:series-10"
       ],
-      "rating": 9,
-      "vote_count": 9,
-      "revision_count": 2,
+      "rating": 12,
+      "vote_count": 12,
+      "revision_count": 4,
       "comment_count": 1,
-      "content_hash": "sha256:40d0b0e307d07f6e4a1f47952794335b30279970a1583f3e929d33550f65da56",
+      "content_hash": "sha256:5d11f980a6626bb63dfdfe2eb446075707684e386e9719f82be401898ebdff1a",
       "has_text_content": true,
-      "text_content_length": 17143,
+      "text_content_length": 17138,
       "first_seen_at_jst": "2026-12-14T18:28:31.746221+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470302370"
     },
     {
@@ -110,23 +383,23 @@
       "created_at_jst": "2026-12-13T21:41:29+09:00",
       "created_by": "StellationNova",
       "content_warnings": [],
-      "summary_basis": "気が付いた時には辺りはもう暗くなっていた。壊れかけでも未だに動いていた、古ぼけたメモリーが勝手に再生を始めた。\n\n私が初めて起動されたのは、2023年12月14日13時0分を過ぎたころだった。目の前で誰かが倒れ、ほぼ同時に電波時計の受信がストップした。\nプロトコル・ヴェルダンディ。一人の命を犠牲に時を止め、世界を終わらせる原因を始末する荒業で世界を救う財団の切り札。起き上がった贄は、ゆっくりと私をしまう箱の扉を開けた。\n「ハロー、聞こえてる？」\n世界を救う救世主は本来孤独であることを覚悟しているはずだった。しかしいくら優秀な者であっても、孤独は人を蝕む。人間を複製するBZHRがあるとはいえ、変わり映えしない顔と性格ではその孤独を埋めきるのは難しいどころか、互いの全てを知り尽くしている故の気味悪さがずっと付きまとう。何より、寂しい。そこで用意されたのがアンドロイドである私。\n──何なりとお申し付けください。\n目の前に立つ人間は最期の任務に当たっている。せめてその苦痛を、少しでも和らげること。それが私に課せられた任務だった。\n\n立ち会った人間は、とても朗らかな人物だった。私が起動されたということは世界の終わりの断片が見えているはずなのに、その人間の声色から絶望を読み取ることはできなかった。\n「いやぁ、暗くて参っちゃうね。ね？」\n──バッテリーはまだ余裕がありますし、明るくしますか？\n「いや、いいよ。どうせ太陽には勝てないんだし。」\n与太話、過去の思い出話、上司の隠れた癖。その人間が喋る言葉は全て私に向けられていた。\n──すみません。\n基本的に私はそれを受け入れるだけだった。機密情報の管理の都合上作戦は人間が全部考えていたし、世界終末ほどのイレギュラーに対応する力は人間の方が遥かに上だった。私はただ、着いていくだけ。\n鼻歌一つ歌えない自分の存在を肯定するか否定するかもわからないままに、四本の脚が地面にばらまかれた枯れ葉を蹴散らす。\n\n人間は、よく手持ち無沙汰かのようにナイフを回していた。私から見ればリスクにしか見えない行動だったが、この任務に選ばれるだけあってナイフ回しでミスをすることはただの一度もなかった。\n今回の任務は、世界中に散らばった異常存在をナイフでぐちゃぐちゃに切り刻む原始的なものだった。敵は世界各地に散らばっており、隅々まで排除しきるには一体ずつ確実に始末する必要があった。しかしそれを選択したということは、全ての標的を人間か私が殺めなければならないことを意味している。\nいくら訓練済みであってもその心労は量りしれないだろうと考え、私が代わりを務めようとしたことは何度かあった。\n──手伝いましょうか？ここにいる全員を解体するのは疲れるでしょう。\n「血とか被ってよくわからない成分で壊れたらどうするの。あんたは待ってて。」\n──防水ですが\n「いいから。」\n結局、一度も私にナイフが渡ることはなかった。集団コロニーを発見して24時間で100体以上解体する羽目になった時も、疲れ果てながら人間が全て処理した。返り血でべっとりになった状態で帰ってきた人間は、気丈に振舞っていた。\n「このエイリアンの肉って確か腹の部分は焼けば食えるよね。」\n──推奨はしません。ご飯なら私が用意します。\n人間は見た目よりも好戦的なのかもしれないと解釈した。より具体的なメンタルケアが必要かもしれない。\n\n任務に人間ではなくアンドロイドが投入される場面といえば、おおよそ人間では危険すぎる状況である。\nしかし、時が止まった世界では基本的に放射線や熱などの危険な状況は無視できるし、殺害対象が陸生生物であるため海中や火口などにも行く必要がない。\nつまるところ、私の仕事は人間が寝ている間に雑用をこなすことが大半であった。\n得体のしれない体液を無暗に垂れ流すわけにもいかないため、服一式を洗濯するだけでも一苦労である。焚火で水を煮沸し消毒しなければならない。定期的にかき混ぜないと温度のムラも広がるため、かなりの重労働、らしい。\n寝袋の規則的な上下が破れる前に済ませるルーティンの中、気を付けるべきことといえば焚火の延焼ぐらいだ。\n洗濯、脱水、炊事、その他諸々を担う焚火は、止まった世界からエネルギーを抽出する数少ない方法の一つである。人間たちは、単にモノが酸化し燃え上がること以上のこと…",
+      "summary_basis": "気が付いた時には辺りはもう暗くなっていた。壊れかけでも未だに動いていた、古ぼけたメモリーが勝手に再生を始めた。\n\n私が初めて起動されたのは、2023年12月14日13時0分を過ぎたころだった。目の前で誰かが倒れ、ほぼ同時に電波時計の受信がストップした。\nプロトコル・ヴェルダンディ。一人の命を犠牲に時を止め、世界を終わらせる原因を始末する荒業で世界を救う財団の切り札。起き上がった贄は、ゆっくりと私をしまう箱の扉を開けた。\n「ハロー、聞こえてる？」\n世界の救世主は本来孤独であることを覚悟しているはずだった。しかしいくら優秀な者であっても、孤独は人を蝕む。人間を複製するBZHRがあるとはいえ、変わり映えしない顔と性格ではその孤独を埋めきるのは難しいどころか、互いの全てを知り尽くしている故の気味悪さがずっと付きまとう。何より、寂しい。そこで用意されたのがアンドロイドである私。\n──何なりとお申し付けください。\n目の前に立つ人間は最期の任務に当たっている。せめてその苦痛を、少しでも和らげること。それが私に課せられた任務だった。\n\n立ち会った人間は、とても朗らかな人物だった。私が起動されたということは世界の終わりの断片が見えているはずなのに、その人間の声色から絶望を読み取ることはできなかった。\n「いやぁ、暗くて参っちゃうね。ね？」\n──バッテリーはまだ余裕がありますし、明るくしますか？\n「いや、いいよ。どうせ太陽には勝てないんだし。」\n与太話、過去の思い出話、上司の隠れた癖。その人間が喋る言葉は全て私に向けられていた。\n──すみません。\n基本的に私はそれを受け入れるだけだった。機密情報の管理の都合上作戦は人間が全部考えていたし、世界終末ほどのイレギュラーに対応する力は人間の方が遥かに上だった。私はただ、着いていくだけ。\n鼻歌一つ歌えない自分の存在を肯定するか否定するかもわからないままに、四本の脚が地面にばらまかれた枯れ葉を蹴散らす。\n\n人間は、よく手持ち無沙汰かのようにナイフを回していた。私から見ればリスクにしか見えない行動だったが、この任務に選ばれるだけあってナイフ回しでミスをすることはただの一度もなかった。\n今回の任務は、世界中に散らばった異常存在をナイフでぐちゃぐちゃに切り刻む原始的なものだった。敵は世界各地に散らばっており、隅々まで排除しきるには一体ずつ確実に始末する必要があった。しかしそれを選択したということは、全ての標的を人間か私が殺めなければならないことを意味している。\nいくら訓練済みであってもその心労は量りしれないだろうと考え、私が代わりを務めようとしたことは何度かあった。\n──手伝いましょうか？ここにいる全員を解体するのは疲れるでしょう。\n「血とか被ってよくわからない成分で壊れたらどうするの。あんたは待ってて。」\n──防水ですが\n「いいから。」\n結局、一度も私にナイフが渡ることはなかった。集団コロニーを発見して24時間で100体以上解体する羽目になった時も、疲れ果てながら人間が全て処理した。返り血でべっとりになった状態で帰ってきた人間は、気丈に振舞っていた。\n「このエイリアンの肉って確か腹の部分は焼けば食えるよね。」\n──推奨はしません。ご飯なら私が用意します。\n人間は見た目よりも好戦的なのかもしれないと解釈した。より具体的なメンタルケアが必要かもしれない。\n\n任務に人間ではなくアンドロイドが投入される場面といえば、おおよそ人間では危険すぎる状況である。\nしかし、時が止まった世界では基本的に放射線や熱などの危険な状況は無視できるし、殺害対象が陸生生物であるため海中や火口などにも行く必要がない。\nつまるところ、私の仕事は人間が寝ている間に雑用をこなすことが大半であった。\n得体のしれない体液を無暗に垂れ流すわけにもいかないため、服一式を洗濯するだけでも一苦労である。焚火で水を煮沸し消毒しなければならない。定期的にかき混ぜないと温度のムラも広がるため、かなりの重労働、らしい。\n寝袋の規則的な上下が破れる前に済ませるルーティンの中、気を付けるべきことといえば焚火の延焼ぐらいだ。\n洗濯、脱水、炊事、その他諸々を担う焚火は、止まった世界からエネルギーを抽出する数少ない方法の一つである。人間たちは、単にモノが酸化し燃え上がること以上のことを焚…",
       "summary_basis_type": "opening",
       "tags": [
         "jp",
         "tale",
         "極夜灯"
       ],
-      "rating": 8,
-      "vote_count": 10,
-      "revision_count": 1,
+      "rating": 15,
+      "vote_count": 17,
+      "revision_count": 2,
       "comment_count": 1,
-      "content_hash": "sha256:84d41842731247370b0133ca111264aa4b0e8980d34c6e9ce29430b33d171388",
+      "content_hash": "sha256:c60517634b2532bd22c10c2746bc83394d7115ed899cfb3bbcb93d75a1309fcf",
       "has_text_content": true,
-      "text_content_length": 6451,
+      "text_content_length": 6449,
       "first_seen_at_jst": "2026-12-14T18:28:31.746221+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470302280"
     },
     {
@@ -178,7 +451,7 @@
       "text_content_length": 1240,
       "first_seen_at_jst": "2026-12-14T18:28:31.746221+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470301869"
     },
     {
@@ -213,18 +486,19 @@
       "summary_basis_type": "description",
       "tags": [
         "jp",
+        "scpアート",
         "アートワーク"
       ],
-      "rating": 69,
-      "vote_count": 75,
-      "revision_count": 2,
+      "rating": 75,
+      "vote_count": 83,
+      "revision_count": 3,
       "comment_count": 1,
       "content_hash": "sha256:983ce4d46e09b5b943037adfb8c5d219a0b2ddfe2fe6ee4926f291afff2c968f",
       "has_text_content": true,
       "text_content_length": 223,
       "first_seen_at_jst": "2026-12-14T18:28:31.746221+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470300879"
     },
     {
@@ -263,8 +537,8 @@
         "scp",
         "削除通知"
       ],
-      "rating": -21,
-      "vote_count": 21,
+      "rating": -22,
+      "vote_count": 22,
       "revision_count": 9,
       "comment_count": 3,
       "content_hash": "sha256:7830210bce5ad7a08cdd0ad7b185014aeb1b24b459a45cf7dd623a172789c05c",
@@ -376,11 +650,11 @@
         "削除通知",
         "壊された虚構"
       ],
-      "rating": -20,
-      "vote_count": 28,
-      "revision_count": 14,
+      "rating": -23,
+      "vote_count": 31,
+      "revision_count": 15,
       "comment_count": 2,
-      "content_hash": "sha256:07b796a9554c04d5ef3058c0e7574275de4bc6b834a73e62aee7abf462d3ed2d",
+      "content_hash": "sha256:e410c4a4a4145bf42b4e945a234d113aa57214bfeb7f992b7bc21e504b53e69d",
       "has_text_content": true,
       "text_content_length": 902,
       "first_seen_at_jst": "2026-12-13T18:05:18.494959+09:00",
@@ -434,8 +708,8 @@
         "強制力",
         "通信"
       ],
-      "rating": 4,
-      "vote_count": 8,
+      "rating": 6,
+      "vote_count": 10,
       "revision_count": 1,
       "comment_count": 2,
       "content_hash": "sha256:803a21a28d414a1874378bc6749d6b8a75cca76f4ab14021961c9e03d5accef9",
@@ -536,8 +810,8 @@
         "scp",
         "共著"
       ],
-      "rating": 26,
-      "vote_count": 30,
+      "rating": 30,
+      "vote_count": 34,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:01a8ff279a499b39192245ceb5b61a2cb3454306f35ad3b0d9bab3d228fbcf35",
@@ -596,8 +870,8 @@
         "擬態",
         "crom:series-10"
       ],
-      "rating": 7,
-      "vote_count": 9,
+      "rating": 8,
+      "vote_count": 10,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:12089f71a1822598eef7f5ed6d5f5f72b2864cd2a8ba6c3a2dc91f97fb231695",
@@ -657,8 +931,8 @@
         "財団製",
         "crom:series-10"
       ],
-      "rating": 7,
-      "vote_count": 9,
+      "rating": 8,
+      "vote_count": 10,
       "revision_count": 2,
       "comment_count": 2,
       "content_hash": "sha256:9c647abe4c229af7687b7c33e8c98cca7e5abf62391ac2b207a9041b700651db",
@@ -806,8 +1080,8 @@
         "jp",
         "ニュース"
       ],
-      "rating": 46,
-      "vote_count": 46,
+      "rating": 48,
+      "vote_count": 48,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:d92fd14097273e15213c12dbf5e1ded108f18e1cf19640e7cc9e7a23e342bb49",
@@ -817,6 +1091,55 @@
       "baseline": false,
       "is_new_this_run": false,
       "notification_id": "1470263794"
+    },
+    {
+      "wikidot_id": "1470258391",
+      "page_name": "scp-4727-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4727-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "Scp 4727 Jp",
+      "subtitle": null,
+      "authors": [
+        "OENdesujp"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-10T14:59:46.000Z",
+      "created_at_jst": "2026-12-10T23:59:46+09:00",
+      "created_by": "OENdesujp",
+      "content_warnings": [],
+      "summary_basis": "説明:SCP-4727-JPとは財団世界および存在とは何によって成り立っているかという理論で具体的な理論は以下の通りである。\n存在しないならばそれはどのように認識をするのか?\nまた存在しないならその本質などはどう説明するのか？　そもそも存在しないなら言語の中ではない時点で説明のしようがない。\n定義をしてしまった瞬間にそれは存在していないというラベルを貼られるため存在していることになる。このことから存在しないということは、真に絶対的表現不可能だと考える、そしてこの表現不可能も表現不可と記述してしまった時点で、表現をしてしまったこの無限の自己定義をしても定義ということをしてしまったことにより本質には0%も到達してない。\n逆に言えば記述さえしなければ真の非存在というのは可能になる。\nそして存在の本質とは記述、定義、を無限に繰り返したとしても記述というものが必要つまりその記述そのものが存在、この記述という行為そのもの自体が記述されているためこの無限の自己言及も存在に含まれる。以上の理論をオクラ牛丼理論と言います。ですが名前がふざけてるとこの記事を見ている読者が考えそうなので記述的自己定義非存在理論とも読んでいいです。\nこの理論を提言した平川博士の推論により財団に対する影響は以下の補遺1を参照してください",
+      "summary_basis_type": "description",
+      "tags": [
+        "apollyon",
+        "jp",
+        "scp",
+        "thaumiel",
+        "削除通知"
+      ],
+      "rating": -28,
+      "vote_count": 28,
+      "revision_count": 2,
+      "comment_count": 2,
+      "content_hash": "sha256:250e663b3b0a916976bfbd43fce3fdf49f19007e3dfd3ee3deceeafa95de8a84",
+      "has_text_content": true,
+      "text_content_length": 2199,
+      "first_seen_at_jst": "2026-12-16T00:22:31.906799+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470258391"
     },
     {
       "wikidot_id": "1470256699",
@@ -971,8 +1294,8 @@
         "ジョーク",
         "削除通知"
       ],
-      "rating": -35,
-      "vote_count": 35,
+      "rating": -37,
+      "vote_count": 37,
       "revision_count": 2,
       "comment_count": 2,
       "content_hash": "sha256:adb5feaf079211715d3d231cbc5579606eaf7ba522ce8c347d769959cd01e649",
@@ -980,7 +1303,7 @@
       "text_content_length": 1594,
       "first_seen_at_jst": "2026-12-14T18:28:31.746221+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470249284"
     },
     {
@@ -1244,8 +1567,8 @@
         "アートワーク",
         "セルシェーディング"
       ],
-      "rating": 65,
-      "vote_count": 67,
+      "rating": 64,
+      "vote_count": 68,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:e7a990d1fdc2d6ba9651ab3519032a4d44e2c77a2a704578fe45d0fd83a0238f",
@@ -1255,250 +1578,6 @@
       "baseline": false,
       "is_new_this_run": false,
       "notification_id": "1470237380"
-    },
-    {
-      "wikidot_id": "1470234872",
-      "page_name": "scp-8479",
-      "url": "https://scp-jp.wikidot.com/scp-8479",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "SCP報告書",
-      "article_title": "SCP-8479",
-      "subtitle": "神様レンタル",
-      "authors": [],
-      "original_title": "SCP-8479 - Rent-a-God",
-      "original_url": "https://scp-wiki.wikidot.com/scp-8479",
-      "original_authors": [
-        "Mister_Toasty"
-      ],
-      "original_year": "2025",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "AyuMashi"
-      ],
-      "translators": [
-        "AyuMashi"
-      ],
-      "created_at_utc": "2026-12-08T03:57:00.000Z",
-      "created_at_jst": "2026-12-08T12:57:00+09:00",
-      "created_by": "AyuMashi",
-      "content_warnings": [
-        "コンテンツ警告: この記事には売春を暗示するような内容が含まれています。"
-      ],
-      "summary_basis": "説明: SCP-8479は、各種の役務、行為、または通貨原注1を対価として、神学的存在、神格化された存在、巨大有機体、その他の神性を有する存在による一時的な支援を一般の人々に提供する事業体です。このサービスを利用するには、双方向の音声通信が可能な機器に、特定の10桁の番号を入力する必要があります。サービスが起動すると、通話先のオペレーターが応答し、依頼内容に最も適した存在を利用者が選定できるよう支援します。手配が完了すると、依頼された存在が利用者の近辺に出現し、対価を受け取った後、指定された制限時間内に依頼された業務を遂行します。その後、当該存在はその場から非実体化し、元の位置へと帰還します。この説明に合致する存在は、財団によって収容されている場合であっても、事前に確立されたプロトコルの如何を問わず収容違反を引き起こします。ただし、利用者との一連のやり取りを終えると、再び収容下に戻ります。",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "keter",
-        "scp",
-        "コメディ",
-        "企業",
-        "宗教",
-        "知識",
-        "神話",
-        "電子デバイス",
-        "crom:series-9"
-      ],
-      "rating": 6,
-      "vote_count": 6,
-      "revision_count": 4,
-      "comment_count": 1,
-      "content_hash": "sha256:1fc5e9ee9cb02f5e1946ea08812b6d94b79791f5eb847b33ca1327fa00090fa5",
-      "has_text_content": true,
-      "text_content_length": 14342,
-      "first_seen_at_jst": "2026-12-08T16:05:07.344803+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470234872"
-    },
-    {
-      "wikidot_id": "1470224709",
-      "page_name": "scp-5130",
-      "url": "https://scp-jp.wikidot.com/scp-5130",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "SCP報告書",
-      "article_title": "SCP-5130",
-      "subtitle": "食いしん坊の楽園",
-      "authors": [],
-      "original_title": "SCP-5130 - A Gluttonous Paradise",
-      "original_url": "https://scp-wiki.wikidot.com/scp-5130",
-      "original_authors": [
-        "Swordlover87"
-      ],
-      "original_year": "2020",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "lyak1574"
-      ],
-      "translators": [
-        "lyak1574"
-      ],
-      "created_at_utc": "2026-12-07T09:25:53.000Z",
-      "created_at_jst": "2026-12-07T18:25:53+09:00",
-      "created_by": "lyak1574",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-5130はインド洋上に位置する島です1。SCP-5130は常に局地的な気象条件を生成しており、周囲の気候にかかわらず、島内の気温は300 Kに維持されています。さらに、SCP-5130に隣接する海域は、塩水ではなく飲用可能な淡水で構成されています。\nこうした理想的な条件にもかかわらず、SCP-5130には動物相は一切生息していません。SCP-5130に自生する固有の生命体は、SCP-5130-1と総称される、異常な性質を持つ植物群のみです。\nSCP-5130-1は、様々な食料品に酷似した複数の独立した異常植物種で構成されています。試験の結果、それらの化学組成や栄養成分は、対応する食料品と類似していることが確認されています。さらに、SCP-5130-1の個体は極めて高い再生能力を有しており、切り取られた部位は最大1時間以内に再生します。SCP-5130-1の個体は、SCP-5130から持ち出されると、急速に劣化・石灰化し、食用には適さなくなります。\n​​以下の表は、SCP-5130-1の個体の例をいくつか抜粋したものを示しています。\n\n名称\n説明\n\n5130-1-017\n加工ソーセージに似た果実状の鞘を付ける、花を咲かせる低木。\n\n5130-1-023\n葉をつけた蔓植物。切断すると、メープルシロップに似た液体を分泌する。\n\n5130-1-031\n葉をつけた植物。ジャガイモに似た塊茎を持つが、その塊茎は最初から調理され、味付けがなされた状態で成長するように見える。\n\n5130-1-044\n開花する樹木。花弁は、トーストしたパンの薄切りと酷似している。\n\n5130-1-062\n茎を持つ植物。ローストチキンの脚と外観及び組成が酷似した蕾を形成する。\n\n人間が1時間を超えて継続的にSCP-5130-1を摂取し続けた場合、その人物は複数の異常な影響を受け、以降はSCP-5130-2個体と見なされるようになります。SCP-5130-2個体はSCP-5130-1に対して軽度の依存性を示すが、これは化学組成からは説明がつかないものです。さらに、これらの個体はSCP-5130の領域から出ることに強い嫌悪感を示しますが、これは異常な強制力に起因するものではないと考えられています。\n実験の結果、一度に複数の人間がSCP-5130に到達することは不可能であり、到達した人間は完全に孤立した状態となることが判明しています。これは主に、複数の人間がSCP-5130に接近した際、その周辺地域に極めて激しい強風や雷嵐といった危険な気象現象が突発的に発生するためです。これらの現象の強度は、SCP-5130を中心として、そこに近づくにつれて幾何級数的に増大します。その結果、遠隔操作ドローンは破壊され、通信システムは使用不能となり、被験者は1名を除いて全員が死亡するという事態が必然的に引き起こされます。\n時間の経過とともに、SCP-5130-2個体は孤立によって深刻な心理的ダメージを負うようになり、その対処法としてSCP-5130-1の摂取への依存をますます深めていくようです。これに伴い、SCP-5130-1の個体には大規模な化学的・物理的変化が生じますが、その詳細は未だ十分に解明されていません。\n記録上最長5ヶ月の変動する期間を経て、SCP-5130の周囲に視界を著しく制限する濃密な嵐が発生し、24時間にわたって持続します。嵐が消失すると、SCP-5130-2個体はもはや存在しなくなります。この間、SCP-5130-2個体に何が起こっているのかは不明です。",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "euclid",
-        "scp",
-        "中毒",
-        "場所",
-        "天候",
-        "島嶼",
-        "捕食",
-        "歴史",
-        "crom:series-6"
-      ],
-      "rating": 7,
-      "vote_count": 7,
-      "revision_count": 1,
-      "comment_count": 1,
-      "content_hash": "sha256:610569fb51452f697762a00245067665cab56b525bd934a47000cffcf5da8aa7",
-      "has_text_content": true,
-      "text_content_length": 4752,
-      "first_seen_at_jst": "2026-12-08T16:05:07.344803+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470224709"
-    },
-    {
-      "wikidot_id": "1470223585",
-      "page_name": "scp-777-ex",
-      "url": "https://scp-jp.wikidot.com/scp-777-ex",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "SCP報告書",
-      "article_title": "SCP-777-EX",
-      "subtitle": "非ユークリッド階段",
-      "authors": [],
-      "original_title": "--Non-Euclidean-- stairs",
-      "original_url": "https://scp-wiki.wikidot.com/scp-777-ex",
-      "original_authors": [
-        "Dr Ch_M"
-      ],
-      "original_year": "2026",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "Tetsu1"
-      ],
-      "translators": [
-        "Tetsu1"
-      ],
-      "created_at_utc": "2026-12-07T06:49:25.000Z",
-      "created_at_jst": "2026-12-07T15:49:25+09:00",
-      "created_by": "Tetsu1",
-      "content_warnings": [],
-      "summary_basis": "新入職員に向けて\n\nFROM: [自動メッセージ]\nTO: アラン・ロダン次席研究員\n\nSCP財団へようこそ、研究員様。\n現在の地位にたどり着くまで、会ったこともないような人々による採用、十分に説明もされていない職務のための試験や面接など、困難な道のりを歩んできたことでしょう。自分がどこにいるのか、他にどんな人たちがいるのか、何故自分が選ばれたのかなど、既にいくつも疑問を持っているかもしれません。その疑問の多くには答えられないでしょうが、一部であれば教えられます。\n本日より、あなたはエリア-60の新しい研修プログラムを通して職務に取り組むことになります。研究、保安、管理の各部門で新入職員の仲間に加わることになります。今後数週間、彼らと出会い、共に働く機会があるでしょう。その間に、あなたにはクリアランスレベルに応じた役割を果たすために必要な知識と技能を身につけていただきます。以下に添付されているセッションファイルには、新規採用者全員の個人メールボックスに送信される自動メッセージ内に、あなたにとってちょうど必要な（そして提供することのできる）全情報が書かれています。できるだけ早くこれらを確認することをお勧めします。\n追加の質問がある場合は、あなたに割り当てられた上席研究員または現プログラムマネージャーのチホフ・モステヴォイ博士までお問い合わせください。質問が機密情報に関連している場合、回答できない可能性があることをご留意ください。\n改めまして、ようこそ新入職員様。幸運を祈ります。\n本メッセージは自動システムから送信されています; 返信禁止。\n\nセッション開始",
-      "summary_basis_type": "opening",
-      "tags": [
-        "en",
-        "explained",
-        "safe",
-        "scp",
-        "建造物",
-        "注目記事",
-        "空間"
-      ],
-      "rating": 33,
-      "vote_count": 35,
-      "revision_count": 2,
-      "comment_count": 1,
-      "content_hash": "sha256:abd62b8b440a60cd5adca02dd15c901ddb503dd6d59fff020ac5434626f5961c",
-      "has_text_content": true,
-      "text_content_length": 1072,
-      "first_seen_at_jst": "2026-12-08T16:05:07.344803+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470223585"
-    },
-    {
-      "wikidot_id": "1470216113",
-      "page_name": "scp-4042",
-      "url": "https://scp-jp.wikidot.com/scp-4042",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "SCP報告書",
-      "article_title": "SCP-4042",
-      "subtitle": "愛せる誰か",
-      "authors": [],
-      "original_title": "SCP-4042 - Somebody to Love",
-      "original_url": "https://scp-wiki.wikidot.com/scp-4042",
-      "original_authors": [
-        "GentleGifts"
-      ],
-      "original_year": "2018",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "AyuMashi"
-      ],
-      "translators": [
-        "AyuMashi"
-      ],
-      "created_at_utc": "2026-12-07T03:50:24.000Z",
-      "created_at_jst": "2026-12-07T12:50:24+09:00",
-      "created_by": "AyuMashi",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-4042は、人間を出現させる伝染性の奇跡術的疾患4です。SCP-4042に感染した人物はSCP-4042-1の事例に指定されます。SCP-4042-1の事例は、潜在意識下で生きた人間を生成する能力を有しており、生成された人間はSCP-4042-2の個体に指定されます。\nSCP-4042-2の個体は、SCP-4042-1の事例が長期間にわたって感じる孤独感、無気力、あるいは自分自身が不十分であるという感覚に起因して生成されます。こうした精神状態が3～9か月続いた後に個体が出現し、通常は生成から24時間以内に、その生成元であるSCP-4042-1と対面します。\nSCP-4042-2の個体は、生理学的、心理学的、解剖学的、および遺伝学的に、一般の人間と区別がつきません。個体は自身の本来の性質を認識しておらず、その出現時点までの人生に見合った書類、資産、技能、および記憶を有しています。彼らは通常の人間と同様に成長し、老化し、死亡します。また、人間との間に子をもうけることが可能であり、その子供は例外なくSCP-4042-1の事例となります。SCP-4042-2の個体は、47%の事例において生成元であるSCP-4042-1と恋愛関係を築き、さらに38%の事例においてプラトニックな関係5を築きます。SCP-4042-2の個体には、自然な相性の範囲を超えて生成元と結びつくよう強いる強制力は働きません。そのため、生成元とは完全に別個の人生を歩む個体も珍しくありません。\nSCP-4042-1の事例およびSCP-4042-2の個体は、それぞれ固有の奇跡術的シグネチャを有しています。これらは、魔法の検出に通常用いられる技術および機器によって識別可能です。\nSCP-4042-2の個体は、その奇跡術的シグネチャが著しく損傷するか、完全に消去された場合に消失します。そのため、背景魔力が極めて高い区域、または強力な奇跡術的減衰処理が施された区域に10分を超えて曝露された個体は、存在そのものが消滅します6。部分的な損傷を受ける程度の曝露であれば、対応するSCP-4042-1の事例が生存しており、かつその奇跡術的シグネチャが損傷していないことを条件として、通常は数週間かけて再安定化します。対応するSCP-4042-1の事例の奇跡術的シグネチャが損傷している場合、SCP-4042-2の個体は代わりに消失する傾向にあります。\n感染していない人間であっても、SCP-4042-2の個体と感情的な絆7を形成した場合、SCP-4042-1の事例となります。",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "keter",
-        "scp",
-        "人間型",
-        "倫理委員会",
-        "未収容",
-        "現実改変",
-        "生命",
-        "知性",
-        "記憶影響",
-        "crom:series-5"
-      ],
-      "rating": 0,
-      "vote_count": 4,
-      "revision_count": 1,
-      "comment_count": 1,
-      "content_hash": "sha256:09fa79655466aceaad3ef674024f5068c9530e13952eb94136b7126ba80e9028",
-      "has_text_content": true,
-      "text_content_length": 12064,
-      "first_seen_at_jst": "2026-12-08T16:05:07.344803+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470216113"
     }
   ]
 }
