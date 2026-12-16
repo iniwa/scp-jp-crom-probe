@@ -2,48 +2,48 @@
   "schema_version": 1,
   "status": "degraded",
   "hotfix_version": "5.1.2",
-  "generated_at_utc": "2026-12-15T15:22:31.906799+00:00",
-  "generated_at_jst": "2026-12-16T00:22:31.906799+09:00",
+  "generated_at_utc": "2026-12-16T09:29:23.387543+00:00",
+  "generated_at_jst": "2026-12-16T18:29:23.387543+09:00",
   "generated_date_jst": "2026-12-16",
-  "run_id": "49574943962",
+  "run_id": "49764323261",
   "repository": "iniwa/scp-jp-crom-probe",
   "mode": "incremental",
   "state_source": "previous_state",
   "query": {
     "endpoint": "https://apiv2.crom.avn.sh/graphql",
-    "since_utc": "2026-11-15T15:22:31.906799+00:00",
-    "since_jst": "2026-11-16T00:22:31.906799+09:00",
+    "since_utc": "2026-11-16T09:29:23.387543+00:00",
+    "since_jst": "2026-11-16T18:29:23.387543+09:00",
     "window_days": 30,
     "notification_retention_hours": 168,
     "snapshot_retention_days": 37,
     "truncated": false
   },
   "counts": {
-    "raw_recent_pages": 263,
+    "raw_recent_pages": 264,
     "content_candidates": 140,
     "details_confirmed": 132,
-    "details_fetched": 18,
-    "details_reused": 122,
+    "details_fetched": 11,
+    "details_reused": 129,
     "detail_fetch_failures": 0,
     "classification_pending": 0,
     "text_pending": 8,
     "jp_originals": 38,
     "translations": 94,
-    "new_this_run": 6,
-    "new_jp_originals": 4,
-    "new_translations": 2,
-    "notification_candidates": 29,
+    "new_this_run": 3,
+    "new_jp_originals": 2,
+    "new_translations": 1,
+    "notification_candidates": 30,
     "pending": 8,
     "rejected": {
       "not_monitored_content": 119,
-      "excluded_tag": 4
+      "excluded_tag": 5
     }
   },
   "rate_limit": {
     "first": 299800,
-    "last": 299274,
-    "minimum": 299274,
-    "request_count": 21
+    "last": 299323,
+    "minimum": 299323,
+    "request_count": 14
   },
   "pending_pages": [
     {
