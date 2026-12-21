@@ -2,50 +2,55 @@
   "schema_version": 1,
   "status": "degraded",
   "hotfix_version": "5.1.2",
-  "generated_at_utc": "2026-12-19T23:50:44.998812+00:00",
-  "generated_at_jst": "2026-12-20T08:50:44.998812+09:00",
-  "generated_date_jst": "2026-12-20",
-  "run_id": "50555909835",
+  "generated_at_utc": "2026-12-21T00:22:20.741295+00:00",
+  "generated_at_jst": "2026-12-21T09:22:20.741295+09:00",
+  "generated_date_jst": "2026-12-21",
+  "run_id": "50700369031",
   "repository": "iniwa/scp-jp-crom-probe",
   "mode": "incremental",
   "state_source": "previous_state",
   "query": {
     "endpoint": "https://apiv2.crom.avn.sh/graphql",
-    "since_utc": "2026-11-19T23:50:44.998812+00:00",
-    "since_jst": "2026-11-20T08:50:44.998812+09:00",
+    "since_utc": "2026-11-21T00:22:20.741295+00:00",
+    "since_jst": "2026-11-21T09:22:20.741295+09:00",
     "window_days": 30,
     "notification_retention_hours": 168,
     "snapshot_retention_days": 37,
     "truncated": false
   },
   "counts": {
-    "raw_recent_pages": 268,
-    "content_candidates": 137,
-    "details_confirmed": 129,
-    "details_fetched": 14,
-    "details_reused": 123,
+    "raw_recent_pages": 263,
+    "content_candidates": 134,
+    "details_confirmed": 125,
+    "details_fetched": 17,
+    "details_reused": 117,
     "detail_fetch_failures": 0,
     "classification_pending": 0,
-    "text_pending": 8,
-    "jp_originals": 38,
-    "translations": 91,
-    "new_this_run": 5,
-    "new_jp_originals": 1,
-    "new_translations": 4,
-    "notification_candidates": 32,
-    "pending": 8,
+    "text_pending": 9,
+    "jp_originals": 37,
+    "translations": 88,
+    "new_this_run": 4,
+    "new_jp_originals": 3,
+    "new_translations": 1,
+    "notification_candidates": 33,
+    "pending": 9,
     "rejected": {
-      "not_monitored_content": 126,
-      "excluded_tag": 5
+      "not_monitored_content": 125,
+      "excluded_tag": 4
     }
   },
   "rate_limit": {
     "first": 299800,
-    "last": 299302,
-    "minimum": 299302,
-    "request_count": 17
+    "last": 299281,
+    "minimum": 299281,
+    "request_count": 20
   },
   "pending_pages": [
+    {
+      "page_name": "scp-4595-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4595-jp",
+      "reason": "text_content_not_ready"
+    },
     {
       "page_name": "art:scp-1730-writer-on-the-walls-playing-card-art",
       "url": "https://scp-jp.wikidot.com/art:scp-1730-writer-on-the-walls-playing-card-art",
@@ -88,6 +93,6 @@
     }
   ],
   "warnings": [
-    "8 page(s) are pending and were not marked as seen; they will be retried."
+    "9 page(s) are pending and were not marked as seen; they will be retried."
   ]
 }
