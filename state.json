@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-24T01:23:52.084161+00:00",
+  "generated_at_utc": "2026-12-25T01:16:19.592377+00:00",
   "seen": {
     "1469070013": {
       "wikidot_id": "1469070013",
@@ -6326,50 +6326,7 @@
       "first_seen_at_utc": "2026-11-17T03:47:01.078052+00:00",
       "last_seen_at_utc": "2026-11-19T02:30:42.185636+00:00",
       "baseline": false,
-      "article": {
-        "wikidot_id": "1469943622",
-        "page_name": "scp-4649-jp",
-        "url": "https://scp-jp.wikidot.com/scp-4649-jp",
-        "edition": "jp_original",
-        "classification_confidence": "confirmed",
-        "classification_reasons": [
-          "jp_tag"
-        ],
-        "source_branch": "JP",
-        "source_branch_basis": "jp_tag",
-        "genre": "SCP報告書",
-        "article_title": "SCP-4649-JP",
-        "subtitle": "ペーパーズ",
-        "authors": [
-          "hagiya"
-        ],
-        "original_title": null,
-        "original_url": null,
-        "original_authors": [],
-        "original_year": null,
-        "translation_year": null,
-        "translation_responsible": [],
-        "translators": [],
-        "created_at_utc": "2026-11-16T17:06:41.000Z",
-        "created_at_jst": "2026-11-17T02:06:41+09:00",
-        "created_by": "hagiya",
-        "content_warnings": [],
-        "summary_basis": "説明: SCP-4649-JPは、日本国内の不特定の屋外空間において空から雪のように降下して出現する、縦5cm×横10cmの紙片群の総称です。材質、質感、強度は市販されている一般的なアート紙と同一であり、特殊な成分は検出されていません。\n全てのSCP-4649-JPは、必ず5cm×5cmの正方形になるよう中央で2つ折りにされており、内側となった片面にのみ、手書きの日本語（標準語）で短い文章が書かれています。\nSCP-4649-JPは、1度の出現につき5〜10枚前後が降下します。財団が把握している出現条件は「降下してくる様子を少なくとも1名以上の人間が視認可能な状況下にあること」であり、天候、時間帯、季節、地域、年代などに一切の規則性は認められていません。\nSCP-4649-JPの異常性は、折り目を開き、内側に書かれた文字を「最初に視認した人物（以下、対象）」に対して発現します。文字を視認した瞬間、対象は直前まで行っていたあらゆる行動、会話、思考とどれほど矛盾していたとしても、また内容が対象にとって著しい不利益や社会的信用の失墜、あるいは生命の危険を伴うものであっても、その言葉を「今この場で自分が発すべき言葉、あるいは実行すべき行動」として強制的に遂行します。結果として、対人トラブルや命に関わる事故へと発展するケースが発生しています。\n財団がSCP-4649-JPの存在を初めて把握した1983年から2026年現在に至るまで、年に2〜3回前後の頻度で、日本各地での出現および収容事案が発生しています。運搬や保管自体は極めて容易である一方で、出現を財団の制御下に置く方法は見つかっていません。",
-        "summary_basis_type": "description",
-        "tags": [
-          "euclid",
-          "jp",
-          "scp",
-          "削除通知"
-        ],
-        "rating": -11,
-        "vote_count": 19,
-        "revision_count": 5,
-        "comment_count": 2,
-        "content_hash": "sha256:24d95abd8520dfe2ea5f765ba3d84f8f989b79db05246a9fc353165cb7624ad4",
-        "has_text_content": true,
-        "text_content_length": 6323
-      }
+      "article": null
     },
     "1469943133": {
       "wikidot_id": "1469943133",
@@ -6377,57 +6334,7 @@
       "first_seen_at_utc": "2026-11-17T03:47:01.078052+00:00",
       "last_seen_at_utc": "2026-11-19T02:30:42.185636+00:00",
       "baseline": false,
-      "article": {
-        "wikidot_id": "1469943133",
-        "page_name": "gorinju-set",
-        "url": "https://scp-jp.wikidot.com/gorinju-set",
-        "edition": "jp_original",
-        "classification_confidence": "confirmed",
-        "classification_reasons": [
-          "jp_tag"
-        ],
-        "source_branch": "JP",
-        "source_branch_basis": "jp_tag",
-        "genre": "GoIフォーマット",
-        "article_title": "セト(ミン)聖医学検査について - 互隣住メディカル",
-        "subtitle": null,
-        "authors": [
-          "wavekey"
-        ],
-        "original_title": null,
-        "original_url": null,
-        "original_authors": [],
-        "original_year": null,
-        "translation_year": null,
-        "translation_responsible": [],
-        "translators": [],
-        "created_at_utc": "2026-11-16T14:55:06.000Z",
-        "created_at_jst": "2026-11-16T23:55:06+09:00",
-        "created_by": "wavekey",
-        "content_warnings": [
-          "コンテンツ警告",
-          "⚠️コンテンツ警告"
-        ],
-        "summary_basis": "⚠️コンテンツ警告\nこの記事には精液の描写が含まれます。\n\nセト(ミン)聖医学検査とは\nセト(ミン)聖医学検査とは、エジプト神話の神である「セト」(または「ミン」)のアキヴァを使った医学検査です。\nセトとミンはしばしば同一視されるため、どちらの呼び方をする場合もあります。\nセト(ミン)聖医学検査はアキヴァの検査であり、放射線の被ばくはありません。\nまた、1回の検査で受けるアキヴァはわずかであり、人体への悪影響はほとんどないといわれています(「神聖含有物に関する国連委員会」の定める基準で極低リスク)。\nセト(ミン)聖医学検査の仕組み\nセトは、性欲をつかさどる神とも言われています。\nまた、レタスが好物だとされます。古代エジプトでは、レタスの白い液が精液と関連付けられていました。\nこのため、セトのアキヴァは精液に影響を与えます。\n男性がセトのアキヴァを浴びた場合、体内の精子や精液が神聖になります。\n神聖な物体は、アキヴァカメラという機械で撮影することができます。\nアキヴァカメラは、神聖なものを赤、神聖でないものを紫……といったグラデーションで示すカメラです。\n体内の精子を神聖にした状態でアキヴァ撮影することにより、体内の精子を確認することができます。\n精子を確認することにより、それが入っている器官(精巣や輸精管など)の形状・機能について調べることが可能です。\n検査の流れ\n来院後、まずは問診をします。これにより検査の可否を判断します。\n検査ができる場合、検査着に着替えていただきます。\nまた、神聖になりうる物体(宗教のシンボルなど)は取り外してもらっている医療機関が多いようです。\nその後、下腹部にセトのアキヴァを照射します。\n患者さんの体格や信仰度合いによって量は変わりますが、おおよそ150センチアキヴァ程度であることが多いです。\nアキヴァが精子を神聖にしきるまで、30分程度待機していただきます。\nその間には、祈祷など、神聖になりうる行為はお控えください。\n医療機関によっては安静を指示するところもあるようです。\n30分後、いよいよ検査が始まります。\nベッドに横たわり、アキヴァカメラ装置を下腹部に密着させます。\n撮影には5分程度かかります。その間、なるべく動かないでください。\n撮影終了後には、そのままお帰りいただけます。\nこの検査で神聖になった精液は、身体に悪影響を与えないと考えられています。\nしかし、体内から神聖な物体を排出するため、なるべく早く射精するように指示される場合もあります。\n検査を受ける方へのお願い\n検査の12時間前より、レタスは食べないようにしてください。\n胃に未消化のレタスが残っていると、セトのアキヴァがこのレタスを神聖にしてしまうことがあります。\nこうなってしまった場合、精子が十分に神聖にならないうえ、神聖になったレタスが放つアキヴァが精子のアキヴァと干渉してしまい、十分な観察ができないことがあります。\nこの検査は、普段の精子の機能をみるための検査です。\nよって、精力剤やそれに類するもの(医学的根拠の有無は問いません)は、検査の3日前からは飲まないでください。\n普段から飲んでいる精力剤がある場合、医師に相談してください。\nセトは嵐の神でもあります。\nよって、嵐の日にはセトのアキヴァに影響が出てしまい、検査ができない場合があります。\n検査後3日以内には、射精を伴う性交渉は原則禁止です。\nよくある質問\n\nQ: 精子が神聖になることで、神働力を使えるようになりますか？\nA: なりません。セト(ミン)聖医学検査では、精子にのみ限定的なアキヴァを放射します。よって、神格が利用するような力を得ることはできません。\n\nQ: セト(ミン)聖医学検査を受けることで、将来の精子に影響はありますか？\nA: ありません。検査14日後には、検査以前と同レベルの神聖さに戻ることが判明しています。\n\nQ: セト(ミン)聖医学検査を受けることができない人はどのような人ですか？\nA: 例えば、以下のような方は受けられない場合があります。ただし、最終的な可否は医師により決定されます。\n\n強いアキヴァを放っている方(敬虔な信徒など)。\n砂漠や戦争に関わりの深い方(セトは、砂漠の神・戦争の神ともされます)。\n精力剤を常飲している方。\n\nQ: セト(ミン)聖医学検査に精力増強効果はありますか？\nA: 検査を受けた一部の方が、「体験談」などと称してそのように主張している場合がありますが、医学的根拠はありません。\n\n関連リンク\n\n注意喚起: セト(ミン)聖医学検査に精力増強効果はありません\nイシス聖医学検査について\nアキヴァカメラの原理\nコラム: ファルス(陰茎)とアキヴァについて\nコラム: レタスの栄養素とおいしい食べ方！\n\n互隣住メディカルは情報提供を目的としたサイトです。ご自身の健康問題については自己判断せず、専門の医療機関に相談してください。",
-        "summary_basis_type": "opening",
-        "tags": [
-          "1998",
-          "goi-format",
-          "jp",
-          "xmas2026",
-          "削除通知",
-          "_その他団体-jp",
-          "_イベント2",
-          "_イベント3"
-        ],
-        "rating": -7,
-        "vote_count": 17,
-        "revision_count": 10,
-        "comment_count": 3,
-        "content_hash": "sha256:19479ddb0af70603f2eed0e0703167facbd5c2051c7823b417cfe6b2da7d3482",
-        "has_text_content": true,
-        "text_content_length": 2139
-      }
+      "article": null
     },
     "1469941816": {
       "wikidot_id": "1469941816",
@@ -6435,52 +6342,7 @@
       "first_seen_at_utc": "2026-11-17T03:47:01.078052+00:00",
       "last_seen_at_utc": "2026-12-15T15:22:31.906799+00:00",
       "baseline": false,
-      "article": {
-        "wikidot_id": "1469941816",
-        "page_name": "scp-4143-jp",
-        "url": "https://scp-jp.wikidot.com/scp-4143-jp",
-        "edition": "jp_original",
-        "classification_confidence": "confirmed",
-        "classification_reasons": [
-          "jp_tag"
-        ],
-        "source_branch": "JP",
-        "source_branch_basis": "jp_tag",
-        "genre": "SCP報告書",
-        "article_title": "SCP-4143-JP",
-        "subtitle": "ちょう-い【桃意】〘名〙〔「弔意」の転〕①人の死をいたみ、弔う心。②転じて、子の慶事を祝福する心。",
-        "authors": [
-          "toroika"
-        ],
-        "original_title": null,
-        "original_url": null,
-        "original_authors": [],
-        "original_year": null,
-        "translation_year": null,
-        "translation_responsible": [],
-        "translators": [],
-        "created_at_utc": "2026-11-16T08:51:37.000Z",
-        "created_at_jst": "2026-11-16T17:51:37+09:00",
-        "created_by": "toroika",
-        "content_warnings": [],
-        "summary_basis": "アイテム番号: SCP-4143-JP\nオブジェクトクラス: Safe\n特別収容プロトコル: SCP-4143-JPの運用は禁止されています。関連資料の閲覧は、事前に実施する認知抵抗値テストにおいて、測定値が異常性対抗基準値を上回った職員にのみ認められます。\n財団職員によるモモ（Prunus persica）の大量購入や贈呈、またはこれらを目的とした資金流出が確認された場合、対象者にクラスC記憶処理を実施してください。\n​説明: SCP-4143-JPはかつて財団が運用していた標準カバーストーリー「流産」です。当該カバーストーリーは、異常現象に伴う妊娠様の身体変化や排出物の発生について、非異常性の妊娠および流産として説明するために使用されていました。\nSCP-4143-JPの異常性は、下記の条件を満たした人物（以下、曝露者）に対してミーム汚染を引き起こします。\n\n認知抵抗値がSCP-4143-JPに対する異常性対抗基準値を下回っている。もしくは、認知機能が何らかの要因により一時的に低下している。\nSCP-4143-JPの実施手順を一定水準以上理解する。1\n\nこのミーム汚染による精神影響は、曝露者が妊娠喪失2を経験した人物の存在を把握した際に顕在化し、当該人物および周囲の人間に対して「桃を贈るべきである」と認識させます。曝露者は桃の贈呈を正当な行為であると認識し、当該行為の妥当性や倫理上の問題を指摘された場合においても正当性を疑うことはありません。\n曝露者の行動変容はミーム汚染の進行に伴って段階的に重篤化します。初期段階では市販の桃を数kg程度購入・贈呈するに留まりますが、最終段階では全資産の売却や金融機関からの融資、資金横領などの犯罪的手段により桃の購入資金を調達します。加えて、全国の生産農家や電子商取引サイトを通じて桃の大量発注を試みます。\nなお、ミーム汚染の発生については前述の二条件を満たす必要があるため、感染の拡大は限定的です。また、カバーストーリーを用いたインシデント隠蔽業務は基本的にエージェントが担当し、財団ではエージェント採用条件の一つとして規定値以上の認知抵抗値を有することを定めています。そのため、通常の運用下で曝露条件が成立する状況は限られており、SCP-4143-JPの異常性がこれまで発見されなかった一因であると考えられています。\n​​発見経緯: 財団職員複数名からの報告により、エージェント・百瀬が財団の活動資金を横領、および周囲の人間に大量の桃を贈呈していたことが判明し、当該事案を契機としてSCP-4143-JPが発見されました。\n\n尋問記録4143-JP 抜粋\n対象: Agt.百瀬\nインタビュアー: 調月博士\n付記: 財団のフロント企業および機動部隊の運用資金から、総額1000万円以上に及ぶ横領を行った容疑で拘束されたAgt.百瀬に対する尋問記録です。横領した資金の使途からAgt.百瀬に何らかの精神異常が予見されたため、精神異常および悪性ミームに対して高耐性を有している調月博士がインタビューを担当しています。\n\n<記録開始>\n調月博士: さて、百瀬。君が何故ここにいるか心当たりはあるか？\nAgt.百瀬: ええと、はい。監査部の方々が大騒ぎしていましたから。でもちょっと大袈裟じゃないですか？私、別に悪いことはしてませんよ。\n調月博士: 悪いことはしていないか……まあいい。それよりも君に聞きたいのは横領した金の使い道だ。監査部が押さえた購入履歴を見させてもらったが、率直に言って異常だ。金をほぼすべて桃の購入に使い、複数の職員へ執拗に送りつけていたそうだな。\nAgt.百瀬: 人聞きが悪いですよ博士。私はただ、心からのお祝いの気持ちを伝えたかっただけです。それに彼女達は今、人生で最も祝福されるべき瞬間を迎えているんですから。正直、同じ女性として羨ましいくらいですよ。\n調月博士: 羨ましい？……君がトラック数台分の桃を送りつけた相手のリストを見た。その中にいるAgt.宇野と民間人数名は2週間前の任務中にアノマリーの影響を受けて偽妊娠3状態となり、加えて急激な肉体変化が生じた。そして、インシデント隠蔽のためにカバーストーリー「流産」が適用された。これらは知っているな？\nAgt.百瀬: ええ。その時のインシデント隠蔽は私もお手伝いしましたからね。\n調月博士: 特に宇野はまだ憔悴している。当然桃を受け取ることはできず、調査員が宇野の職員寮へ行った際にはポストが不在票で溢れていたそうだ。そのような状態の同僚に対して、大量の桃を送りつける行為が適切だと本気で思っているのか？君はプライベートでも宇野と親交があるようだが……。\nAgt.百瀬: 親交なんてものじゃないですよ。宇野さんとは物心ついた頃からずっと一緒でしたから。\n調月博士: ずっと一緒だった？\nAgt.百瀬: ええ。宇野さんとは財団が運営している養護施設で一緒だったんです。家族って言ってもいいくらいずっと一緒にいました。\n調月博士: それだけ長い付き合いなら、今の宇野がどういう状態かも分かっているはずだ。\nAgt.百瀬: しっかり分かってますよ。だからこそ、ちゃんとお祝いしてあげたかったんです。\n調月博士: どういう意味だ。\nAgt.百瀬: 急なことでしたから…",
-        "summary_basis_type": "opening",
-        "tags": [
-          "jp",
-          "safe",
-          "scp",
-          "ミーム",
-          "強制力",
-          "精神影響"
-        ],
-        "rating": 13,
-        "vote_count": 35,
-        "revision_count": 4,
-        "comment_count": 1,
-        "content_hash": "sha256:672e4df754ee900403a77e5ef89fc86a335b6428734bed2ced48ac59de144643",
-        "has_text_content": true,
-        "text_content_length": 4376
-      }
+      "article": null
     },
     "1469940917": {
       "wikidot_id": "1469940917",
@@ -6488,63 +6350,7 @@
       "first_seen_at_utc": "2026-11-17T03:47:01.078052+00:00",
       "last_seen_at_utc": "2026-12-15T15:22:31.906799+00:00",
       "baseline": false,
-      "article": {
-        "wikidot_id": "1469940917",
-        "page_name": "scp-5070",
-        "url": "https://scp-jp.wikidot.com/scp-5070",
-        "edition": "translation",
-        "classification_confidence": "confirmed",
-        "classification_reasons": [
-          "credit_translation_responsible",
-          "credit_translation_year",
-          "credit_original_title",
-          "credit_original_url"
-        ],
-        "source_branch": "EN",
-        "source_branch_basis": "original_url",
-        "genre": "SCP報告書",
-        "article_title": "SCP-5070",
-        "subtitle": "人の（唯一の）親友",
-        "authors": [],
-        "original_title": "Man's (Only) Best Friend",
-        "original_url": "https://scp-wiki.wikidot.com/scp-5070",
-        "original_authors": [
-          "Nickthebrick1"
-        ],
-        "original_year": "2020",
-        "translation_year": "2026",
-        "translation_responsible": [
-          "Tetsu1"
-        ],
-        "translators": [
-          "Tetsu1"
-        ],
-        "created_at_utc": "2026-11-16T05:03:11.000Z",
-        "created_at_jst": "2026-11-16T14:03:11+09:00",
-        "created_by": "Tetsu1",
-        "content_warnings": [],
-        "summary_basis": "説明: SCP-5070は黒色の卓上ホチキスです。SCP-5070は知性を有し、Picidae1に類似した振る舞いをします。SCP-5070は跳躍移動や飛行が可能であり、持ち手に固定された2枚の三角形のA4用紙を翼とすることでこれを達成します。試験により、この紙は非異常の紙に比べて非常に耐久性が高いことが確認されています。底面に「VAMPヴァンプ」という文字が刻み込まれていることを除いて、SCP-5070は良好な状態です。\nSCP-5070は通常受動的で、摂食時を除いて人間に愛情を示すような行動を示します2。狩猟状態では、SCP-5070は穴からホチキスの歯を突き出し、最も近くの生きた動物を狩猟します。獲物を見つけると、SCP-5070は獲物を押し潰すか固定し、死亡するまで繰り返しホチキス留めし3、最後に皮膚を貫いて、歯を中心として血液を吸いつくします。SCP-5070がどのように血液を吸収しているのか、吸収後に血液がどうなっているのかは不明です。食事後、SCP-5070は受動的な状態に戻ります。\nSCP-5070は赤い色を栄養源として利用することが可能です。赤色（またはその他の赤系統の色）の物体を与えられると、SCP-5070はそれに接近し、可能な限り最も広い表面に「噛みつき」ます。色は歯が当たっている箇所まで引いていき、完全に消失した後は白、灰、黒のような中間色のみが残ります。このプロセスは赤色にのみ作用し、他の色は影響を受けません。SCP-5070はあらゆる赤い物体から栄養を得ることが可能であるにも拘らず、血液を食料源として優先します。長期間代替物で食事を与えていた後にSCP-5070が職員を襲撃するインシデントが発生した後、この問題に対処するため、収容プロトコルは週に一度生きたウサギを与えるという内容を含めるよう更新されました。\n発見: 2008年9月15日、カリフォルニア州ミッションビエホで赤い物体が突然明白な理由もなく灰色に変化したという報告が相次いだことで、財団はSCP-5070を発見しました。エージェントが該当地域に派遣され、やがて私有のゴルフコース内で木にリスの死骸をホチキス留めしているSCP-5070と遭遇しました。SCP-5070は抵抗することなく、比較的容易に確保されました。影響を受けた全ての物体は必要に応じて元の色に再塗装されました。\n捕獲後間もなく、SCP-5070の影響を受けた物体がゴルフコースから、███ ████████社に勤務している29歳の会計士であるドミニク・ホワイト（PoI-1877）の郊外の自宅に続いていることが明らかになりました。その時点でこの家には居住者がいないことが判明しました。敷地内が調査され、SCP-5070が該当住宅に保管されていたことを示す、以下を含む複数の証拠が発見されました。\n\n2階の浴室を除く全ての窓にはブラインドがかけられており、建物内に入るための全ての扉には複数の鍵がかけられていた。\n木製の全ての家具は気泡緩衝材の層で覆われていた。\n食糧庫には大量の赤のペンキ缶と木製ブロックが保管されていた。\nガレージの作業台の上で、奇跡術の実行法や技法について詳述されたバインダーが見つかった。バインダーの中には、様々な名前の人物に送られる物品のリストを詳述した手書きの一連の文書があった4。\n主寝室に専用に作られた屋内鳥小屋が置かれていた。小屋の格子は高密度の金属で作られ、大幅に補強されていた。小屋の中にはブランコの座席と鎖、ウサギの血液が出るよう改造された鳥の餌箱、ホチキスの針が埋め込まれた複数の噛むおもちゃが入っていた。\n\n直ちにPoI-1877の捜索が開始されました。法執行機関を装った財団エージェントが███ ████████を捜査したところ、彼は家族の緊急事態を口実に早退していたことが判明しました。彼の携帯電話を追跡する全ての試みは失敗しました。\nSCP-5070の収容から1ヶ月後、警備員がサイト-15周辺を偵察していたPoI-1877を発見しました。彼は逃走を試みたものの、すぐに確保されました。付近でPoI-1877の車両も発見され、工具バッグ、クロスマン社製のBB銃、サイトの概略図のスケッチがトランクに保管されていました。PoI-1877の身元が確認された後、SCP-50…",
-        "summary_basis_type": "description",
-        "tags": [
-          "en",
-          "euclid",
-          "scp",
-          "捕食",
-          "移動",
-          "空中",
-          "記述",
-          "道具",
-          "鳥類",
-          "crom:series-6"
-        ],
-        "rating": 3,
-        "vote_count": 5,
-        "revision_count": 2,
-        "comment_count": 3,
-        "content_hash": "sha256:d5bc28eb6ea7e9422d6ac16126d42550a13a9a0ffa37b7223dcfd5a375b957e3",
-        "has_text_content": true,
-        "text_content_length": 8360
-      }
+      "article": null
     },
     "1469952201": {
       "wikidot_id": "1469952201",
@@ -9282,7 +9088,7 @@
       "wikidot_id": "1470078864",
       "page_name": "scp-9903",
       "first_seen_at_utc": "2026-11-26T03:30:25.629915+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470078864",
@@ -9347,7 +9153,7 @@
       "wikidot_id": "1470076730",
       "page_name": "scp-3679",
       "first_seen_at_utc": "2026-11-26T03:30:25.629915+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470076730",
@@ -9407,7 +9213,7 @@
       "wikidot_id": "1470074297",
       "page_name": "scp-4463-jp",
       "first_seen_at_utc": "2026-11-26T03:30:25.629915+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470074297",
@@ -9469,7 +9275,7 @@
       "wikidot_id": "1470083138",
       "page_name": "scp-4855-ex",
       "first_seen_at_utc": "2026-11-27T03:36:45.617415+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470083138",
@@ -9530,7 +9336,7 @@
       "wikidot_id": "1470082341",
       "page_name": "until-graduation",
       "first_seen_at_utc": "2026-11-27T03:36:45.617415+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470082341",
@@ -9635,7 +9441,7 @@
       "wikidot_id": "1470082197",
       "page_name": "scp-195-ko",
       "first_seen_at_utc": "2026-11-27T03:36:45.617415+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470082197",
@@ -9702,7 +9508,7 @@
       "wikidot_id": "1470096294",
       "page_name": "this-is-des-frog-samoyedkamen",
       "first_seen_at_utc": "2026-11-28T03:16:13.004615+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470096294",
@@ -9741,8 +9547,8 @@
           "_イベント1",
           "_イベント2"
         ],
-        "rating": 15,
-        "vote_count": 119,
+        "rating": 16,
+        "vote_count": 120,
         "revision_count": 22,
         "comment_count": 32,
         "content_hash": "sha256:e3e8393b507ae5ab9ed308e5fb283c53637cb576c8c14d87fe855161d0fb382f",
@@ -9754,7 +9560,7 @@
       "wikidot_id": "1470096131",
       "page_name": "scp-4205-jp",
       "first_seen_at_utc": "2026-11-28T03:16:13.004615+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470096131",
@@ -9809,7 +9615,7 @@
       "wikidot_id": "1470096087",
       "page_name": "scp-8000-ex",
       "first_seen_at_utc": "2026-11-28T03:16:13.004615+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470096087",
@@ -9877,7 +9683,7 @@
       "wikidot_id": "1470096055",
       "page_name": "scp-3630-jp",
       "first_seen_at_utc": "2026-11-28T03:16:13.004615+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470096055",
@@ -9935,7 +9741,7 @@
       "wikidot_id": "1470096045",
       "page_name": "art:under-wan-s-light",
       "first_seen_at_utc": "2026-11-28T03:16:13.004615+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470096045",
@@ -9995,7 +9801,7 @@
       "wikidot_id": "1470095901",
       "page_name": "scp-018-j",
       "first_seen_at_utc": "2026-11-28T03:16:13.004615+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470095901",
@@ -10058,7 +9864,7 @@
       "wikidot_id": "1470095801",
       "page_name": "scp-079-id",
       "first_seen_at_utc": "2026-11-28T03:16:13.004615+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470095801",
@@ -10127,7 +9933,7 @@
       "wikidot_id": "1470095452",
       "page_name": "rainyraven-s-proposal",
       "first_seen_at_utc": "2026-11-28T03:16:13.004615+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470095452",
@@ -10184,7 +9990,7 @@
       "wikidot_id": "1470094569",
       "page_name": "scp-6197",
       "first_seen_at_utc": "2026-11-28T03:16:13.004615+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470094569",
@@ -10248,7 +10054,7 @@
       "wikidot_id": "1470093837",
       "page_name": "a-bearly-thought-out-plan",
       "first_seen_at_utc": "2026-11-28T03:16:13.004615+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470093837",
@@ -10306,7 +10112,7 @@
       "wikidot_id": "1470093827",
       "page_name": "grin-and-bear-it",
       "first_seen_at_utc": "2026-11-28T03:16:13.004615+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470093827",
@@ -10365,7 +10171,7 @@
       "wikidot_id": "1470093742",
       "page_name": "scp-3009",
       "first_seen_at_utc": "2026-11-28T03:16:13.004615+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470093742",
@@ -10430,7 +10236,7 @@
       "wikidot_id": "1470091138",
       "page_name": "scp-9996",
       "first_seen_at_utc": "2026-11-28T03:16:13.004615+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470091138",
@@ -10495,7 +10301,7 @@
       "wikidot_id": "1470090947",
       "page_name": "scp-9257",
       "first_seen_at_utc": "2026-11-28T03:16:13.004615+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470090947",
@@ -10556,7 +10362,7 @@
       "wikidot_id": "1470088246",
       "page_name": "scp-5079",
       "first_seen_at_utc": "2026-11-28T03:16:13.004615+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470088246",
@@ -10624,7 +10430,7 @@
       "wikidot_id": "1470111083",
       "page_name": "art:the-hard-to-destroy-anole",
       "first_seen_at_utc": "2026-11-29T02:01:17.336233+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470111083",
@@ -10684,7 +10490,7 @@
       "wikidot_id": "1470109085",
       "page_name": "art:the-doctor-is-in",
       "first_seen_at_utc": "2026-11-29T02:01:17.336233+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470109085",
@@ -10743,7 +10549,7 @@
       "wikidot_id": "1470109078",
       "page_name": "kyougoku08-the-tower",
       "first_seen_at_utc": "2026-11-29T02:01:17.336233+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470109078",
@@ -10792,7 +10598,7 @@
       "wikidot_id": "1470109044",
       "page_name": "art:scp-131-eyepods",
       "first_seen_at_utc": "2026-11-29T02:01:17.336233+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470109044",
@@ -10851,7 +10657,7 @@
       "wikidot_id": "1470108900",
       "page_name": "art:scp2521-the-goat",
       "first_seen_at_utc": "2026-11-29T02:01:17.336233+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470108900",
@@ -10961,7 +10767,7 @@
       "wikidot_id": "1470107378",
       "page_name": "scp-1106-ko",
       "first_seen_at_utc": "2026-11-29T02:01:17.336233+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470107378",
@@ -11023,7 +10829,7 @@
       "wikidot_id": "1470106311",
       "page_name": "art:my-079-design",
       "first_seen_at_utc": "2026-11-29T02:01:17.336233+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470106311",
@@ -11081,7 +10887,7 @@
       "wikidot_id": "1470106190",
       "page_name": "art:a-fool-3999",
       "first_seen_at_utc": "2026-11-29T02:01:17.336233+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470106190",
@@ -11139,7 +10945,7 @@
       "wikidot_id": "1470105067",
       "page_name": "scp-que13-126",
       "first_seen_at_utc": "2026-11-29T02:01:17.336233+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470105067",
@@ -11203,7 +11009,7 @@
       "wikidot_id": "1470104451",
       "page_name": "art:termination-failure",
       "first_seen_at_utc": "2026-11-29T02:01:17.336233+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470104451",
@@ -11263,7 +11069,7 @@
       "wikidot_id": "1470104243",
       "page_name": "art:scp-6467-fanart",
       "first_seen_at_utc": "2026-11-29T02:01:17.336233+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470104243",
@@ -11321,7 +11127,7 @@
       "wikidot_id": "1470102305",
       "page_name": "art:scp-079fanart",
       "first_seen_at_utc": "2026-11-29T02:01:17.336233+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470102305",
@@ -11380,7 +11186,7 @@
       "wikidot_id": "1470128153",
       "page_name": "art:miku-106-sketch",
       "first_seen_at_utc": "2026-11-30T02:40:52.253807+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470128153",
@@ -11495,7 +11301,7 @@
       "wikidot_id": "1470127890",
       "page_name": "art:one-man-two-lives",
       "first_seen_at_utc": "2026-11-30T02:40:52.253807+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470127890",
@@ -11553,7 +11359,7 @@
       "wikidot_id": "1470127728",
       "page_name": "art:scp-7601-fanart",
       "first_seen_at_utc": "2026-11-30T02:40:52.253807+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470127728",
@@ -11611,7 +11417,7 @@
       "wikidot_id": "1470127552",
       "page_name": "art:art-rowa",
       "first_seen_at_utc": "2026-11-30T02:40:52.253807+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470127552",
@@ -11656,8 +11462,8 @@
           "アートワーク",
           "塗彩色"
         ],
-        "rating": 13,
-        "vote_count": 17,
+        "rating": 14,
+        "vote_count": 18,
         "revision_count": 2,
         "comment_count": 1,
         "content_hash": "sha256:b76bc1f6e65ee1e139c43b09090c594d84a89c71c886679f41d31345ab009e18",
@@ -11669,7 +11475,7 @@
       "wikidot_id": "1470127540",
       "page_name": "art:scp-2845",
       "first_seen_at_utc": "2026-11-30T02:40:52.253807+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470127540",
@@ -11728,7 +11534,7 @@
       "wikidot_id": "1470127529",
       "page_name": "art:scp-3008-2",
       "first_seen_at_utc": "2026-11-30T02:40:52.253807+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470127529",
@@ -11788,7 +11594,7 @@
       "wikidot_id": "1470126612",
       "page_name": "s-r-3473",
       "first_seen_at_utc": "2026-11-30T02:40:52.253807+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470126612",
@@ -11900,7 +11706,7 @@
       "wikidot_id": "1470150209",
       "page_name": "art:gameboy-vol-1",
       "first_seen_at_utc": "2026-12-01T09:54:15.748636+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470150209",
@@ -11958,7 +11764,7 @@
       "wikidot_id": "1470142617",
       "page_name": "scp-7489",
       "first_seen_at_utc": "2026-12-01T09:54:15.748636+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470142617",
@@ -12025,7 +11831,7 @@
       "wikidot_id": "1470141533",
       "page_name": "scp-5081",
       "first_seen_at_utc": "2026-12-01T09:54:15.748636+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470141533",
@@ -12091,7 +11897,7 @@
       "wikidot_id": "1470141529",
       "page_name": "art:scp-1273-jp-artwork",
       "first_seen_at_utc": "2026-12-01T09:54:15.748636+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470141529",
@@ -12149,7 +11955,7 @@
       "wikidot_id": "1470141466",
       "page_name": "art:106-doing-106-things",
       "first_seen_at_utc": "2026-12-01T09:54:15.748636+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470141466",
@@ -12208,7 +12014,7 @@
       "wikidot_id": "1470141323",
       "page_name": "art:yaldabaoth",
       "first_seen_at_utc": "2026-12-01T09:54:15.748636+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470141323",
@@ -12268,7 +12074,7 @@
       "wikidot_id": "1470141114",
       "page_name": "sian628artwork27",
       "first_seen_at_utc": "2026-12-01T09:54:15.748636+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470141114",
@@ -12320,7 +12126,7 @@
       "wikidot_id": "1470141093",
       "page_name": "scp-4321-j",
       "first_seen_at_utc": "2026-12-01T09:54:15.748636+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470141093",
@@ -12383,7 +12189,7 @@
       "wikidot_id": "1470166337",
       "page_name": "scp-pl-2004-j",
       "first_seen_at_utc": "2026-12-02T13:08:03.353123+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470166337",
@@ -12451,7 +12257,7 @@
       "wikidot_id": "1470166132",
       "page_name": "art:a-death-in-containment",
       "first_seen_at_utc": "2026-12-02T13:08:03.353123+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470166132",
@@ -12510,7 +12316,7 @@
       "wikidot_id": "1470166112",
       "page_name": "art:scp-054-the-water-nymph",
       "first_seen_at_utc": "2026-12-02T13:08:03.353123+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470166112",
@@ -12568,7 +12374,7 @@
       "wikidot_id": "1470155803",
       "page_name": "art:jiwoahn-artwork-7025",
       "first_seen_at_utc": "2026-12-02T13:08:03.353123+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470155803",
@@ -12627,7 +12433,7 @@
       "wikidot_id": "1470155667",
       "page_name": "art:for-honor-paragon",
       "first_seen_at_utc": "2026-12-02T13:08:03.353123+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470155667",
@@ -12686,7 +12492,7 @@
       "wikidot_id": "1470155050",
       "page_name": "scp-1968-ko",
       "first_seen_at_utc": "2026-12-02T13:08:03.353123+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470155050",
@@ -12747,7 +12553,7 @@
       "wikidot_id": "1470154541",
       "page_name": "art:the-mekhane",
       "first_seen_at_utc": "2026-12-02T13:08:03.353123+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470154541",
@@ -12806,7 +12612,7 @@
       "wikidot_id": "1470167107",
       "page_name": "art:999-pixel-art",
       "first_seen_at_utc": "2026-12-02T16:45:59.675751+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470167107",
@@ -12865,7 +12671,7 @@
       "wikidot_id": "1470170429",
       "page_name": "art:rabbithole-thatguy",
       "first_seen_at_utc": "2026-12-03T20:58:40.481229+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470170429",
@@ -12924,7 +12730,7 @@
       "wikidot_id": "1470170221",
       "page_name": "art:5001-j-cover",
       "first_seen_at_utc": "2026-12-03T20:58:40.481229+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470170221",
@@ -12984,7 +12790,7 @@
       "wikidot_id": "1470169808",
       "page_name": "teamcontest-2026-hub",
       "first_seen_at_utc": "2026-12-03T20:58:40.481229+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470169808",
@@ -13035,7 +12841,7 @@
       "wikidot_id": "1470169076",
       "page_name": "art:the-stars-do-not-wait-for-you",
       "first_seen_at_utc": "2026-12-03T20:58:40.481229+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470169076",
@@ -13143,7 +12949,7 @@
       "wikidot_id": "1470168520",
       "page_name": "yamizushi-madscience-198",
       "first_seen_at_utc": "2026-12-03T20:58:40.481229+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470168520",
@@ -13199,7 +13005,7 @@
       "wikidot_id": "1470168189",
       "page_name": "scp-4013",
       "first_seen_at_utc": "2026-12-03T20:58:40.481229+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470168189",
@@ -13262,7 +13068,7 @@
       "wikidot_id": "1470179247",
       "page_name": "scp-4472-jp",
       "first_seen_at_utc": "2026-12-04T10:38:05.445286+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470179247",
@@ -13318,7 +13124,7 @@
       "wikidot_id": "1470178594",
       "page_name": "scp-4789-jp",
       "first_seen_at_utc": "2026-12-04T10:38:05.445286+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470178594",
@@ -13424,7 +13230,7 @@
       "wikidot_id": "1470198079",
       "page_name": "scp-5689",
       "first_seen_at_utc": "2026-12-07T02:29:37.418014+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470198079",
@@ -13544,7 +13350,7 @@
       "wikidot_id": "1470188233",
       "page_name": "scp-4881-jp",
       "first_seen_at_utc": "2026-12-07T02:29:37.418014+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470188233",
@@ -13586,8 +13392,8 @@
           "数学",
           "生物学"
         ],
-        "rating": 40,
-        "vote_count": 60,
+        "rating": 41,
+        "vote_count": 61,
         "revision_count": 3,
         "comment_count": 7,
         "content_hash": "sha256:ae267fe816565221b2b32be80fff8ff209fd3123c10c8ee7949e1ca3ad60587c",
@@ -13599,7 +13405,7 @@
       "wikidot_id": "1470187246",
       "page_name": "scp-3541-jp",
       "first_seen_at_utc": "2026-12-07T02:29:37.418014+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470187246",
@@ -13650,7 +13456,7 @@
       "wikidot_id": "1470186816",
       "page_name": "scp-3730-jp",
       "first_seen_at_utc": "2026-12-07T02:29:37.418014+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470186816",
@@ -13702,7 +13508,7 @@
       "wikidot_id": "1470186639",
       "page_name": "scp-4172-jp",
       "first_seen_at_utc": "2026-12-07T02:29:37.418014+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470186639",
@@ -13756,7 +13562,7 @@
       "wikidot_id": "1470234872",
       "page_name": "scp-8479",
       "first_seen_at_utc": "2026-12-08T07:05:07.344803+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470234872",
@@ -13822,7 +13628,7 @@
       "wikidot_id": "1470224709",
       "page_name": "scp-5130",
       "first_seen_at_utc": "2026-12-08T07:05:07.344803+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470224709",
@@ -13873,8 +13679,8 @@
           "歴史",
           "crom:series-6"
         ],
-        "rating": 7,
-        "vote_count": 7,
+        "rating": 6,
+        "vote_count": 8,
         "revision_count": 1,
         "comment_count": 1,
         "content_hash": "sha256:610569fb51452f697762a00245067665cab56b525bd934a47000cffcf5da8aa7",
@@ -13886,7 +13692,7 @@
       "wikidot_id": "1470223585",
       "page_name": "scp-777-ex",
       "first_seen_at_utc": "2026-12-08T07:05:07.344803+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470223585",
@@ -13947,7 +13753,7 @@
       "wikidot_id": "1470216113",
       "page_name": "scp-4042",
       "first_seen_at_utc": "2026-12-08T07:05:07.344803+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470216113",
@@ -14068,7 +13874,7 @@
       "wikidot_id": "1470237380",
       "page_name": "artwork-see-you",
       "first_seen_at_utc": "2026-12-09T05:39:26.695267+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470237380",
@@ -14106,8 +13912,8 @@
           "アートワーク",
           "セルシェーディング"
         ],
-        "rating": 65,
-        "vote_count": 69,
+        "rating": 66,
+        "vote_count": 70,
         "revision_count": 2,
         "comment_count": 1,
         "content_hash": "sha256:e7a990d1fdc2d6ba9651ab3519032a4d44e2c77a2a704578fe45d0fd83a0238f",
@@ -14119,7 +13925,7 @@
       "wikidot_id": "1470242743",
       "page_name": "scp-8482",
       "first_seen_at_utc": "2026-12-10T09:30:33.020291+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470242743",
@@ -14171,8 +13977,8 @@
           "音波",
           "crom:series-9"
         ],
-        "rating": 14,
-        "vote_count": 14,
+        "rating": 15,
+        "vote_count": 15,
         "revision_count": 1,
         "comment_count": 1,
         "content_hash": "sha256:298c13fcf83302c5a84bb95c77a29167f7e4cfa200aca9a25c06f4f0b7ced869",
@@ -14184,7 +13990,7 @@
       "wikidot_id": "1470242351",
       "page_name": "lostwhat-s-proposal",
       "first_seen_at_utc": "2026-12-10T09:30:33.020291+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470242351",
@@ -14355,7 +14161,7 @@
       "wikidot_id": "1470263794",
       "page_name": "news-2026-12",
       "first_seen_at_utc": "2026-12-11T10:53:30.372035+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470263794",
@@ -14461,7 +14267,7 @@
       "wikidot_id": "1470253146",
       "page_name": "scp-9631",
       "first_seen_at_utc": "2026-12-11T10:53:30.372035+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470253146",
@@ -14526,7 +14332,7 @@
       "wikidot_id": "1470276650",
       "page_name": "scp-l599",
       "first_seen_at_utc": "2026-12-12T11:01:00.852234+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470276650",
@@ -14574,8 +14380,8 @@
           "強制力",
           "通信"
         ],
-        "rating": 7,
-        "vote_count": 11,
+        "rating": 8,
+        "vote_count": 12,
         "revision_count": 1,
         "comment_count": 2,
         "content_hash": "sha256:803a21a28d414a1874378bc6749d6b8a75cca76f4ab14021961c9e03d5accef9",
@@ -14587,7 +14393,7 @@
       "wikidot_id": "1470273261",
       "page_name": "the-decision-is",
       "first_seen_at_utc": "2026-12-12T11:01:00.852234+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470273261",
@@ -14636,7 +14442,7 @@
       "wikidot_id": "1470267471",
       "page_name": "scp-cn-4987",
       "first_seen_at_utc": "2026-12-12T11:01:00.852234+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470267471",
@@ -14695,7 +14501,7 @@
       "wikidot_id": "1470266606",
       "page_name": "scp-9589",
       "first_seen_at_utc": "2026-12-12T11:01:00.852234+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470266606",
@@ -14745,8 +14551,8 @@
           "擬態",
           "crom:series-10"
         ],
-        "rating": 8,
-        "vote_count": 10,
+        "rating": 9,
+        "vote_count": 11,
         "revision_count": 1,
         "comment_count": 1,
         "content_hash": "sha256:12089f71a1822598eef7f5ed6d5f5f72b2864cd2a8ba6c3a2dc91f97fb231695",
@@ -14758,7 +14564,7 @@
       "wikidot_id": "1470265409",
       "page_name": "scp-9367",
       "first_seen_at_utc": "2026-12-12T11:01:00.852234+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470265409",
@@ -14809,8 +14615,8 @@
           "財団製",
           "crom:series-10"
         ],
-        "rating": 9,
-        "vote_count": 11,
+        "rating": 10,
+        "vote_count": 12,
         "revision_count": 2,
         "comment_count": 2,
         "content_hash": "sha256:9c647abe4c229af7687b7c33e8c98cca7e5abf62391ac2b207a9041b700651db",
@@ -14927,7 +14733,7 @@
       "wikidot_id": "1470294581",
       "page_name": "scp-9234",
       "first_seen_at_utc": "2026-12-13T09:05:18.494959+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470294581",
@@ -15046,7 +14852,7 @@
       "wikidot_id": "1470302370",
       "page_name": "scp-9754",
       "first_seen_at_utc": "2026-12-14T09:28:31.746221+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470302370",
@@ -15120,7 +14926,7 @@
       "wikidot_id": "1470302280",
       "page_name": "colorful",
       "first_seen_at_utc": "2026-12-14T09:28:31.746221+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470302280",
@@ -15225,7 +15031,7 @@
       "wikidot_id": "1470300879",
       "page_name": "sokonashipafe-toroika",
       "first_seen_at_utc": "2026-12-14T09:28:31.746221+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470300879",
@@ -15262,8 +15068,8 @@
           "scpアート",
           "アートワーク"
         ],
-        "rating": 80,
-        "vote_count": 88,
+        "rating": 81,
+        "vote_count": 89,
         "revision_count": 3,
         "comment_count": 1,
         "content_hash": "sha256:983ce4d46e09b5b943037adfb8c5d219a0b2ddfe2fe6ee4926f291afff2c968f",
@@ -15327,7 +15133,7 @@
       "wikidot_id": "1470330076",
       "page_name": "scp-4117-jp",
       "first_seen_at_utc": "2026-12-15T15:22:31.906799+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470330076",
@@ -15379,7 +15185,7 @@
       "wikidot_id": "1470329826",
       "page_name": "heres-a-beer",
       "first_seen_at_utc": "2026-12-15T15:22:31.906799+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470329826",
@@ -15438,7 +15244,7 @@
       "wikidot_id": "1470317692",
       "page_name": "scp-9829",
       "first_seen_at_utc": "2026-12-15T15:22:31.906799+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470317692",
@@ -15505,7 +15311,7 @@
       "wikidot_id": "1470317298",
       "page_name": "scp-4102-jp",
       "first_seen_at_utc": "2026-12-15T15:22:31.906799+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470317298",
@@ -15549,8 +15355,8 @@
           "貨幣",
           "金属"
         ],
-        "rating": 73,
-        "vote_count": 85,
+        "rating": 76,
+        "vote_count": 88,
         "revision_count": 5,
         "comment_count": 11,
         "content_hash": "sha256:b10508a04e8f51467846f9622030a5506b36aad44a542a96f0571d79346b1f2f",
@@ -15668,7 +15474,7 @@
       "wikidot_id": "1470338900",
       "page_name": "mortal-emulator-utopia-building",
       "first_seen_at_utc": "2026-12-16T09:29:23.387543+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470338900",
@@ -15709,8 +15515,8 @@
           "_イベント1",
           "_イベント2"
         ],
-        "rating": 31,
-        "vote_count": 61,
+        "rating": 32,
+        "vote_count": 62,
         "revision_count": 4,
         "comment_count": 4,
         "content_hash": "sha256:9aef131191d613f4b9d0f9924009369cc426461f3235f44d923c790194a1ac8c",
@@ -15722,7 +15528,7 @@
       "wikidot_id": "1470333917",
       "page_name": "scp-9613",
       "first_seen_at_utc": "2026-12-16T09:29:23.387543+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470333917",
@@ -15943,7 +15749,7 @@
       "wikidot_id": "1470360758",
       "page_name": "scp-l215",
       "first_seen_at_utc": "2026-12-19T00:25:39.577922+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470360758",
@@ -16008,7 +15814,7 @@
       "wikidot_id": "1470360105",
       "page_name": "scp-l521",
       "first_seen_at_utc": "2026-12-19T00:25:39.577922+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470360105",
@@ -16071,7 +15877,7 @@
       "wikidot_id": "1470359994",
       "page_name": "ordopharm-hub",
       "first_seen_at_utc": "2026-12-19T00:25:39.577922+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470359994",
@@ -16179,7 +15985,7 @@
       "wikidot_id": "1470359176",
       "page_name": "as-an-aside",
       "first_seen_at_utc": "2026-12-19T00:25:39.577922+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470359176",
@@ -16345,7 +16151,7 @@
       "wikidot_id": "1470349377",
       "page_name": "scp-4453",
       "first_seen_at_utc": "2026-12-19T00:25:39.577922+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470349377",
@@ -16410,7 +16216,7 @@
       "wikidot_id": "1470366108",
       "page_name": "weilstedt-walkout",
       "first_seen_at_utc": "2026-12-19T23:50:44.998812+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470366108",
@@ -16462,8 +16268,8 @@
           "世界観構築",
           "企業"
         ],
-        "rating": 10,
-        "vote_count": 10,
+        "rating": 11,
+        "vote_count": 11,
         "revision_count": 2,
         "comment_count": 1,
         "content_hash": "sha256:6a9e8533faed22821e51b6912269e537009989defe722cb7cb5bed66ee7bd704",
@@ -16475,7 +16281,7 @@
       "wikidot_id": "1470365097",
       "page_name": "scp-8024",
       "first_seen_at_utc": "2026-12-19T23:50:44.998812+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470365097",
@@ -16545,7 +16351,7 @@
       "wikidot_id": "1470364800",
       "page_name": "scp-3877-jp",
       "first_seen_at_utc": "2026-12-19T23:50:44.998812+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470364800",
@@ -16585,8 +16391,8 @@
           "夜行性",
           "死体"
         ],
-        "rating": 24,
-        "vote_count": 38,
+        "rating": 27,
+        "vote_count": 41,
         "revision_count": 1,
         "comment_count": 1,
         "content_hash": "sha256:aa7edfd95a8204fc628bb5ef8854893d3fc05c92a2857681abb54e60461ee8b6",
@@ -16598,7 +16404,7 @@
       "wikidot_id": "1470363346",
       "page_name": "scp-j-id",
       "first_seen_at_utc": "2026-12-19T23:50:44.998812+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470363346",
@@ -16656,7 +16462,7 @@
       "wikidot_id": "1470363343",
       "page_name": "scp-016-kz",
       "first_seen_at_utc": "2026-12-19T23:50:44.998812+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470363343",
@@ -16713,7 +16519,7 @@
       "wikidot_id": "1470372374",
       "page_name": "alice-saphir",
       "first_seen_at_utc": "2026-12-21T00:22:20.741295+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470372374",
@@ -16754,8 +16560,8 @@
           "黒の女王",
           "_イベント3"
         ],
-        "rating": 13,
-        "vote_count": 13,
+        "rating": 16,
+        "vote_count": 16,
         "revision_count": 8,
         "comment_count": 1,
         "content_hash": "sha256:06903d7819cd8fed32ddecb2d6a9451a56cac705a29ba49b94a8fab331fcc479",
@@ -16767,7 +16573,7 @@
       "wikidot_id": "1470372127",
       "page_name": "merry-christmas-cyborggirl",
       "first_seen_at_utc": "2026-12-21T00:22:20.741295+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470372127",
@@ -16816,7 +16622,7 @@
       "wikidot_id": "1470371542",
       "page_name": "scp-cn-2268",
       "first_seen_at_utc": "2026-12-21T00:22:20.741295+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470371542",
@@ -16878,7 +16684,7 @@
       "wikidot_id": "1470368862",
       "page_name": "why-does-dots-exist",
       "first_seen_at_utc": "2026-12-21T00:22:20.741295+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470368862",
@@ -16917,8 +16723,8 @@
           "戦術求解部門",
           "_イベント2"
         ],
-        "rating": 52,
-        "vote_count": 54,
+        "rating": 54,
+        "vote_count": 56,
         "revision_count": 3,
         "comment_count": 1,
         "content_hash": "sha256:a356e4794486e0235f935fbf6bc02d83e8c23a427072071a8940031f3036c569",
@@ -16984,7 +16790,7 @@
       "wikidot_id": "1470381280",
       "page_name": "something-funya11",
       "first_seen_at_utc": "2026-12-22T02:39:22.516088+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470381280",
@@ -17025,8 +16831,8 @@
           "_イベント2",
           "_イベント3"
         ],
-        "rating": -7,
-        "vote_count": 33,
+        "rating": -8,
+        "vote_count": 34,
         "revision_count": 3,
         "comment_count": 4,
         "content_hash": "sha256:6d5cae41363e10b20322dcff2b63528c9c16a2dab356a8f820aa623ac62bc5c5",
@@ -17038,7 +16844,7 @@
       "wikidot_id": "1470380155",
       "page_name": "scp-9496",
       "first_seen_at_utc": "2026-12-22T02:39:22.516088+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470380155",
@@ -17096,8 +16902,8 @@
           "知性",
           "crom:series-10"
         ],
-        "rating": 6,
-        "vote_count": 6,
+        "rating": 7,
+        "vote_count": 7,
         "revision_count": 2,
         "comment_count": 2,
         "content_hash": "sha256:ffdee27df3b58b53da0b36051d1a319e86a55bea1e1c8991304c8a626dc72195",
@@ -17164,7 +16970,7 @@
       "wikidot_id": "1470376697",
       "page_name": "drunkenly-stumbling-down-memory-lane",
       "first_seen_at_utc": "2026-12-22T02:39:22.516088+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470376697",
@@ -17224,7 +17030,7 @@
       "wikidot_id": "1470384515",
       "page_name": "scp-l420",
       "first_seen_at_utc": "2026-12-23T01:19:47.495168+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470384515",
@@ -17292,7 +17098,7 @@
       "wikidot_id": "1470384180",
       "page_name": "ecrp-0001",
       "first_seen_at_utc": "2026-12-23T01:19:47.495168+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470384180",
@@ -17329,8 +17135,8 @@
           "tale",
           "闇寿司"
         ],
-        "rating": 10,
-        "vote_count": 14,
+        "rating": 11,
+        "vote_count": 17,
         "revision_count": 4,
         "comment_count": 1,
         "content_hash": "sha256:cd1d814604c74c075f32b201d73cfdcd612ac1ce570d617bd44ac9c2c3981455",
@@ -17342,7 +17148,7 @@
       "wikidot_id": "1470384178",
       "page_name": "art:endrew-acs-icons-galore",
       "first_seen_at_utc": "2026-12-23T01:19:47.495168+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470384178",
@@ -17387,8 +17193,8 @@
           "アートワーク",
           "ロゴ"
         ],
-        "rating": 16,
-        "vote_count": 16,
+        "rating": 17,
+        "vote_count": 17,
         "revision_count": 2,
         "comment_count": 1,
         "content_hash": "sha256:e6e14951d0d77896e94bb1436c76fab8a6a18c5d1b8c1a94fc3d691e7d01b2a3",
@@ -17400,7 +17206,7 @@
       "wikidot_id": "1470383273",
       "page_name": "scp-002-cs-j",
       "first_seen_at_utc": "2026-12-23T01:19:47.495168+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470383273",
@@ -17461,7 +17267,7 @@
       "wikidot_id": "1470382635",
       "page_name": "scp-l134",
       "first_seen_at_utc": "2026-12-23T01:19:47.495168+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470382635",
@@ -17514,8 +17320,8 @@
           "種族",
           "遺伝子"
         ],
-        "rating": 2,
-        "vote_count": 6,
+        "rating": 3,
+        "vote_count": 7,
         "revision_count": 2,
         "comment_count": 1,
         "content_hash": "sha256:f614a5645c7eaa05f030ca634010598c2152d5bf2df65caefe36ebf148a4a9d7",
@@ -17527,7 +17333,7 @@
       "wikidot_id": "1470388612",
       "page_name": "scp-1573",
       "first_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470388612",
@@ -17586,8 +17392,8 @@
           "頭足類",
           "crom:series-2"
         ],
-        "rating": 2,
-        "vote_count": 2,
+        "rating": 5,
+        "vote_count": 5,
         "revision_count": 1,
         "comment_count": 1,
         "content_hash": "sha256:705c5db163b3849a7b8ee6743e3d7505513d6858c34d0acaae1e7154a9d0f211",
@@ -17650,7 +17456,7 @@
       "wikidot_id": "1470387715",
       "page_name": "ura-teamcup-2026-hub",
       "first_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470387715",
@@ -17688,8 +17494,8 @@
           "ハブ",
           "裏チーム杯26"
         ],
-        "rating": 27,
-        "vote_count": 27,
+        "rating": 34,
+        "vote_count": 34,
         "revision_count": 9,
         "comment_count": 1,
         "content_hash": "sha256:4ce351717e768f8a585d585a1a8a1cca763e8e1693bb6a95130de44ae1b05c5b",
@@ -17701,7 +17507,7 @@
       "wikidot_id": "1470387547",
       "page_name": "ordinary-strawberry",
       "first_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470387547",
@@ -17742,8 +17548,8 @@
           "世界オカルト連合",
           "財団のない世界"
         ],
-        "rating": 7,
-        "vote_count": 7,
+        "rating": 12,
+        "vote_count": 12,
         "revision_count": 2,
         "comment_count": 1,
         "content_hash": "sha256:c4a6a95f61f60cdf1bd468f772c185e09ebfaf7cc32e3e0037a1cca3ee641320",
@@ -17812,7 +17618,7 @@
       "wikidot_id": "1470387030",
       "page_name": "scp-4905-jp",
       "first_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470387030",
@@ -17850,8 +17656,8 @@
           "scp",
           "削除通知"
         ],
-        "rating": -16,
-        "vote_count": 18,
+        "rating": -19,
+        "vote_count": 21,
         "revision_count": 2,
         "comment_count": 2,
         "content_hash": "sha256:97a246c7a6c462b17b2c1deac735d553875bc5bcceb936ae01882e359942e759",
@@ -17863,7 +17669,7 @@
       "wikidot_id": "1470386295",
       "page_name": "scp-1392",
       "first_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
-      "last_seen_at_utc": "2026-12-24T01:23:52.084161+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
       "baseline": false,
       "article": {
         "wikidot_id": "1470386295",
@@ -17927,6 +17733,660 @@
         "content_hash": "sha256:2a398272a2f2015c2b1902a4acbdbd67071f79810d85af356502b920d611a012",
         "has_text_content": true,
         "text_content_length": 7709
+      }
+    },
+    "1470392912": {
+      "wikidot_id": "1470392912",
+      "page_name": "scp-2239-jp",
+      "first_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "baseline": false,
+      "article": {
+        "wikidot_id": "1470392912",
+        "page_name": "scp-2239-jp",
+        "url": "https://scp-jp.wikidot.com/scp-2239-jp",
+        "edition": "jp_original",
+        "classification_confidence": "confirmed",
+        "classification_reasons": [
+          "jp_tag"
+        ],
+        "source_branch": "JP",
+        "source_branch_basis": "jp_tag",
+        "genre": "SCP報告書",
+        "article_title": "SCP-2239-JP",
+        "subtitle": "どんなカタチになっても……だからね？",
+        "authors": [
+          "kinnikuno-yousei11"
+        ],
+        "original_title": null,
+        "original_url": null,
+        "original_authors": [],
+        "original_year": null,
+        "translation_year": null,
+        "translation_responsible": [],
+        "translators": [],
+        "created_at_utc": "2026-12-24T23:05:33.000Z",
+        "created_at_jst": "2026-12-25T08:05:33+09:00",
+        "created_by": "kinnikuno-yousei11",
+        "content_warnings": [
+          "コンテンツ警告",
+          "⚠️コンテンツ警告"
+        ],
+        "summary_basis": "説明: SCP-2239-JPは、勃起した陰茎の先端同士を長時間接触させた際に低確率で発生する肉体の変化です。SCP-2239-JPの対象となった2人の人物(以下、対象)の陰茎の接触面は液状に融解し、接着されます。\n接着した陰茎内ではcGMP1の活動が一定の水準に固定されます。これによって、接着した陰茎は常に勃起状態と同様の形状を維持します。\nSCP-2239-JP発生から10〜20分が経過すると、対象の陰茎からは人間の腕に酷似した付属肢が形成されます。付属肢内には骨組織・筋肉組織・神経組織・血管が存在し、対象の身体の一部として生体活動を行います。付属肢は意思があるように振舞うものの、形成からまもなくして他の付属肢と結合してしまう為、正確な意思疎通は困難であると考えられています。\n付属肢は結合時、「指を絡み合わせる」と形容される状態で固定されます。これは一般的に愛情表現の一種とされていますが、付属肢同士の結合に同様の意味合いが含まれるのかは不明です。また結合された付属肢からは時折、筋肉の収縮・拍動が速くなる・多量の発汗・痙攣・脱力等の変化が複合的に確認されます。これらの変化は一時的なものであり、そのほとんどが1〜2時間程で治まります。\n発見経緯: 2026/12/25未明にサイト-81██の職員寮において、「隣の部屋から痛みを訴える2人の悲鳴が継続的に聴こえる」という旨の通報がなされました。該当の部屋にエージェントが向かったところ、陰茎が接着された状態の袴田博士及び真白研究員が確認され、SCP-2239-JPの発見に至りました。\nSCP-2239-JPの異常性を解明する為、袴田博士及び真白研究員は医療的な保護の元サイト-81██の人型収用房へ一時的に収容されています。\n収容後に明確に確認された変化として、袴田博士の陰嚢が徐々に膨張していることが挙げられます。2027/4/30の時点で、袴田博士の陰嚢は服越しでも確認できる程度まで大きくなっており、弾力性を持っています。これらの変化はSCP-2239-JPに起因するものだと考えられていますが、詳細は不明です。",
+        "summary_basis_type": "description",
+        "tags": [
+          "jp",
+          "keter",
+          "scp",
+          "削除通知",
+          "性的",
+          "生命",
+          "生殖"
+        ],
+        "rating": -3,
+        "vote_count": 7,
+        "revision_count": 2,
+        "comment_count": 2,
+        "content_hash": "sha256:8e67c588fd51aedefa62deec17dbf6364812eaaefc7cc06ff6d79f1689e4624a",
+        "has_text_content": true,
+        "text_content_length": 2121
+      }
+    },
+    "1470392329": {
+      "wikidot_id": "1470392329",
+      "page_name": "scp-5994",
+      "first_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "baseline": false,
+      "article": {
+        "wikidot_id": "1470392329",
+        "page_name": "scp-5994",
+        "url": "https://scp-jp.wikidot.com/scp-5994",
+        "edition": "translation",
+        "classification_confidence": "confirmed",
+        "classification_reasons": [
+          "credit_translation_responsible",
+          "credit_translation_year",
+          "credit_original_title",
+          "credit_original_url"
+        ],
+        "source_branch": "EN",
+        "source_branch_basis": "original_url",
+        "genre": "SCP報告書",
+        "article_title": "SCP-5994",
+        "subtitle": "ブタではブタを塗り替えられない",
+        "authors": [],
+        "original_title": "You Can't Top Pigs with Pigs",
+        "original_url": "https://scp-wiki.wikidot.com/scp-5994",
+        "original_authors": [
+          "UraniumEmpire",
+          "PeppersGhost"
+        ],
+        "original_year": "2020",
+        "translation_year": "2026",
+        "translation_responsible": [
+          "Yukth"
+        ],
+        "translators": [
+          "Yukth"
+        ],
+        "created_at_utc": "2026-12-24T18:50:12.000Z",
+        "created_at_jst": "2026-12-25T03:50:12+09:00",
+        "created_by": "Yukth",
+        "content_warnings": [
+          "コンテンツ警告: 本記事は 非現実感 を含みます。"
+        ],
+        "summary_basis": "説明: SCP-5994は、オルニー鋼業の旧サウスイースト・ヒューストン加工センターの監視室です。G952-AE-テンネンバッハー事案より以前、SCP-5994は異常性を示していませんでした。\nSCP-5994内の監視設備はG952-AE-テンネンバッハー事案の出来事を3時間36分間の連続ループとして再生します。G952-AE-テンネンバッハー事案は1997年10月25日20時24分から午前0時までの間に発生した異常事象であり、その結果として当該製鉄所は廃止されました。この再生は事案後に設置された全システムでも発生しており、元より存在したハードウェアでは不可能だった視点からの観測が可能となっています。\nSCP-5994の再生映像は概ね一貫したものですが一部に逸脱も記録されています。この逸脱は既存設備内に目につく追加部品を設置することで強制的に発生させることも可能です。それにもかかわらず、G952-AE-テンネンバッハー事案を全面的に阻止できた例は記録上は存在しません。\nSCP-5994の再生映像に登場する人物は当該事象発生時に現場に居合わせた従業員に対応しています。財団はこれらの人物を尋問するべく居場所を突き止めることができていません。インタビュー記録を参照\n\n経緯\n\n1997年10月26日、GoI-952がSCP-5994-1の収容援助を求めてS.C.パブリック2へ連絡した際にSCP-5994は発見されました。しかし、機動部隊オメガ-19 (\"ダブル・フィーチャー\") 到着の6分前、オルニー社の管理部門より、事案が処理済みであり追加の支援が不要である旨がS.C.パブリックに通知されました。\n想定されていた通り、事後分析はGoI-952により妨害されました。G952-AE-テンネンバッハー事案の確認済み生存者3に対する尋問は成果を上げず、当該事案が大規模な幻覚であった証拠として両名は社内規定を挙げました。さらに、工場フロア全域に BLACK FLY 化合物が散布されており、鑑識資料の収集が妨げられました。\n監視映像の定期監査中に財団職員がSCP-5994を発見しました。発見後、サイト-56司令部はサウスイースト・ヒューストン加工センターの財団側への売却を交渉しました。\n収容は1997年11月6日に確立されました。\n\n再生記録 (対照)\n\n以下は、加工センター内に元より存在していたハードウェア構成に基づく、G952-AE-テンネンバッハー事案の概略です。OlI/5994以上のクリアランスを有する研究員は関連映像ログへのアクセスが可能です。\n\n記録は [20:24:36] に開始され、通常の工場操業で見られる出来事からの逸脱はほぼありません。ただし、2点の例外が認められます。\n\n鋳造ステーションの配置要員である男性 (ジョアン・ロペスと特定、当該事案後に行方不明者として報告された) が、ネックレスまたは環状の鎖と思われる物体を溶融金属で満たされた鋳型の中へ落とす。男性は苛立ちまたは不安のいずれかの反応を示した後、上長 (ジョアン・サンチェスと特定、同じく行方不明) に直接掛け合うためその場を離れる。4\n休憩室内にいるもう1人の男性 (レイモンド・ナヴァロと特定、同じく行方不明) が即座に携帯電話に応答する。通話はおおよそ6分続いたようであり、その間のナヴァロ氏は休憩室内を歩き回りながら頷いている。音声記録により、通話内容がノースウェスト・ポートランド加工センターへの重曹輸送に関するものであることが示唆される。\n\n[20:27:18]、車両区画の落とし戸5が姿の見えない何者かに揺さぶられる。これが最初の異常事象である。その後10分にわたり、各種の機械と換気シャフトから聞こえる微かな物音に複数の従業員が反応する。\n[20:38:27]、ロペス氏が突然立ち止まり工業炉に目を向けると、そこから無傷の家畜ブタが1頭出現する。困惑した様子を見せた後、ロペス氏は上長との話合いのために踵を返す。サンチェス氏のもとへ至るまでの間に、同じ炉からさらに2頭のブタが出現する。\n加工センター各所の換気シャフト・落とし戸・損傷した機械部品からブタがさらに出現する。[20:47:27]までに、約46頭のブタが出現する。\n[20:50:21]、サンチェス氏が当該事案につ…",
+        "summary_basis_type": "description",
+        "tags": [
+          "en",
+          "safe",
+          "scp",
+          "コンピュータ",
+          "トラッシュファイア",
+          "ループ",
+          "共著",
+          "動物",
+          "建造物",
+          "記憶媒体",
+          "電子デバイス",
+          "crom:series-6"
+        ],
+        "rating": 2,
+        "vote_count": 2,
+        "revision_count": 1,
+        "comment_count": 1,
+        "content_hash": "sha256:23af650e46d4a61b166b0cfec1c0b0103975bcf48bb902d3c51d76a93e6395cb",
+        "has_text_content": true,
+        "text_content_length": 11697
+      }
+    },
+    "1470392326": {
+      "wikidot_id": "1470392326",
+      "page_name": "scp-8994",
+      "first_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "baseline": false,
+      "article": {
+        "wikidot_id": "1470392326",
+        "page_name": "scp-8994",
+        "url": "https://scp-jp.wikidot.com/scp-8994",
+        "edition": "translation",
+        "classification_confidence": "confirmed",
+        "classification_reasons": [
+          "credit_translation_responsible",
+          "credit_translation_year",
+          "credit_original_title",
+          "credit_original_url"
+        ],
+        "source_branch": "EN",
+        "source_branch_basis": "original_url",
+        "genre": "SCP報告書",
+        "article_title": "SCP-8994",
+        "subtitle": "呪文盗み",
+        "authors": [],
+        "original_title": "Spellsteal",
+        "original_url": "https://scp-wiki.wikidot.com/scp-8994",
+        "original_authors": [
+          "redredred"
+        ],
+        "original_year": "2024",
+        "translation_year": "2026",
+        "translation_responsible": [
+          "Yukth"
+        ],
+        "translators": [
+          "Yukth"
+        ],
+        "created_at_utc": "2026-12-24T18:48:37.000Z",
+        "created_at_jst": "2026-12-25T03:48:37+09:00",
+        "created_by": "Yukth",
+        "content_warnings": [
+          "コンテンツ警告: 暴力・ボディホラー・幻覚・殺人・死に関する描写。強姦・地獄・悪魔・その他陰惨な主題への言及。閲覧の際はご注意ください。",
+          "{{コンテンツ警告: 暴力・ボディホラー・幻覚・殺人・死に関する描写。強姦・地獄・悪魔・その他陰惨な主題への言及。閲覧の際はご注意ください。}}"
+        ],
+        "summary_basis": "説明: SCP-8994は、ビアンカ・クーラー (1996年8月21日 - 2014年10月10〜11日頃) という名の魔女であり、アメリカ合衆国アリゾナ州フェニックスに位置する放棄された配送センター内で殺害されました。黒のTシャツ・青のデニムスカート・黒のランニングシューズを着用していましたが、現在、それらはいずれも朽ちています。遺体は大量のサタン関連エネルギーを放射しており、それにより彼女を描写・記録した物品を徐々に劣化・破壊します。写真は13日が経過すると崩れて灰となり、音声ファイルは内容が聞き取れなくなるまで腐食し、デジタルファイルは奇妙な形で腐敗します。彼女の遺体は悪魔的活動を引き寄せる一種の標識として機能します。彼女の収容区域内では悪魔やその他の悪霊の声が実体を伴わずに聞こえます。説明不能な憤怒や被害妄想、および悪魔実体との直接的な遭遇も職員から報告されています。収容以来、悪魔実体による憑依の試みが4件発生しています。\nクーラーはフェニックスのセントラル高校に在籍する5人の同級生 (SCP-8994-1〜-5) に襲撃され、死亡しました。当日の早朝、塩・豚の脂の泥漿・自身の月経血を用いて魔法陣を作成していたところ、彼女は当該の5人と対峙しました。約10分間にわたり殴打された後に顔面を踏みつけられたことで重度の頭蓋骨骨折が生じ、頭蓋内出血に至りました。クーラーは発作を起こし、失血がさらに悪化しました。その後、SCP-8994-5 (デイヴィッド・マルーロ) はナイフで喉を切り、クーラーを殺害しました。\n5人の同級生は殺害前の数か月間にクーラーがかけた呪いの被害者でした。呪いの大半は嫉妬や被害妄想に関わる初歩的なものであり、これに加えて悪魔の召喚・サタンの幻視・地獄の刑苦を見る夢などが生じていました。特筆すべき点として、殺害の2日前にクーラーは5人全員に憤怒の呪いをかけており、これにより彼らの運命は死後に地獄へと堕ちるよう定められました。\n同級生のうち4人は襲撃から間もなくして凄惨な死を遂げました。(被害者を参照) 生き残ったのはマルーロただ一人であり、これはクーラーの喉を切り裂いたことに起因すると考えられています。当該行為は魔法陣の近傍において、既に甚大な霊的疲弊を被っていた人物により感情が著しく高ぶった状況下で行われました。したがって、マルーロを死から守るある種の憤怒の儀式として当該行為が作用した可能性があります。殺害後、マルーロの身体は悪魔に憑依されており、保護と引き換えに身体の支配権の一部を差し出したことが示唆されています。当該取引に追加の代償があったかどうかは明らかとなっていません。マルーロは取引成立時のことを覚えていないか、その時点で自分が何をしているのか十分に自覚していなかったためです。悪魔がクーラーと何らかの関係を持つ可能性は低いと考えられています。\nクーラーは同級生への加害計画を詳述した非公開のブログを運営していましたが、その動機については一度も明かしていません。彼女の年齢と置かれた状況を踏まえ、学校で深刻ないじめの被害を受けた結果、サタンとの関係を持つようになったという仮説が立てられています。彼女の犯した罪の重大さには精神的トラウマと交信していた悪魔による誘導との両方が関与していました。同級生に呪いをかけた行為は復讐であると同時に不可逆的な霊的自殺でもありました。\nクーラーは背教者かつ悪魔崇拝者であったため、地上で犯した罪それぞれの影響を13倍の強さで、13倍の期間にわたって受けることとなります。検討の結果、彼女の同級生はそれぞれがおおよそ1,000,000年間の地獄の刑に処されると判断されました。したがって、クーラーの刑期は66,100,000年間となります。(憤怒の呪いによる6,500万年・その他の罪による110万年) 刑罰の終了後、彼女の魂は破壊されます。神からの刑の猶予が彼女に与えられることはありません。\n被害者: 以下に5人の同級生の詳細を記載します。死亡日 (降順) で列挙しています。\n\nSCP-8994-1: バーバラ・ミュー、17歳、女性。ミューは激しい被害妄想・憤怒・自己嫌悪を経験しました。全ての友人関係を断ち、家族からも距離を置くようになりました。無人となった自宅で「悪いね、そんなんじゃ…",
+        "summary_basis_type": "description",
+        "tags": [
+          "8000",
+          "en",
+          "euclid",
+          "scp",
+          "ただの夢",
+          "エントロピー",
+          "クレフ博士",
+          "宗教",
+          "敵対的",
+          "死体",
+          "死後",
+          "精神影響",
+          "crom:series-9"
+        ],
+        "rating": 3,
+        "vote_count": 3,
+        "revision_count": 3,
+        "comment_count": 1,
+        "content_hash": "sha256:171452cbc714fb826f6e5030f1293b07f702d55e5596128fec2a456c517d7f5e",
+        "has_text_content": true,
+        "text_content_length": 13696
+      }
+    },
+    "1470392317": {
+      "wikidot_id": "1470392317",
+      "page_name": "scp-5415",
+      "first_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "baseline": false,
+      "article": {
+        "wikidot_id": "1470392317",
+        "page_name": "scp-5415",
+        "url": "https://scp-jp.wikidot.com/scp-5415",
+        "edition": "translation",
+        "classification_confidence": "confirmed",
+        "classification_reasons": [
+          "credit_translation_responsible",
+          "credit_translation_year",
+          "credit_original_title",
+          "credit_original_url"
+        ],
+        "source_branch": "EN",
+        "source_branch_basis": "original_url",
+        "genre": "SCP報告書",
+        "article_title": "SCP-5415",
+        "subtitle": "ゴモラの百二十日",
+        "authors": [],
+        "original_title": "The 120 Days of Gomorrah",
+        "original_url": "https://scp-wiki.wikidot.com/scp-5415",
+        "original_authors": [
+          "Dysadron"
+        ],
+        "original_year": "2021",
+        "translation_year": "2026",
+        "translation_responsible": [
+          "Yukth"
+        ],
+        "translators": [
+          "Yukth"
+        ],
+        "created_at_utc": "2026-12-24T18:43:43.000Z",
+        "created_at_jst": "2026-12-25T03:43:43+09:00",
+        "created_by": "Yukth",
+        "content_warnings": [],
+        "summary_basis": "説明: SCP-5415は『ゴモラの百二十日 (The 120 Days of Gomorrah)』と題された未完の小説群を指します。SCP-5415はいずれも、小説『ソドムの百二十日 (The 120 Days of Sodom)』12の直接的続編か、そのテーマを引き継いだ続編です。各SCP-5415実例はそれぞれが異なる著者によって別個に執筆されており、現時点で著者間の繋がりは確認されていません。\n執筆を進めるにつれて、SCP-5415実例の著者は異常現象の媒介となり、精神的苦痛の兆候が次第に強まります。後続のSCP-5415実例ほど、この影響は顕著に現れます。各実例はSCP-5415-# (発生順序昇順) に指定され、各実例の著者はSCP-5415-#-Aに指定されます。",
+        "summary_basis_type": "description",
+        "tags": [
+          "en",
+          "euclid",
+          "scp",
+          "メタフィクション",
+          "変身",
+          "強制力",
+          "批評者スポットライト",
+          "文書",
+          "異次元",
+          "空間",
+          "記憶影響",
+          "語り",
+          "crom:series-6"
+        ],
+        "rating": 2,
+        "vote_count": 2,
+        "revision_count": 1,
+        "comment_count": 1,
+        "content_hash": "sha256:1ef24a9abfd3017b8f1d114ab174396407c0a99b0132a0c04461019ca26dcb2f",
+        "has_text_content": true,
+        "text_content_length": 11592
+      }
+    },
+    "1470392313": {
+      "wikidot_id": "1470392313",
+      "page_name": "scp-9415",
+      "first_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "baseline": false,
+      "article": {
+        "wikidot_id": "1470392313",
+        "page_name": "scp-9415",
+        "url": "https://scp-jp.wikidot.com/scp-9415",
+        "edition": "translation",
+        "classification_confidence": "confirmed",
+        "classification_reasons": [
+          "credit_translation_responsible",
+          "credit_translation_year",
+          "credit_original_title",
+          "credit_original_url"
+        ],
+        "source_branch": "EN",
+        "source_branch_basis": "original_url",
+        "genre": "SCP報告書",
+        "article_title": "SCP-9415",
+        "subtitle": "セカンドチャンス",
+        "authors": [],
+        "original_title": "Second Chance",
+        "original_url": "https://scp-wiki.wikidot.com/scp-9415",
+        "original_authors": [
+          "Dino--Draws"
+        ],
+        "original_year": "2026",
+        "translation_year": "2026",
+        "translation_responsible": [
+          "Yukth"
+        ],
+        "translators": [
+          "Yukth"
+        ],
+        "created_at_utc": "2026-12-24T18:41:42.000Z",
+        "created_at_jst": "2026-12-25T03:41:42+09:00",
+        "created_by": "Yukth",
+        "content_warnings": [],
+        "summary_basis": "説明: SCP-9415はフクロオオカミと時間力学との間にある特異な関係性を指します。\nこの異常な関係性により、フクロオオカミは時間流(タイムストリーム)を構成するクロノン場の変化や不規則性を検出できます。これを通じて、フクロオオカミは自身を基準とした周囲の時間を操作し、移動手段として利用することが可能です。\nSCP-9415の痕跡はフクロオオカミ個体が自ら時間転移した後にのみ出現するため、同種の個体全てがSCP-9415を利用できるかは明らかとなっていません。\nSCP-9415を利用する際、フクロオオカミは狩猟行動を示し、長距離にわたって実在しない獲物の追跡を開始します。獲物を仕留める際に通常用いられる狩猟行動の \"飛び掛かり\" によって、対象個体は時間跳躍を開始します。着地した時点で対象は未来へ向けて時間を跳躍し終えています。2\n2025年4月1日、オーストラリア本土で、これら着地の1つに伴う時間的な \"しぶき\" が検出されたことによりSCP-9415は初めて発見されました。3 ナラボー平原内の跳躍地点から2マイル離れた場所にて、時間転移した2頭のフクロオオカミが派遣されたエージェント複数名の進路を塞ぐように出現しました。後に、当該エージェントたちより、この動物たちは逆に自分たちを追跡していたのだと思った旨の証言が得られています。\n当該の2頭は捕獲されて詳細な分析のため時間サイト-01へ移送されました。結果、SCP-9415によってフクロオオカミは時間流の脆弱な箇所を発見して未来へ移動できるだけでなく、時間的不規則性を検出する能力を通じて、他の時間転移した存在も追跡・発見が可能であることが判明しました。\nこの発見を受けて、プロジェクト・セカンドチャンスが提案されました。\n\nプロジェクト・セカンドチャンス\n\nSCP-9415の発見はRCT-Δtに新たな機会をもたらしました。時間的な変動や不規則性の検出に今現在用いられている技術は野外任務で扱いづらいうえ、高度に緊張を伴う状況では運用が困難であると考えられています。これらの装置は据置型であり、接地と精緻な較正を必要とし、フィールドエージェントが持つシグネチャが測定値に干渉することもあります。\nその一方、SCP-9415を利用するフクロオオカミは生来、この手の変動に同調しています。フクロオオカミたちは敏捷で、頑健でいて、知能も高い動物です。検知された個体の回収を試みると、自分たちと同じく時間転移したエージェントの時間的シグネチャを捉え、対象個体の方からエージェントたちのもとへ直接接近してくる事例が繰り返し発生しています。この行動は、典型的には姿を曝け出すことを好まない臆病な性向から著しく逸脱しているとも見なされています。\n\n個体TSCT-0013 (職員から \"ブリップ\" の愛称で呼ばれている)\n\nこれらの個体は時間的な不規則性を能動的に探しているという仮説が提唱されており、一部のエージェントは好奇心になぞらえています。この手の動物が行う跳躍の性質、その行動に対する動物自身の理解、そして、どれほど先の未来へと移動するかを決定する要因、そのいずれもが現在のRCT-Δtの知るところにはありません。これらのフクロオオカミが時間流を移動し終えた時点で、その移動の仕組みを本能的に理解しており、その理解がこれまでになかった積極性を獲得するに至らしめているという可能性は十分にあります。\nSCP-9415の性質について、収容スペシャリストであるカイロス・ヘルムレ・X′′′博士は以下の発言を記録に残しています。\n\n時間とは気まぐれな生き物だ。果てしない川のように、先へ先へと突き進んでいく。\nだが、川は曲がりくねりながら進んでいく。流路は変わり、移り、枝分かれし、その行く先を予測することは真の意味では決してかなわない。今回もまた、この流れを泳ぐアノマリーを発見するたびにそうであるように、この事実は我らにとって最も確かな不変の真理であり続けている。\nSCP-9415は我らの川が見せる興味深い一側面だ。寸分違わず、まさに絶妙な具合に生じた完璧な変化によって、この生き物らは原初たるものに触れられるようになり、間隙を擦り抜けられるに至った。時間そのものが身を曲げ、彼らが自らの死を泳ぎ越えることを許したのだ。\nそれは…",
+        "summary_basis_type": "description",
+        "tags": [
+          "120の記録書庫より",
+          "en",
+          "safe",
+          "scp",
+          "デルタ-t",
+          "動物",
+          "時間",
+          "生命",
+          "瞬間移動",
+          "種族",
+          "crom:series-10"
+        ],
+        "rating": 3,
+        "vote_count": 3,
+        "revision_count": 1,
+        "comment_count": 1,
+        "content_hash": "sha256:051b0f77cb236f106c8ee80491f47d5f585462122c18afc08da658e17f53e7cd",
+        "has_text_content": true,
+        "text_content_length": 3718
+      }
+    },
+    "1470392198": {
+      "wikidot_id": "1470392198",
+      "page_name": "scp-4464-jp",
+      "first_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "baseline": false,
+      "article": {
+        "wikidot_id": "1470392198",
+        "page_name": "scp-4464-jp",
+        "url": "https://scp-jp.wikidot.com/scp-4464-jp",
+        "edition": "jp_original",
+        "classification_confidence": "confirmed",
+        "classification_reasons": [
+          "jp_tag"
+        ],
+        "source_branch": "JP",
+        "source_branch_basis": "jp_tag",
+        "genre": "SCP報告書",
+        "article_title": "SCP-4464-JP",
+        "subtitle": "あなたの耳の中にいるキモい虫 〜ミミズの巻〜",
+        "authors": [
+          "KcammmLi"
+        ],
+        "original_title": null,
+        "original_url": null,
+        "original_authors": [],
+        "original_year": null,
+        "translation_year": null,
+        "translation_responsible": [],
+        "translators": [],
+        "created_at_utc": "2026-12-24T17:34:09.000Z",
+        "created_at_jst": "2026-12-25T02:34:09+09:00",
+        "created_by": "KcammmLi",
+        "content_warnings": [],
+        "summary_basis": "説明: SCP-4464-JPはヒト(Homo sapiens)の体内に侵入し異常改変するミミズ(Oligochaeta)です。ほか、ヒトと遺伝子情報が一致する異常を有します。████県山間部におけるキャンプ愛好家や農業従事者への改変が多くみられており、当該人物たちの睡眠中に耳孔を通じて体内に侵入するようです。\n大抵の場合、ミミズが持っている冷たい感触などから人物は驚いて覚醒しSCP-4464-JPを排除します。そのまま気が付かずにSCP-4464-JPが体内に侵入した場合、人物は実体の宿主となります。接触者の多くは被侵入時に「ミミズを土から掘り返す」夢を見たと報告しています。\nSCP-XXXX-JPに侵入されて以降、改変段階に応じて眠気を感じたり、一定の夢見をみたりするようになります。\n異常改変プロセスについてですが、SCP-4464-JPは宿主の睡眠中に体組織を食べ排出します。宿主は痛みなどを一切感じませんが、SCP-4464-JPの排泄物が蓄積されていくにつれて眠気が深まって行きます。排泄物は肉で構成された高粘度のペースト状の物体で、構造的には脳組織に類似していると言えます。この排泄物は元々存在した臓器や神経などの役割を担うことが出来ます。\nほか、宿主は流血相当の外傷を負えば傷口が早急に塞がったりと体組織がペーストになったことによる恩恵を受けることが出来ます。これらの物理的耐性では防げないような大きな外傷や疾病など非特異な死因により宿主が死亡した時、SCP-4464-JPは耳孔を伝って脱出します。脱出後のSCP-4464-JPですがその詳細な行方の特定には成功しておらず、野生での食性や野生ミミズとの生殖行為については分かっていません。\n排泄物は脳組織に酷似していますが、SCP-XXXX-JPは宿主のもともと持っている脳を改変する事はありません。あくまで排泄物は脳組織に類似するのみであり実際に機能が確認されていないことや、上述した物理的保護などから類推するに、宿主を不注意に加害しないように努めているのかもしれません。\n排泄物で置換された臓器は植物を消化することには長けているものの、肉類を消化することにかけては非常に劣っています。これによる体力の低下などを感覚的に理解した宿主は菜食を心掛けるようになります。ただし先述した眠気に係る特徴とは別物です。眠気への対応として宿主は睡眠時間を延ばしたり、カフェイン剤を服用したりするようになりますが特に効果は現れません。体組織の25％(これは部位に係わらない)ほどを目安に、改変された宿主は日中、半ば気絶するように眠ることが増えていきます。改変割合が増えるにつれその頻度も増えていきます。睡眠時間が増加するとSCP-4464-JPの改変活動時間も増加し、さらに睡眠時間の増加が連鎖していきます。\n以下に脳波測定機によって判明している宿主による一定の夢見を示します。\n\n改変進行度\n当該夢見確率\n夢見内容\n\n侵入\n100%?\n現実世界と同じ地点にて、SCP-XXXX-JPを土から掘り返す。以降の夢見も基本的にはこれと同じ地点である。以降地点は単に「侵入地点」と呼称する。\n\n5%\n40%\n侵入地点が舞台である事は共通するが、通常の夢見同様に現実生活に即した乱雑な内容を見る。宿主は同地点での夢見が多い事を自覚する。\n\n10%\n50%\n夢見の内容にも一貫性が表れ出し、SCP-XXXX-JP、もしくは宿主の恋人(、または深い友人)が必ず夢見に登場する。夢の中での役割は固定されていない。\n\n20%\n55%\n夢から宿主以外のヒトが完全に排除される。これ以降夢界に存在する生物は宿主・SCP-XXXX-JP・草木のみになるが、宿主はそれ以外のものへ意欲的な探索を行わなくなる。\n\n25%\n強制的な入眠が発生し始める。先述のように、SCP-XXXX-JPは宿主の睡眠中に改変を進めるため以降改変速度が増していく。\n\n25%\n60%\n宿主はほぼあらゆる欲求を喪失している。宿主がキャンプ愛好家であった場合は趣味への興味が失われ放心するが、農業従事者の場合は平時での現実世界同様に農作業を行う。\n\n35%\n75~78%\n多少の空腹感を感じ始める。農作業の内容が砕土・肥料散布・除草などの作土に関するものに限定され出す。作業にはいかなる機…",
+        "summary_basis_type": "description",
+        "tags": [
+          "jp",
+          "keter",
+          "scp",
+          "xmas2026",
+          "ワーム",
+          "削除通知",
+          "寄生",
+          "橙",
+          "生命",
+          "_イベント1",
+          "_イベント2",
+          "_イベント3"
+        ],
+        "rating": -8,
+        "vote_count": 8,
+        "revision_count": 2,
+        "comment_count": 2,
+        "content_hash": "sha256:94fc29ccd5597cec00e8d3751a80ae84db9bcd1784a1cc177eb4645d92203983",
+        "has_text_content": true,
+        "text_content_length": 3257
+      }
+    },
+    "1470392087": {
+      "wikidot_id": "1470392087",
+      "page_name": "scp-3078-jp",
+      "first_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "baseline": false,
+      "article": {
+        "wikidot_id": "1470392087",
+        "page_name": "scp-3078-jp",
+        "url": "https://scp-jp.wikidot.com/scp-3078-jp",
+        "edition": "jp_original",
+        "classification_confidence": "confirmed",
+        "classification_reasons": [
+          "jp_tag"
+        ],
+        "source_branch": "JP",
+        "source_branch_basis": "jp_tag",
+        "genre": "SCP報告書",
+        "article_title": "SCP-3078-JP",
+        "subtitle": "戦術求解部門と人型マインスイーパー",
+        "authors": [
+          "daimu"
+        ],
+        "original_title": null,
+        "original_url": null,
+        "original_authors": [],
+        "original_year": null,
+        "translation_year": null,
+        "translation_responsible": [],
+        "translators": [],
+        "created_at_utc": "2026-12-24T16:17:07.000Z",
+        "created_at_jst": "2026-12-25T01:17:07+09:00",
+        "created_by": "daimu",
+        "content_warnings": [],
+        "summary_basis": "説明: SCP-3078-JPは、財団所属の爆発物処理班の職員を対象として発生する夢見現象です。夢見現象は住宅街の一軒で対爆スーツを着た状態で発生者が目覚める場面から始まります。その後夢見現象の終了まで、対象者は寝食や休憩等を必要としません。住宅街は資料1のような1マスあたり20m四方の、242マスから構成されたドット絵上に存在します。各マスには同一構造の日本家屋が配置されています。\n各家屋の構造は、過去の証言から以下のようであると考えられています。\n・玄関前と玄関と家屋を挟んで反対側に位置する勝手口を除く敷地を囲う木製の塀\n・約10m²の正方形の家屋と、家屋を囲む庭\n・玄関から見て斜め左奥に位置する井戸\n・発生者が目覚める布団の敷かれた六畳の畳張りの寝室\nなお寝室を除いた家屋内の詳細な構造は、後述する爆発物の処理が優先されることから確認されていません。\n住宅街には対象者以外の人間は存在せず、その痕跡も確認されていません。また複数人のインタビュー記録より、住宅街の外部には全方向において白い空間が際限なく広がっていると考えられています。\n住宅街の全ての家屋の玄関には１つずついわゆるプラスチック爆弾とされる爆発物が設置されており、同時に作業に必要な道具も用意されています。全ての爆発物は90時間の制限時間が設定されており、この制限時間の終了と共に現実で対象が起床します。\n夢見現象中で制限時間内に爆発物の処理が出来なかった場合、または処理に失敗した場合、夢見現象内での被害はありませんが、夢見現象終了後にドット絵を人体に見立てた際の位置に対応して、繰り返し発生しやすい怪我が対象者に確認されるようになります。爆発物処理には平均して１時間を要することが確認されており、このために全ての爆発物を処理することは不可能と考えられています。爆発物処理班の人員の多くが疾病を抱えることが予見されることから、その対策が進められています。",
+        "summary_basis_type": "description",
+        "tags": [
+          "jp",
+          "keter",
+          "scp",
+          "ゲーム",
+          "削除通知",
+          "戦術求解部門",
+          "睡眠"
+        ],
+        "rating": -5,
+        "vote_count": 9,
+        "revision_count": 2,
+        "comment_count": 2,
+        "content_hash": "sha256:27e78a1f1b320cb14ed026f5fbac7afe401fb4516f5ea7db4eadb704e14bd960",
+        "has_text_content": true,
+        "text_content_length": 5294
+      }
+    },
+    "1470391604": {
+      "wikidot_id": "1470391604",
+      "page_name": "according-to-the-skeptic-ghost-girl",
+      "first_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "baseline": false,
+      "article": {
+        "wikidot_id": "1470391604",
+        "page_name": "according-to-the-skeptic-ghost-girl",
+        "url": "https://scp-jp.wikidot.com/according-to-the-skeptic-ghost-girl",
+        "edition": "jp_original",
+        "classification_confidence": "confirmed",
+        "classification_reasons": [
+          "jp_tag"
+        ],
+        "source_branch": "JP",
+        "source_branch_basis": "jp_tag",
+        "genre": "Tale",
+        "article_title": "スケプティックゴーストガール曰く。",
+        "subtitle": null,
+        "authors": [
+          "Miya_0503"
+        ],
+        "original_title": null,
+        "original_url": null,
+        "original_authors": [],
+        "original_year": null,
+        "translation_year": null,
+        "translation_responsible": [],
+        "translators": [],
+        "created_at_utc": "2026-12-24T13:48:18.000Z",
+        "created_at_jst": "2026-12-24T22:48:18+09:00",
+        "created_by": "Miya_0503",
+        "content_warnings": [],
+        "summary_basis": "私は今、見ず知らずのガキを抱えて化け物から逃げている。\n\nどうしてこうなったのか、未だに理解が追いつかない。少なくとも、こんな予定ではなかった。このガキのせいで全てが狂っている。\n今回の仕事はただの調査だった。あの化け物を殺せるかどうかを見極めるための調査。奴は決まって23時以降に出現して、その巡回ルートは決まっている。ただ痕跡さえ見つけられれば、その姿を一瞬でも写真に収めれば今日は一旦終わりのはずだった、それなのに現地に着いてみれば待ち構えていたかのように公園で鉢合った。\n私はすぐに逃げた。公認超常フリーランスでもない、ましてやフリーの私が今わざわざ命を張る理由なんてない。前金だけでも多少のツナギにはなる。自分さえ無事ならそれでいい。自己中であれ。そう自分に言い聞かせ、化け物に背を向けたところで、面前に、全力疾走を余儀なくされることになる元凶のガキが現れた。\nガキは奇妙な銃を構えていた。霊的実体に効力のある武器なのだろうが、そもそもあの化け物を霊的実体と呼んでいいのかも分からない。ガキは躊躇なく引き金を引いた。銃声が響き、化け物がこちらを向いた。弾は効いていない。そんなことは分かっていた。私まで見つかってしまった。これも、派手に銃をぶっ放した時点で分かっていたことだ。\nそのままガキを抱き上げて走った。私の深緑のコートが揺らぎ、履き慣れたブーツが地面を蹴る。左右で仕込まれた性質が違う特注品だが、今はそんなものを活かしている余裕はない。活かす相手もいない。逃走には適していない。\n何をやっているんだ、私は。置いていけばよかったじゃないか。いや、そんなことができる状況でもなかったのだろう。とにかく今は逃げるしかない。ガキよりも、ガキが抱えていた荷物の方が重いのが腹立たしい。腕が軋む。足がもつれそうになる。それでも止まれば終わりなのが分かる。小さい頃から、妙に物分かりがいい自分が嫌いだった。\n「何するんですかッ！」\n腕の中でガキが叫ぶ。こっちのセリフだ。\n「アイツがなんなのか分かってるのか！」\n「なんですかアレ！？」\n顔を覗かせて化け物を見ている。お前はさっきアレに銃を向けただろうが。何も分からず撃ったのか。こっちはそんなことを問い詰めている暇もないのに、ガキはなおも状況を理解しようとしているらしかった。物分かりが悪い奴も嫌いだ。\n「あさなしさまに決まってんだろ！」\n「なに！？」\nうるせえ。やはりガキを捨ててしまおうかと考えたが、そんな余裕すらなかった。今さら置いていったところで、私だけが追われる羽目になったら笑えない。しかしこいつ、銃を向けた相手が何なのか分かっていなかったのか。\n駐車場に出たところで、足が止まった。まずい。この先に道はない。振り返ると、化け物──あさなしさま──がすぐそこまで迫っていた。息を切らす私と、腕の中で固まるガキ。化け物がこちらを見ている。逃げ道を探す間にも距離は縮まり、どうやって死ぬのかも分からないまま、ただその瞬間が近づいてくる。\n\nああ、くそ。こいつのせいで全部終わりだ。\n\n化け物の旋律じみた咆哮が響き渡り、私は意識を失った。\n\n朝。朝──？\n\n目を開けると、見慣れない天井があった。右腕が痛む。節くれだった梁の隙間から朝の光が差し込んでいる。どうやらどこかの荒屋らしい。壁も床もひどく傷んでいるが、少なくとも人の気配はない。身体には毛布まで掛けられていた。\n右を向くと、あのガキがいた。私の右腕を枕にして、すやすやと眠っている。無防備にもほどがある。この際、私も人のことは言えないのだが、それにしても警戒心というものがないのか。右腕が痛むのはこいつのせいだろう。\n「おい」\n返事はない。寝息だけが聞こえる。\n私は腕を引き抜いて、勢いよく起き上がった。改めて周囲を見渡す。やはり荒屋だ。緑色のロングコートは床に乱雑に広がり、下に着ていたタンクトップと短いジーンズも昨夜のままだった。まあ着替える暇もないし別にそれはいい。私の荷物も、ガキの大荷物も、部屋の隅にまとめて置かれている。荷物の隙間から、見慣れた刀の柄が覗いていた。ひとまず、持ち物は無事らしい。刀さえあれば最悪他がなくなっててもいいが。\nご丁寧に枕まで用意されていた。昨夜のことを思い返す。あさなしさまの仕業か。だとしたら、全力で逃げたのが馬鹿みたいじゃないか。\n「あ…",
+        "summary_basis_type": "opening",
+        "tags": [
+          "jp",
+          "tale",
+          "深夜クラブ"
+        ],
+        "rating": 2,
+        "vote_count": 8,
+        "revision_count": 2,
+        "comment_count": 1,
+        "content_hash": "sha256:bf83f65f5aaf9cb82f06095f81e6e6bf1d560561237d849fb4bcda613090d343",
+        "has_text_content": true,
+        "text_content_length": 22983
+      }
+    },
+    "1470391548": {
+      "wikidot_id": "1470391548",
+      "page_name": "a-died-round-glasses-s-christmas-eve",
+      "first_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "baseline": false,
+      "article": {
+        "wikidot_id": "1470391548",
+        "page_name": "a-died-round-glasses-s-christmas-eve",
+        "url": "https://scp-jp.wikidot.com/a-died-round-glasses-s-christmas-eve",
+        "edition": "jp_original",
+        "classification_confidence": "confirmed",
+        "classification_reasons": [
+          "jp_tag"
+        ],
+        "source_branch": "JP",
+        "source_branch_basis": "jp_tag",
+        "genre": "Tale",
+        "article_title": "死んだ丸メガネの調査報告書",
+        "subtitle": null,
+        "authors": [
+          "Bookmarker"
+        ],
+        "original_title": null,
+        "original_url": null,
+        "original_authors": [],
+        "original_year": null,
+        "translation_year": null,
+        "translation_responsible": [],
+        "translators": [],
+        "created_at_utc": "2026-12-24T13:40:59.000Z",
+        "created_at_jst": "2026-12-24T22:40:59+09:00",
+        "created_by": "Bookmarker",
+        "content_warnings": [],
+        "summary_basis": "「はいもしもし、詩織です」\n\n曇り気味な空から銀の満月が見下ろすクリスマスイブの夜、21:30。若い者であれば恋人と過ごす時間として名高いそんな時刻に、詩織研究員は実家……と呼ぶには馴染みの薄い、フロント企業\"詩織カラーフォト\"の居住区画屋上の物干し台に立ってスマホ型の通信端末を顔に当てていた。\n端末から、落ち着いた低い男性の声で話が切り出される。\n\n『未詳資料/目録編纂部門の月野です。今年の4月から5月にかけてのSCP-108-JPの初期研究に参加されていた、詩織 雲ゆき研究員で間違いありませんね？』\n「ええ、はい」\n『この時間は業務なしとなっているのが確認できましたので、お電話させていただきました。突然のお話になりますが、これからお時間はありますか？』\n\n財団用端末に仰々しく部門名を表示してかかってきた電話にしては、随分とのんびりした空気で会話は始まった。\n\n「まあ、ないじゃないですが。お仕事ですよね？それなら家族も別に、何も言わないと思いますし」\n『おや、ご家族とでしたか。急ぎではありませんので、後日の折り返しでも構いませんが』\n「……いや別に。今でいいですよ」\n\n三十路の後半にもなって平気な顔で一人でクリスマスイブに両親との予定を入れたことについて例年通りお小言をもらっていた詩織は、内心舌を出しながら返事をする。\n\n「急ぎでもないのにこんな日に調査だなんて、そちらも大変ですね」\n\nちょっと意地の悪い質問をすると、電話口の男—月野は一瞬沈黙して、そして少し気落ちしながら返事をした。\n\n『……おっと、今日はクリスマスイブでしたか。うちは催し物から縁が薄くて。参ったな、ケーキを作ろうと思ってたのに』\n「いえ、分かります。サイトでのパーティも最近はなくなりつつありますし、季節感は無くなりますよね」\n『本当にお時間は大丈夫でしょうか？』\n「はい、全然暇ですよ。あとまだ酒も開けてませんでした、運が良かったですね」\n『それは助かります』\n\n改めての確認を経て、月野は本題を切り出す。\n\n『それでは、今回の要件について簡単に説明させていただきますね。現在未詳資料/目録編纂部門では、今年の10月に失踪した瓜生うりゅう博士と彼の所持していた情報に関する調査が行われております』\n「瓜生……ああ、あのメガネの。あの方居なくなったんですね。ご愁傷様です……とは、言いませんよねこの場合？」\n『そうですね、私は特に面識もありませんでしたし』\n「むしろ私が言われる側ですか、もしかして」\n『……そうですね？』\n\n何がおかしいのか、くつくつと笑っている詩織。しばらく返事を待っていたが一向に何か言う気配を見せないので、月野は少し興味を引かれて問いかけた。\n\n『失礼、何か面白いことを言いましたか？』\n\n詩織は一瞬きょとんとして、それから明るく言った。\n\n「だって、変じゃないですか。居なくなったのはあの人なのに、私がお悔やみを言われることも、間違えてそれをあなたに言っちゃうことも」\n『は、はい？』\n「……考え直すと不謹慎ですね。すみません、忘れていいですよ」\n\n改めて口にすると違和感が増したのか、詩織は気まずそうに口をつぐんだ。\n彼女の人事ファイルを見て、多趣味さに共感できそうだと思ったのはもしかすると正解かもしれない。そう思うほどに、彼女は動揺や悲しみの色を見せなかった。月野は内心で今の話題をこっそりと“真似すべきでないブラックジョーク”に分類しながら話を戻す。\n\n『……それで、失踪の直前に仕事で同席していた貴女にお話がいったわけですね。とはいえ、まあ大して優先度の高いお話ではありませんので。軽く思い出話をする、程度で構いません』\n\nその死にブラックジョークを飛ばして笑う軽い態度に反して、彼女は失踪直前の瓜生博士と深い交流を持っていたということが推定されている。複数の職員から、恋愛関係を疑われるほどに。\n彼女が調査対象に選ばれたのはそれだけが理由ではないが、それが主な理由だった。\n\n「思い出話、ですか」\n『はい。何を好んでいたか、ですとか、どんな話をしたか、ですとか。些細な情報でも構いません。何が参考になるかわかりませんので、ぜひ詩織さんの思うようにお話しいただければ』\n「なるほど……」\n\nほんの少しの、思案に伴う沈黙。寒空の下で、長い三つ編みからほつれた髪が風を浴び…",
+        "summary_basis_type": "opening",
+        "tags": [
+          "jp",
+          "tale",
+          "xmas2026",
+          "マクロカオシズム",
+          "_イベント3"
+        ],
+        "rating": 11,
+        "vote_count": 15,
+        "revision_count": 2,
+        "comment_count": 2,
+        "content_hash": "sha256:476e7357ca58efb76a4689b97c998b1fd311e6b0cab3aa5eb6596869ae4af471",
+        "has_text_content": true,
+        "text_content_length": 8995
+      }
+    },
+    "1470391388": {
+      "wikidot_id": "1470391388",
+      "page_name": "scp-2237-jp",
+      "first_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "baseline": false,
+      "article": {
+        "wikidot_id": "1470391388",
+        "page_name": "scp-2237-jp",
+        "url": "https://scp-jp.wikidot.com/scp-2237-jp",
+        "edition": "jp_original",
+        "classification_confidence": "confirmed",
+        "classification_reasons": [
+          "jp_tag"
+        ],
+        "source_branch": "JP",
+        "source_branch_basis": "jp_tag",
+        "genre": "SCP報告書",
+        "article_title": "SCP-2237-JP",
+        "subtitle": "永続の、エンドロール",
+        "authors": [
+          "emperor penguin"
+        ],
+        "original_title": null,
+        "original_url": null,
+        "original_authors": [],
+        "original_year": null,
+        "translation_year": null,
+        "translation_responsible": [],
+        "translators": [],
+        "created_at_utc": "2026-12-24T12:19:33.000Z",
+        "created_at_jst": "2026-12-24T21:19:33+09:00",
+        "created_by": "emperor penguin",
+        "content_warnings": [],
+        "summary_basis": "説明: SCP-2237-JPは、過去の未定義の時点において発生した、UN-クラス:\"未定義\"世界終焉シナリオです。\nUN-クラス:\"未定義\"世界終焉シナリオは、発生日時、原因、発生源、規模、観測者、その他全ての情報が定義されていません。しかし、基底現実は現在未来の状態を「終焉後の世界」であると認識しています。この性質により、異常存在、非異常存在、その他要因を原因とするK-クラスシナリオの発生は今後観測されず、存在しません。\n同様に人類文明の発展における最終段階への到達とそれを導く全ての事象は成立しません。世界終焉シナリオへと発展する恐れのある全ての事象は、世界の終焉を迎えない程度にまで自然的に縮小します。これらの事実から、人類及び人類文明はSCP-2237-JPの影響下において永久に存続するとされています。但し、SCP-2237-JPに関する情報が何らかの手段により再定義された場合、SCP-2237-JPは破綻し、他K-クラスシナリオの発生を誘発させる可能性がある為、再定義の防止は財団の最優先事項に指定されています。\nSCP-2237-JPの理論及びその実行計画は、財団正常部門より提言されました。その理論によると、基底現実は未来におけるある一点の世界の終焉に対して必ず収束する様に時間進行を行います。つまり、人類及び人類文明は、終焉地点を基準点0とした時間軸上の負の位置に配置されており、世界の終焉は回避不能の事象であると言えます。それを裏付ける根拠として、財団解析部門による観測において、[データ無し]年以降のK-クラスシナリオの顕著な発生傾向の増加を示しました。これにより、偶発的な事故の結果として考えられてきたK-クラスシナリオは、それらの収束先に対して引き寄せられる形で発生しており、財団が今後膨大な数のK-クラスシナリオを回避したとしても、それらが意味を成さない可能性が非常に高いとされています。\n財団は世界の終焉を防ぐ為、現在の基底現実に対して干渉を行い、現在の人類及び人類文明を時間軸上の正の位置に配置させる計画を作成しました。この計画により、終焉は過去の未定義の時点において発生する事を意味し、時間逆行の手段を持たない基底現実は、終焉に対して収束する方法を失うと考えられています。\nしかし、SCP-2237-JPを実行した後の現実の物理法則等が、既存の基底現実と同等である確証がない為、その実行には最大限の注意がされるべきです。",
+        "summary_basis_type": "description",
+        "tags": [
+          "apollyon",
+          "jp",
+          "k-クラスシナリオ",
+          "scp",
+          "thaumiel",
+          "未収容",
+          "概念",
+          "財団製"
+        ],
+        "rating": 13,
+        "vote_count": 19,
+        "revision_count": 2,
+        "comment_count": 1,
+        "content_hash": "sha256:15ba584b032ecbbbd62459527370157bfdb7fca703084bceabc078acd1c1549c",
+        "has_text_content": true,
+        "text_content_length": 3462
+      }
+    },
+    "1470391324": {
+      "wikidot_id": "1470391324",
+      "page_name": "scp-4081-jp",
+      "first_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "last_seen_at_utc": "2026-12-25T01:16:19.592377+00:00",
+      "baseline": false,
+      "article": {
+        "wikidot_id": "1470391324",
+        "page_name": "scp-4081-jp",
+        "url": "https://scp-jp.wikidot.com/scp-4081-jp",
+        "edition": "jp_original",
+        "classification_confidence": "confirmed",
+        "classification_reasons": [
+          "jp_tag"
+        ],
+        "source_branch": "JP",
+        "source_branch_basis": "jp_tag",
+        "genre": "SCP報告書",
+        "article_title": "SCP-4081-JP",
+        "subtitle": "ばいんばいん",
+        "authors": [
+          "wavekey"
+        ],
+        "original_title": null,
+        "original_url": null,
+        "original_authors": [],
+        "original_year": null,
+        "translation_year": null,
+        "translation_responsible": [],
+        "translators": [],
+        "created_at_utc": "2026-12-24T12:00:04.000Z",
+        "created_at_jst": "2026-12-24T21:00:04+09:00",
+        "created_by": "wavekey",
+        "content_warnings": [],
+        "summary_basis": "説明: SCP-4081-JPは、未知の成分で構成された、淡桃色のペースト状物体です。SCP-4081-JPはアクリル瓶に入れられた状態で流通しています。当該オブジェクトは、訪問販売にて「超常技術によって作られた、豊胸効果があるクリーム」として販売されていましたが、製造・販売元を特定するには至っていません。\nヒト女性がSCP-4081-JPを乳房に塗布した場合、異常性が発現します。SCP-4081-JPを塗布した5分後に、当該ヒトの体表からDカップ相当の乳房が出現します。乳房は皮膚表面からのみ出現しますが、その発生位置はランダムであるようです。新たに出現する乳房は全て脂肪で構成されていることが判明していますが、この脂肪は外部エントロピー的に生じていると推定されています。\n出現した乳房の合計個数は、5分ごとに倍増します。健常なヒト女性は2個の乳房を有しているため、5分後には4個、10分後には8個、15分後には16個、というように乳房が出現することとなります。より正確に表せば、経過時間をn分としたとき、乳房の個数は$2 ^ {[n/5]} \\times 2$個になります([x]は、「xを超えない最大の整数」を意味します)。\n塗布後35分が経過した(乳房が合計256個となった)場合、顔に出現した大量の乳房によって対象者の口や鼻が塞がれ、呼吸が困難となる可能性が大きくなります。40分が経過した(合計512個となった)場合には、顔面が完全に乳房で埋もれるため、通常の場合呼吸することは不可能となります。\n財団は、SCP-4081-JPを無力化し、増加した乳房を除去する薬剤(SCP-4081-JP-A)を特定しています。財団緊急通報などにSCP-4081-JPの塗布が疑われる通報がなされた場合、付近の対応可能な施設から専門職員が派遣され、SCP-4081-JP-Aを用いた応急処置が実施されます。\nSCP-4081-JPを使用した人物に対し、塗布後40分以内に処置が行われなかった場合、死亡の危険性が強くなります。担当職員は、速やかな搬送を達成すべく各種業務を遂行してください。",
+        "summary_basis_type": "description",
+        "tags": [
+          "1998",
+          "jp",
+          "safe",
+          "scp",
+          "削除通知",
+          "医療",
+          "外部エントロピー",
+          "性的",
+          "生物学"
+        ],
+        "rating": -10,
+        "vote_count": 12,
+        "revision_count": 4,
+        "comment_count": 2,
+        "content_hash": "sha256:5a6e49d0240e045d4d6ec105ae3fc9304cb462f78a6780ab0ffb4a259f823ffc",
+        "has_text_content": true,
+        "text_content_length": 1683
       }
     }
   }
