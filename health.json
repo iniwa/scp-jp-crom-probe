@@ -2,17 +2,17 @@
   "schema_version": 1,
   "status": "degraded",
   "hotfix_version": "5.1.2",
-  "generated_at_utc": "2026-12-26T01:06:29.057777+00:00",
-  "generated_at_jst": "2026-12-26T10:06:29.057777+09:00",
-  "generated_date_jst": "2026-12-26",
-  "run_id": "51875106205",
+  "generated_at_utc": "2026-12-27T00:39:42.148461+00:00",
+  "generated_at_jst": "2026-12-27T09:39:42.148461+09:00",
+  "generated_date_jst": "2026-12-27",
+  "run_id": "52032769614",
   "repository": "iniwa/scp-jp-crom-probe",
   "mode": "incremental",
   "state_source": "previous_state",
   "query": {
     "endpoint": "https://apiv2.crom.avn.sh/graphql",
-    "since_utc": "2026-11-26T01:06:29.057777+00:00",
-    "since_jst": "2026-11-26T10:06:29.057777+09:00",
+    "since_utc": "2026-11-27T00:39:42.148461+00:00",
+    "since_jst": "2026-11-27T09:39:42.148461+09:00",
     "window_days": 30,
     "notification_retention_hours": 168,
     "snapshot_retention_days": 37,
@@ -20,30 +20,30 @@
   },
   "counts": {
     "raw_recent_pages": 301,
-    "content_candidates": 147,
-    "details_confirmed": 138,
-    "details_fetched": 23,
-    "details_reused": 124,
+    "content_candidates": 150,
+    "details_confirmed": 141,
+    "details_fetched": 20,
+    "details_reused": 130,
     "detail_fetch_failures": 0,
     "classification_pending": 0,
     "text_pending": 9,
     "jp_originals": 45,
-    "translations": 93,
-    "new_this_run": 11,
-    "new_jp_originals": 7,
-    "new_translations": 4,
-    "notification_candidates": 48,
+    "translations": 96,
+    "new_this_run": 8,
+    "new_jp_originals": 2,
+    "new_translations": 6,
+    "notification_candidates": 51,
     "pending": 9,
     "rejected": {
-      "not_monitored_content": 149,
-      "excluded_tag": 5
+      "not_monitored_content": 147,
+      "excluded_tag": 4
     }
   },
   "rate_limit": {
     "first": 299800,
-    "last": 299039,
-    "minimum": 299039,
-    "request_count": 27
+    "last": 299060,
+    "minimum": 299060,
+    "request_count": 24
   },
   "pending_pages": [
     {
