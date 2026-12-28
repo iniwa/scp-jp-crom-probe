@@ -2,48 +2,48 @@
   "schema_version": 1,
   "status": "degraded",
   "hotfix_version": "5.1.2",
-  "generated_at_utc": "2026-12-27T00:39:42.148461+00:00",
-  "generated_at_jst": "2026-12-27T09:39:42.148461+09:00",
-  "generated_date_jst": "2026-12-27",
-  "run_id": "52032769614",
+  "generated_at_utc": "2026-12-28T00:59:54.186368+00:00",
+  "generated_at_jst": "2026-12-28T09:59:54.186368+09:00",
+  "generated_date_jst": "2026-12-28",
+  "run_id": "52198886069",
   "repository": "iniwa/scp-jp-crom-probe",
   "mode": "incremental",
   "state_source": "previous_state",
   "query": {
     "endpoint": "https://apiv2.crom.avn.sh/graphql",
-    "since_utc": "2026-11-27T00:39:42.148461+00:00",
-    "since_jst": "2026-11-27T09:39:42.148461+09:00",
+    "since_utc": "2026-11-28T00:59:54.186368+00:00",
+    "since_jst": "2026-11-28T09:59:54.186368+09:00",
     "window_days": 30,
     "notification_retention_hours": 168,
     "snapshot_retention_days": 37,
     "truncated": false
   },
   "counts": {
-    "raw_recent_pages": 301,
-    "content_candidates": 150,
-    "details_confirmed": 141,
+    "raw_recent_pages": 293,
+    "content_candidates": 139,
+    "details_confirmed": 134,
     "details_fetched": 20,
-    "details_reused": 130,
+    "details_reused": 119,
     "detail_fetch_failures": 0,
     "classification_pending": 0,
-    "text_pending": 9,
-    "jp_originals": 45,
-    "translations": 96,
-    "new_this_run": 8,
-    "new_jp_originals": 2,
-    "new_translations": 6,
-    "notification_candidates": 51,
-    "pending": 9,
+    "text_pending": 5,
+    "jp_originals": 42,
+    "translations": 92,
+    "new_this_run": 10,
+    "new_jp_originals": 3,
+    "new_translations": 7,
+    "notification_candidates": 57,
+    "pending": 5,
     "rejected": {
-      "not_monitored_content": 147,
+      "not_monitored_content": 150,
       "excluded_tag": 4
     }
   },
   "rate_limit": {
     "first": 299800,
-    "last": 299060,
-    "minimum": 299060,
-    "request_count": 24
+    "last": 299260,
+    "minimum": 299260,
+    "request_count": 23
   },
   "pending_pages": [
     {
@@ -70,29 +70,9 @@
       "page_name": "art:enoch",
       "url": "https://scp-jp.wikidot.com/art:enoch",
       "reason": "text_content_not_ready"
-    },
-    {
-      "page_name": "art:scp001-sadwazlocker",
-      "url": "https://scp-jp.wikidot.com/art:scp001-sadwazlocker",
-      "reason": "text_content_not_ready"
-    },
-    {
-      "page_name": "art:scp-5001-a-recontainment",
-      "url": "https://scp-jp.wikidot.com/art:scp-5001-a-recontainment",
-      "reason": "text_content_not_ready"
-    },
-    {
-      "page_name": "art:scp-049-playing-card-art",
-      "url": "https://scp-jp.wikidot.com/art:scp-049-playing-card-art",
-      "reason": "text_content_not_ready"
-    },
-    {
-      "page_name": "art:still-frame",
-      "url": "https://scp-jp.wikidot.com/art:still-frame",
-      "reason": "text_content_not_ready"
     }
   ],
   "warnings": [
-    "9 page(s) are pending and were not marked as seen; they will be retried."
+    "5 page(s) are pending and were not marked as seen; they will be retried."
   ]
 }
