@@ -2,48 +2,48 @@
   "schema_version": 1,
   "status": "degraded",
   "hotfix_version": "5.1.2",
-  "generated_at_utc": "2026-12-28T00:59:54.186368+00:00",
-  "generated_at_jst": "2026-12-28T09:59:54.186368+09:00",
-  "generated_date_jst": "2026-12-28",
-  "run_id": "52198886069",
+  "generated_at_utc": "2026-12-29T03:40:31.835509+00:00",
+  "generated_at_jst": "2026-12-29T12:40:31.835509+09:00",
+  "generated_date_jst": "2026-12-29",
+  "run_id": "52442754169",
   "repository": "iniwa/scp-jp-crom-probe",
   "mode": "incremental",
   "state_source": "previous_state",
   "query": {
     "endpoint": "https://apiv2.crom.avn.sh/graphql",
-    "since_utc": "2026-11-28T00:59:54.186368+00:00",
-    "since_jst": "2026-11-28T09:59:54.186368+09:00",
+    "since_utc": "2026-11-29T03:40:31.835509+00:00",
+    "since_jst": "2026-11-29T12:40:31.835509+09:00",
     "window_days": 30,
     "notification_retention_hours": 168,
     "snapshot_retention_days": 37,
     "truncated": false
   },
   "counts": {
-    "raw_recent_pages": 293,
-    "content_candidates": 139,
-    "details_confirmed": 134,
-    "details_fetched": 20,
-    "details_reused": 119,
+    "raw_recent_pages": 292,
+    "content_candidates": 132,
+    "details_confirmed": 128,
+    "details_fetched": 17,
+    "details_reused": 115,
     "detail_fetch_failures": 0,
     "classification_pending": 0,
-    "text_pending": 5,
+    "text_pending": 4,
     "jp_originals": 42,
-    "translations": 92,
-    "new_this_run": 10,
-    "new_jp_originals": 3,
-    "new_translations": 7,
-    "notification_candidates": 57,
-    "pending": 5,
+    "translations": 86,
+    "new_this_run": 9,
+    "new_jp_originals": 4,
+    "new_translations": 5,
+    "notification_candidates": 61,
+    "pending": 4,
     "rejected": {
-      "not_monitored_content": 150,
-      "excluded_tag": 4
+      "not_monitored_content": 155,
+      "excluded_tag": 5
     }
   },
   "rate_limit": {
     "first": 299800,
-    "last": 299260,
-    "minimum": 299260,
-    "request_count": 23
+    "last": 299281,
+    "minimum": 299281,
+    "request_count": 20
   },
   "pending_pages": [
     {
@@ -65,14 +65,9 @@
       "page_name": "art:pinks-eyes",
       "url": "https://scp-jp.wikidot.com/art:pinks-eyes",
       "reason": "text_content_not_ready"
-    },
-    {
-      "page_name": "art:enoch",
-      "url": "https://scp-jp.wikidot.com/art:enoch",
-      "reason": "text_content_not_ready"
     }
   ],
   "warnings": [
-    "5 page(s) are pending and were not marked as seen; they will be retried."
+    "4 page(s) are pending and were not marked as seen; they will be retried."
   ]
 }
