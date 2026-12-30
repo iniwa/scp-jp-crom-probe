@@ -1,9 +1,467 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-29T03:40:31.835509+00:00",
-  "generated_at_jst": "2026-12-29T12:40:31.835509+09:00",
+  "generated_at_utc": "2026-12-30T01:51:17.707377+00:00",
+  "generated_at_jst": "2026-12-30T10:51:17.707377+09:00",
   "window_days": 30,
   "articles": [
+    {
+      "wikidot_id": "1470421168",
+      "page_name": "scp-4629-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4629-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-4629-JP",
+      "subtitle": "収容するなと言ったのに",
+      "authors": [
+        "wavekey"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-29T15:00:03.000Z",
+      "created_at_jst": "2026-12-30T00:00:03+09:00",
+      "created_by": "wavekey",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-4629-JPは41cm×35cm×36cmのダイヤル式金庫です。SCP-4629-JPは標準的破壊耐性を有しています。\nSCP-4629-JPは、██駅のコインロッカー内で駅員によって発見されました。防犯カメラの映像からは、SCP-4629-JPをロッカー内に収容した人物は確認されませんでした。このことと異常性の関連が指摘され、財団によって回収されました。\nSCP-4629-JPからは、異常・非異常問わず、いかなる有意な信号も確認できません。すなわち、SCP-4629-JPの内部には、いかなる物理学的/化学的/生物学的/認識災害的/ミーム的な危険性を有した物質も入っていないと推定可能です。",
+      "summary_basis_type": "description",
+      "tags": [
+        "jp",
+        "safe",
+        "scp",
+        "削除通知",
+        "容器",
+        "文書",
+        "破壊不可能",
+        "道具"
+      ],
+      "rating": -13,
+      "vote_count": 17,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:c34096719ec0657d4ee7c21104bfaedabb960adc793cc04c53dc61c03d1d58b8",
+      "has_text_content": true,
+      "text_content_length": 1333,
+      "first_seen_at_jst": "2026-12-30T10:51:17.707377+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470421168"
+    },
+    {
+      "wikidot_id": "1470421031",
+      "page_name": "scp-9637",
+      "url": "https://scp-jp.wikidot.com/scp-9637",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "SCP報告書",
+      "article_title": "SCP-9637",
+      "subtitle": "ポルトゥナリア祭: 第Ⅰ扉の向こうに待つもの",
+      "authors": [],
+      "original_title": "SCP-9637 - Portunalia: What's Behind Door Number Ⅰ",
+      "original_url": "https://scp-wiki.wikidot.com/scp-9637",
+      "original_authors": [
+        "tinwatchman"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "C-Dives"
+      ],
+      "translators": [
+        "C-Dives"
+      ],
+      "created_at_utc": "2026-12-29T14:38:44.000Z",
+      "created_at_jst": "2026-12-29T23:38:44+09:00",
+      "created_by": "C-Dives",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-9637、別称“記録保管サイト-17” (サイト-17や口腔衛生部門が所在するサイト-17Aと混同しないように注意) は、イタリア、ローマ首都圏、行政区ムニチーピオローマ I 、区域リオーネ XII - リパにある古代の公共広場 フォルム・ボアリウム (現在のボッカ・デッラ・ヴェリタ広場) のおよそ██m下方に所在する小規模な地下施設です。歴史的には、初期ローマ時代に複数発足された異常現象収容機関の1つである“秘智に関する法務官局” (ラテン語: Cura Praetoria Sapientae Occultae) の本部及び保管施設として利用されており、同機関の内部においては Domus Bona (“善き家”) と呼ばれていました。\nこのサイトはトンネルで接続されたコンクリート張りの部屋6ヶ所で構成されており、そのうち5ヶ所は現在も入室可能です。財団の考古学者らによって“第IV室”と指定された、これらの地下空洞の中で最大のものは、丸天井を有する儀式用の部屋であり、床面積は約10×18.1m、天井の高さは最高部で2.13mです。\n記録保管サイト-17に関連する異常オブジェクトは、いずれも遥か以前に搬出されたか、もしくは失われましたが、同サイトに配属された財団職員の間では、不可解な現象やいわゆる“幽霊”の噂が根強く続いています。こうした状況と、施設が長期間にわたって奇跡術関連物質やその他の特異な物品と接触していた経緯を踏まえて、万全を期すため、記録保管サイト-17にはSCP番号が割り振られています。\n歴史: 正確な建造時期の断定は困難ですが、財団の考古学者らは、記録保管サイト-17は西暦72年から78年の間に、ローマのクロアカ・マキシマ下水道の大規模改修工事と並行して建設されたと考えています。所在地の選択には、クラウディア水道の下流におけるSCP-2766流出物の監視を容易にする意図があったと推測されます。皇帝の往復書簡における Domus Bona への散発的な言及は、ドミティアヌス帝の治世 (西暦81～96年) に初めて確認されます。また、この地下構造の一部は紀元前216年までその起源を遡る可能性もあり、歴史家リウィウスの記述によると、その年にローマの役人らがフォルム・ボアリウムの地下にある石造の部屋に、生贄として4人を生き埋めにしています。1\n歴史的に、記録保管サイト-17は、現在も地上に残存するポルトゥヌス神殿2と密接に関係していました。ポルトゥヌスは扉、鍵、港を司るローマの下級神3でした。帝政時代において、神祇官団4に属する下級神祇官 ポルトゥヌス祭司flamen Portunalis の儀礼上の地位は、秘智に関する法務官局の高位構成員が担うのが慣例になっていました。西ローマ帝国の崩壊後、サイトはカトリック教会の手に渡り、最終的にバチカン検邪聖省神秘預言局の管轄下に入りました。その後、神秘予言局は20世紀初頭にこの施設を財団に引き渡しました。\nその長く由緒ある歴史ゆえに、記録保管サイト-17は一部の財団職員から一種の精神的な拠り所と見做されるようになりました。このため、サイトでは毎年8月30日 (ユリウス暦の8月17日に対応) に、ローマ時代の祭典であるポルトゥナリア祭が開催されます。伝統的に、この祭典では幸運の訪れを願って鍵を火の中に投じる儀式が行われます。\nこの行事に関する詳細情報は、レベル2以上のアクセス権限を持つ職員に制限されます。\n\n脚注\n1. リウィウス 22.57\n2. 紀元前120年から80年の間に建造。\n3. 同じく門や戸口を司る下級神ヤヌスとポルトゥヌスの具体的な関係は未だ十分に判明していません。両神は互いの側面を象徴する存在であったか、もしくは2つの名前を持つ同一の神格だったという説もあります。\n4. Collegium Pontificum: ローマの多神教統括機関であり、当時の国教の神々に仕える最高位の神祇官で構成されていました。この伝統に由来する一部の用語は、後のカトリック教会に受け継がれています。\n\n国際フレンドシップ・デー\n\nアンソロジー 2026\n\n灰の水曜日",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "keter",
+        "scp",
+        "地下",
+        "宗教",
+        "建造物",
+        "歴史",
+        "移動不可能",
+        "crom:series-10"
+      ],
+      "rating": 1,
+      "vote_count": 1,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:20b7b2aae4daf563b838da03670966a10be4c10dd6a30f04f65aa794cfe60a45",
+      "has_text_content": true,
+      "text_content_length": 2430,
+      "first_seen_at_jst": "2026-12-30T10:51:17.707377+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470421031"
+    },
+    {
+      "wikidot_id": "1470420205",
+      "page_name": "scp-8631",
+      "url": "https://scp-jp.wikidot.com/scp-8631",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "SCP報告書",
+      "article_title": "SCP-8631",
+      "subtitle": "パンプキン・ジャック",
+      "authors": [],
+      "original_title": "##E85D17|Pumpkin Jack##",
+      "original_url": "https://scp-wiki.wikidot.com/scp-8631",
+      "original_authors": [
+        "DappledDaspletosaur"
+      ],
+      "original_year": "2025",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "HYR9999"
+      ],
+      "translators": [
+        "HYR9999"
+      ],
+      "created_at_utc": "2026-12-29T11:06:03.000Z",
+      "created_at_jst": "2026-12-29T20:06:03+09:00",
+      "created_by": "HYR9999",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-8631は正体不明の光源を内包する、彫刻が施されたカボチャです。初期収容以来、劣化や腐敗の兆候は一切見られず、物理的な損傷を受けると非実体化します。毎年10月31日1、SCP-8631は24時間にわたって活動状態に入ります。この間、カボチャを頭部とする人型の身体を現し、活動を開始します。活動状態にあるSCP-8631は任意に非実体化することが可能であり、周囲にいる人間(現在のところサイト-102の職員のみ)や時折動物に対して贈り物を渡します。これらの贈り物には、軽微な異常性を有するものが多く見られます。\n\n+ SCP-8631が贈った贈り物の例\n\n- 閉じる\n\n受取人\n品物\n備考\n\nブルックス研究員\n自身の時計を確認している男性を模した小型の金属製像。時計に触れると、電源やスピーカーが見当たらないにもかかわらず、現在の時刻と日付を告げる。\n-\n\nサイラス・ジョンソン、警備員\n蓋を閉じると、中の備品が自動的に補充される救急箱。\nこの品物の特性を再現するための研究が提案されている。\n\nN/A\nSCP-8631がサイト-102の庭園の木に巣箱を取り付けている様子が確認された。質問したところ、近くの崖から巣が落ちてしまった鳥の家族のために用意したものだと主張した。その後の調査により、巣箱の内部は外観と比べて数倍の大きさに及び、2羽のHydrobates pelagicus2がそこに住み着いていることが判明した。\nこの2羽は、品物が保管される前に非異常の営巣管へと無事に移された。\n\nオサリバン技術士3\nBombus terrestris4をかたどった木彫りの彫刻で、左の羽には「Honey the Helper Beeお助けミツバチのハニー」という名前が記されている。素肌に置くと、採血をすることなく対象の現在の血糖値を表示するように文字が変化する。\n緊急時の使用に備え、サイト-102の医療区画に保管されている。\n\nハリソン博士\n「Fergusファーガス」という名前が刻まれた首輪をつけた、Mustela furo5の木彫りの彫刻。近くに物体が落とされると、動き出して物体の回収を試みる。狭い場所に収まるよう幅を縮め、その分長さを伸ばすことができる。\nこの彫刻は動くことができるものの、知覚能力を示しておらず、新しい情報を学習したり新しい状況に適応したりすることはできない。6\n\nミラー研究員7\nVipera bera8を模した石像。口頭で数式を提示すると、その答えを返してくる。「1を0で割る」といった不可能な質問をすると、代わりに死んだふりをする。\nその後、ミラーには音声電卓として機能する非異常のプログラムが提供された。\n\n- 閉じる\n\nSCP-8631の個人的な経歴については、「ジャック」という名前に反応すること、および近隣のサイト-102へ移送されるまでの数年間、ケリー県ディングルの町で活動していたこと以外ほとんど知られていません。同町から異常な贈り物は回収され、住民に対しては、残りの品物が友人や親族から贈られたものだと信じるように記憶処理が施されました。SCP-8631は自身の過去について問われると防御的になり、「無関係だ」と主張します。",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "euclid",
+        "scp",
+        "ハロウィン",
+        "ハートフル",
+        "人間型",
+        "可視光",
+        "彫像",
+        "知性",
+        "自律",
+        "非実体",
+        "crom:series-9"
+      ],
+      "rating": 7,
+      "vote_count": 7,
+      "revision_count": 2,
+      "comment_count": 2,
+      "content_hash": "sha256:8e267a3bebcb133bfe4cc3c290cea75e52c9106ea98c525c62bed6820b7720e8",
+      "has_text_content": true,
+      "text_content_length": 2516,
+      "first_seen_at_jst": "2026-12-30T10:51:17.707377+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470420205"
+    },
+    {
+      "wikidot_id": "1470419538",
+      "page_name": "scp-4668-jp",
+      "url": "https://scp-jp.wikidot.com/scp-4668-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-4668-JP",
+      "subtitle": "ディープキス・ナイフ",
+      "authors": [
+        "terukami"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-29T09:25:03.000Z",
+      "created_at_jst": "2026-12-29T18:25:03+09:00",
+      "created_by": "terukami",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-4668-JPは後述の異常性を有した刃物類です。材質や外見、流通経路および製造過程に異常な点は確認されていません。現在までに52本のSCP-4668-JPが発見、収容されています。\nSCP-4668-JPの異常性は人が刃部分に舌を近づけることによって発生します。この際、SCP-4668-JPは類似する大きさの人の舌に変化します。変化は対象が舌を遠ざけることによって元に戻ります。\n異常性発生時、SCP-4668-JPの刃部分が変化したことにより生じた舌からは粘性のある液体が分泌されます。この液体は人肌程度に温かく、無臭です。また物体を接触・接近させた際、対象となる物体に対して液体を纏わりつかせるように煽動する様を見せます。\n多くの場合において、SCP-4668-JPの刃部分が変化したことによって生じた舌は伸長し、対象の口腔内に侵入します。その後、舌は口腔内で対象の舌と絡み合います。この際、口腔外と比較して著しく活発に収縮と伸展を繰り返します。対象の舌部が変化後のSCP-4668-JP並びに粘液と接触している間、対象の報酬系回路に著しい活性が確認されます。そのため、ほとんどの対象はSCP-4668-JPの大部分を口腔内へと押し込み、積極的な接触や粘液の摂取に努めます。\n対象の多くはSCP-4668-JPの変化した舌との口腔内での接触行為に強い依存性を示します。インタビューからSCP-4668-JPに由来する依存性は非異常性のものであることが明らかになっています。この依存性は記憶処理を施さずとも、一定期間の放置や通常の精神医療によって解消可能です。",
+      "summary_basis_type": "description",
+      "tags": [
+        "jp",
+        "safe",
+        "scp",
+        "xmas2026",
+        "変身",
+        "性的",
+        "武器",
+        "_イベント1",
+        "_イベント2",
+        "_イベント3",
+        "_イベント4"
+      ],
+      "rating": 18,
+      "vote_count": 28,
+      "revision_count": 3,
+      "comment_count": 1,
+      "content_hash": "sha256:f812a851ea0c23fce47053ccbafee36d41440d32d0944781cddd92b054f7f36b",
+      "has_text_content": true,
+      "text_content_length": 1557,
+      "first_seen_at_jst": "2026-12-30T10:51:17.707377+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470419538"
+    },
+    {
+      "wikidot_id": "1470419024",
+      "page_name": "scp-2243-jp",
+      "url": "https://scp-jp.wikidot.com/scp-2243-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-2243-JP",
+      "subtitle": "送り菊",
+      "authors": [
+        "Mizudanngo"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-29T08:10:06.000Z",
+      "created_at_jst": "2026-12-29T17:10:06+09:00",
+      "created_by": "Mizudanngo",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-2243-JPは、日本国内にのみ自生するキク科（Asteraceae）に属する異常な寄生植物です。外見はタンポポ属（Taraxacum）に酷似したクリーム色に近い黄色の花弁を持ちますが、綿毛の代わりに微細な針状構造を持つ黒色の種子を葉または花弁の表面に無数に形成します。\nSCP-2243-JPは発芽と急速な成長のために「土壌の養分」と「宿主の死によって生じる微弱な現実改変エネルギー」の両方を必要とします。そのため、人工物で覆われた現代環境でも確実に土壌へ根を張るための適応として、以下の段階を経る特殊な繁殖サイクルを有しています。\n\n接触と侵入: ヒト（Homo sapiens）がSCP-2243-JPの葉または花弁に素手で触れると、微細な針状種子が音もなく皮膚を貫通し、皮下組織へ侵入します。種子は極めて微小であるため、被験者が刺傷に気づくことは稀です。\n体内移動と運命操作: 侵入した種子は血流に乗って全身を巡りながら、周囲の確率事象に干渉する微弱な現実改変（運命操作）を引き起こします。これにより、宿主とされた人物は接触から数日〜数週間以内に高い確率で致命的な事故、急病、あるいは災害に巻き込まれ、死期が強制的に早められます。\n足裏への集積: 宿主の死亡予定時刻（残り数時間〜数十分）が迫ると、体内の種子は血流および重力に従って宿主の足裏の皮膚直下へと集積します。\n貫通発芽と開花: 宿主のバイタルサインが危険水準まで低下し、数分以内の死亡が確定すると、種子は宿主が完全に絶命して歩行不能になる前に発芽プロセスを開始します。足裏に集積した種子は皮膚および靴底を突き破って地面へと射出され、先端から分泌する強酸性の溶解液によってアスファルトやコンクリート、建築物の床材であっても土壌の層に到達するまで溶解・貫通します。この際、強力な酸による刺激臭が局所的に発生します。土壌に達した種子は数秒以内に急速発芽・開花し、次の接触者を待機します。",
+      "summary_basis_type": "description",
+      "tags": [
+        "jp",
+        "keter",
+        "scp",
+        "削除通知",
+        "寄生",
+        "植物",
+        "歴史",
+        "現実改変",
+        "生命",
+        "確率",
+        "腐食",
+        "蒐集院"
+      ],
+      "rating": -10,
+      "vote_count": 14,
+      "revision_count": 2,
+      "comment_count": 2,
+      "content_hash": "sha256:60a629247057fcde78fb56ca7eadf14a66d32a3875fef1202eb0d46ab0bcbb4f",
+      "has_text_content": true,
+      "text_content_length": 2818,
+      "first_seen_at_jst": "2026-12-30T10:51:17.707377+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470419024"
+    },
+    {
+      "wikidot_id": "1470418754",
+      "page_name": "scp-2602-jp",
+      "url": "https://scp-jp.wikidot.com/scp-2602-jp",
+      "edition": "jp_original",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "jp_tag"
+      ],
+      "source_branch": "JP",
+      "source_branch_basis": "jp_tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-2602-JP",
+      "subtitle": "知らぬ他国の蝉の声",
+      "authors": [
+        "k12s4nd5n"
+      ],
+      "original_title": null,
+      "original_url": null,
+      "original_authors": [],
+      "original_year": null,
+      "translation_year": null,
+      "translation_responsible": [],
+      "translators": [],
+      "created_at_utc": "2026-12-29T07:28:58.000Z",
+      "created_at_jst": "2026-12-29T16:28:58+09:00",
+      "created_by": "k12s4nd5n",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-2602-JPは、特定の真菌(以下SCP-2602-JP-fに指定)により死亡したセミ(Cicadoidea)の霊的実体に対する指定です。通常のセミ霊体と同様、作用力を持たず、正常なヒトには知覚できません。霊視能力/霊体撮影機によって、抜け殻から身体を出す途中の成虫として観察できます。\n\nSCP-2602-JP-fにより羽化途中で死亡したクマゼミ(Cryptotympana facialis)。SCP-2602-JPは概ねこのような形態で発生する。\n\nSCP-2602-JP-fはその遺伝子から、冬虫夏草1と近縁であることが判明しています。SCP-2602-JP-fは不明な経路でセミに感染したのち、宿主セミが以下の条件を満たした際に活性化します。\n\nオス個体である。\n終齢幼虫の時点で貧栄養状態であるか、身体を損傷している。\n生息地域にヒト霊体が群居している。\n\n活性化したSCP-2602-JP-fはセミ体内に菌糸を張り巡らせることで、その生理機能を制御します。\n一般的に、セミが鳴くための発音器官は、羽化を完了してから数日かけて成熟します。しかしSCP-2602-JP-f活性化時、セミは羽化と同時に発音器官を成熟させるよう操作されます。この際、発音器官を有する腹部が伸長・硬化することで、セミは抜け殻から身体を出し切れなくなります。また、本来であれば段階的な変化が同時に起こることで、エネルギーを大きく消耗します。貧栄養や身体損傷といった体調不良も重なる結果、セミは衰弱死します。一連のプロセスは非異常なものであることが判明しています。\nSCP-2602-JPは、羽化が未完了なまま霊体化したため飛翔できません。また死亡直前まで本体と抜け殻が結着していたため、抜け殻部分を幼虫期と同じように動かすことができます。これらの特徴は自然状態において羽化途中で衰弱死したセミ霊体2と概ね一致します。羽化不全のセミ霊体は一般的に、羽化の完了を試みるか、地上や樹上を歩行するといった行動をとります。一方、SCP-2602-JPは地中に潜行します。一部の冬虫夏草は宿主を特定の地点に移動させる行動操作が確認されているため3、地中への潜行はSCP-2602-JP-fが生前に及ぼした行動操作によるものと推測されています。\nSCP-2602-JPは通常のセミ成虫霊体と同様、霊体間でのみ聞き取り可能な鳴き声を発します。急激な成熟による発音器官の変形や、発生した鳴き声が抜け殻内部で反響することに起因して、通常のセミ霊体とは異なる音質になります。一部の霊的実体はSCP-2602-JPの鳴き声を忌避し、特にヒト霊体は一様に強い不快感を示します。SCP-2602-JPの活動範囲に起因して、地表面・地中・地下空間に存在する霊的実体は強く影響を受けることになり、鳴き声が聞こえない範囲まで移動します。\nセミは樹液を餌とする一次消費者であるためカルマ則4に従って霊体質量は小さく、活動可能時間は1週間程度と短くなります。通常のセミ霊体であれば、周囲の利用可能な霊子を吸汁して霊体を維持できますが、SCP-2602-JPは口吻が抜け殻に覆われ吸汁が行えません。抜け殻部分の霊子構造の脆弱さや、鳴き続けることで霊体が劣化するといった要因もあり、SCP-2602-JPは48〜72時間程度で消滅します。\n発見経緯: 2012/06/31、LoI-████-JPに指定された領域において、地縛性霊的実体を含むヒト霊体群の一斉移動が確認されました。当該領域は2010年に発生したインシデント-████-JPにより地元住民███人が死亡し、これに起因して多数のヒト霊体が群居したことで財団の監視下に置かれていました。\n鎮魂/除霊プロトコル実施後、対話可能な霊的実体に聴取を行ったところ「セミと思われる不快な鳴き声が聞こえた」との証言が得られたため、当該領域内のセミを回収しました。解剖の結果、一部のセミの死体についてSCP-2602-JP-f活性化および形態逸脱が認められ、ヒト霊体の存在を再現した検証実験によってSCP-2602-JPの発生条件が特定されました。\nなお、当該領域外のセミにおいても条件を満たすことでSCP-2602-JPが発生したことから、SCP-2602-JP-f自体は野生下のセミの大多数…",
+      "summary_basis_type": "description",
+      "tags": [
+        "euclid",
+        "jp",
+        "scp",
+        "xmas2026",
+        "寄生",
+        "昆虫",
+        "真菌類",
+        "霊体",
+        "音波",
+        "_イベント1",
+        "_イベント2",
+        "_イベント3"
+      ],
+      "rating": 5,
+      "vote_count": 7,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:4e93bf60deba6aae6c03108e230bb7ea08945add9d7ff42e182c68076844566a",
+      "has_text_content": true,
+      "text_content_length": 5220,
+      "first_seen_at_jst": "2026-12-30T10:51:17.707377+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470418754"
+    },
+    {
+      "wikidot_id": "1470418240",
+      "page_name": "summer-s-exile",
+      "url": "https://scp-jp.wikidot.com/summer-s-exile",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "GoIフォーマット",
+      "article_title": "夏の追放者",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "Summer's Exile",
+      "original_url": "https://scp-wiki.wikidot.com/summer-s-exile",
+      "original_authors": [
+        "thedeadlymoose"
+      ],
+      "original_year": "2014",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "AyuMashi"
+      ],
+      "translators": [
+        "AyuMashi"
+      ],
+      "created_at_utc": "2026-12-29T04:49:57.000Z",
+      "created_at_jst": "2026-12-29T13:49:57+09:00",
+      "created_by": "AyuMashi",
+      "content_warnings": [],
+      "summary_basis": "夏の追放者\n\n看守の傲慢、最後の竜1、Reptilia supernus2、レヴォン・タラスク、肉体の追放者、頑迷な放蕩息子、死の母、SCP-682\n\n概観\n\n夏の追放者は、怪物的で獣じみた、ただ一人の存在であり、極端な適応型の変身能力を有する。殺害することは不可能と考えられている。一般には、実態のほとんど解明されていない故郷から追放された存在であり、SCP財団によって再創造、あるいは改変されたものと考えられている。また、地球上に幽閉されており、恒久的に地球を離れることはできないとされる。人型生命体に対して極度の恐怖を示し、人型の存在の大半を、見つけ次第殺害しようとする。\n\n知識\n\n特徴: 夏の追放者は適応型の変身能力者であり、外部からの刺激に応じてその形態を変化させる。追放者は、自身に加えられた力に正比例して力を増す3。十分な時間が経過すると、獲得した適応能力の大半は失われるが、その肉体が変化を止めることはない。\n外見は通常、爬虫類に似ているが、その特徴は一定していない。\n性質: 夏の追放者は、起源不明の、高い知能を有する知的種族の一員である。同種族にはほかにも個体が存在することが知られており4、この種族は雌雄同体の捕食者である。現在までに、追放者以外の同種族の個体は確認されていない。夏の追放者は、元の姿が判別できないほどに変質させられているため、残念ながら、追放者から同種族のほかの個体について確かな結論を導き出すことはほとんどできない5。\n夏の追放者は、故郷から追放、あるいは放逐されたと考えられている。最古かつ最も信頼性の高い記録では、追放者は「永遠に夏の領地を拒まれし者」と表現されている。その追放に至った詳しい経緯は不明である。6\n追放者は、西洋人がゴキブリを見るのと同じ目で人間を見ている。しかし、人間に対しては、本能的なものを超えた実際の恐怖も抱いている。人間は相対的に巨大な存在であり、さらに長年にわたって追放者を苦しめてきたためである（財団の場合、これは文字どおりの意味である）。追放者にとって、人間とは我々にはほとんど理解し得ないほどの恐怖そのものである。\n地球由来のほかの生命体に対しては、比較的憎悪が薄いようである。一方、地球外生命体と接触する際には、典型的な大型捕食者のように振る舞う。すなわち、普段は落ち着いて慎重に行動する一方、断続的に激しい狩猟行動を見せる。\n追放者の適応型変身能力が本来その種族に備わっているものなのか、あるいは放浪者カインに与えられた「カインの刻印」のように、何らかの理由で与えられた呪いや特性なのか、はたまた看守たちの干渉による副作用なのかは判明していない。\n歴史と関連組織: 夏の追放者は、オカルト的な側面においてSCP財団と密接な関係を有しているが、その関係の本質はまだ完全には解明されていない。看守たちが追放者を以前の冬眠状態から目覚めさせたことは確かであり、現在の姿を完全に作り上げた可能性もあれば、そうではない可能性もある。\n夏の追放者は、看守たちがその眠りを妨げるまで、何世紀にもわたって冬眠状態にあったことが知られている。10年以上前のいずれかの時点で、看守たちは追放者の墓を発見した（あるいは再発見した？）。どうやら、看守たちの前身から受け継いだ情報を根拠としたものらしい（SCP財団の歴史に関する、別項目の記述も参照）。\n看守たちは追放者の意識を失った肉体を掘り起こし、その肉体とほかの超自然的存在を融合させようと実験を開始した。彼らは、その結果について事前に警告を受けていたに違いない。おそらくは、ぎりぎりになってのことだろうが。というのも、追放者が目覚めた際、その場に看守たちは一人もいなかったからである。\n目覚めた後、追放者は束の間、地上をさまよったが、看守たちはどうにかこれを捕獲・収監した。それ以来、追放者は脱走を試み続けている。\nこうした経緯から、夏の追放者は一般に「看守の傲慢」と呼ばれている。\n看守たちは自らの過ちに恐怖を抱いているが、その反応は的外れである。彼らの指導者たちは内々に追放者を、知識や科学的探究は危険であり、抑圧されなければならないという主張の実例として利用している。しかし本来、彼らが認めるべきなのは、追放者の墓の中で闇雲に手探りを続ける前に、追放者についてもっと多くの知識を得るべきだったということだ。予想どおり、看守たちは追放者への外部からの支援を拒んでいる。\n夏の追放者は、「第五の失われた子供」が人型の姿をしているにもかかわらず、彼女に深い愛情を示している。その理由は不明である。7\n興味深いことに、夏の追放者が目的不明ながら、時折看守たちに協力しているという報告も存在する。これが事実であるとしても、大半の看守たちはそのことを知らないようである。\n接触:夏の追放者との対決は、注意をそらすか、逃走に足りる時間だけ一時的に拘束することで切り抜けるのが最善である。特に人間の蛇の手構成員には、いかなる手段を用いてでも夏の追放者から逃走することが推奨される。\n夏の追放者を地球以外の次元界へ恒久的に追放することはできず、一時的に追放することしかできない（そもそも試みの大半は失敗する）。追放者の追放に成功した最長の事例は、極めて強力な儀式の効果によるラヴェルウッズへの追…",
+      "summary_basis_type": "opening",
+      "tags": [
+        "en",
+        "goi-format",
+        "goi2014",
+        "ファンタジー",
+        "不死身の爬虫類",
+        "蛇の手",
+        "_蛇の手"
+      ],
+      "rating": 4,
+      "vote_count": 4,
+      "revision_count": 3,
+      "comment_count": 0,
+      "content_hash": "sha256:0d6058cbdec829988c4301ea56c752dca18fca74cfe1cfe760800ad28d70bd7e",
+      "has_text_content": true,
+      "text_content_length": 5256,
+      "first_seen_at_jst": "2026-12-30T10:51:17.707377+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470418240"
+    },
+    {
+      "wikidot_id": "1470418194",
+      "page_name": "the-slumbering-prince",
+      "url": "https://scp-jp.wikidot.com/the-slumbering-prince",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "GoIフォーマット",
+      "article_title": "眠れる王子",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "The Slumbering Prince",
+      "original_url": "https://scp-wiki.wikidot.com/the-slumbering-prince",
+      "original_authors": [
+        "Mortos"
+      ],
+      "original_year": "2018",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "AyuMashi"
+      ],
+      "translators": [
+        "AyuMashi"
+      ],
+      "created_at_utc": "2026-12-29T04:43:03.000Z",
+      "created_at_jst": "2026-12-29T13:43:03+09:00",
+      "created_by": "AyuMashi",
+      "content_warnings": [],
+      "summary_basis": "眠れる王子\n\n眠る者、目覚めゆく君主、怖い夢のボスキャラ1\n\n概観\n\n眠れる王子は、多元宇宙を構成する様々な現実の狭間に存る存在である。2その存在を突き動かす唯一の原動力は、現在自身が占めている虚無から抜け出し、どこかの現実のほんの一片へと入り込むことである。\n現在、王子の障害となっているのは、他の現実への出入口が人間の精神であること、そしてその出入口が、人間が目を覚まして意識を保っている間は塞がれてしまうことである。仮に、たった一人でも目を覚ましている人間が存在する現実へ侵入しようとすれば、それは、人間が金網を通り抜けようとするようなものである。通り抜けること自体はできるかもしれないが、元の姿のままではいられないだろう。\n\nイラストレーション\n\n眠れる王子の正確な姿や本質は不明である。しかし、その信奉者たちはしばしば、王子という存在の一部分の断片だと主張する石を手にしている。\n\n知識\n\n特徴: 眠れる王子が何らかの姿形を持つこと自体は認められているものの、その具体的な姿を正確に説明できた者はいない。王子が信奉者たちに見せる夢の中では、巨大でありながら輪郭のはっきりしない、影のような姿として描写されている。その身体の一部だとされる断片は、内側からほのかに発光する色鮮やかな石の形を取る。\n王子は、耳を傾ける意思のある者に対し、夢を通じて語りかけることができる。言葉ではなく思考や感情を介して意思を伝えるが、その表現は非常に洗練されており、意図を極めて正確に伝えることができる。3\n王子は、自らの一部を伸ばして切り離すことで任意の現実に自身の身体の一部を、どうやら意のままに出現させることができる。4, 5, 6, 7これらの断片は、見た目にも美しいだけでなく、その周囲にいる人々を深い眠りに誘う能力を持つ。その影響下にある間は、眠れる王子との意思疎通がより容易かつ明瞭になる。そのため、これらの断片は儀式において頻繁に使用される。\n性質: 眠れる王子が抱く唯一の望みは、世界と世界の狭間にある虚無から脱出し、現実へと入り込むことである。その目的を果たすため、王子とその信奉者たちは、任意の地球上にいる全人類を眠らせる、あるいは何らかの方法で意識を失わせる手段の考案に注力している。興味深いことに、人類を丸ごと絶滅させるという手段は、王子が採用しようとしている方法の中には含まれていない。8, 9, 10\n歴史と関連組織: 眠れる王子の起源については、2つの説が存在する。1つ目の説では、王子は何らかの形で常に存在し続けており、自らが住まう虚無の外側に何があるのかを知ることもなかった。しかし、多元宇宙の至る所に人類が出現し始めると、その精神が王子にとって灯台のように輝き始めたという。2つ目の説では、王子は人類自身によって創造された存在であるとされる。おそらく、人間の思考が現実と現実の狭間へと発信され、その残響あるいは反映として生じたものが、やがて単一の存在へと凝集したのだという。どちらの説が正しいのか、あるいはどちらも誤りなのかは不明であり、王子自身もこの件については語ろうとしない。\n王子の影響力は、通常、小規模な宗教団体を通じて広がっている。これらの団体はそれぞれ異なる名称を名乗り11、眠れる王子に対しても独自の呼称を用いている。12また、互いに接触することは極めて稀である。こうした団体は概して無害であり、眠れる王子に近づくための手段として、さまざまな瞑想法や、薬物によって誘発される変性意識状態を実践している。13しかし、場合によっては、特に王子の身体の断片を入手した団体などが、より過激な活動に走ることもある。\nこうした過激派団体は、しばしば王子を実際に自分たちの現実へと招来しようと試みる。そのためには自らの世界にいる全人類が眠っていなければならないため、その手段は壮大で大仰なものになりがちである。これを実現するために数多くの手段が試みられてきたが、そのすべてが失敗に終わっている。実現に近づいた事例では、何らかの団体、通常は世界オカルト連合またはSCP財団によって積極的に阻止されてきた。14\n接触: 眠れる王子との接触は、その存在を知ったうえで、王子と意思疎通する意思を持って眠りにつくだけでよい。これが達成されれば、通常、王子は夢の中で自らの存在を知らせてくる。\n前述のとおり、眠れる王子は、投影した感情やイメージを組み合わせることで、人々を自らに仕えさせるよう巧みに説得する能力を持つ。そのため、王子の誘惑に十分抗えるよう、あらかじめ適切な精神的準備を整えておく必要がある。15\n\n観察と物語\n\n眠りなさい、我が子よ。\nさすれば、私は目覚めることができる。\nそして世界へと帰還し、\n楽園が始まるのだ。\n― 『眠らざる者の書』より抜粋。「夢の息子たち」によって記されたもの。\n\n歴史を通じて、夢にまつわる民間伝承や神話を持つ文化は数多く存在してきた。これらすべての信仰体系を眠れる王子に結びつけるのは飛躍が過ぎるが、そのうちのいくつかは、王子が人々の夢に干渉したことに端を発している可能性が十分にある。例えば、悪霊が夢に入り込むのを防ぐための護符を持つ文化は数多く存在する。特に、迷信が今よりも深く根付いていた古い時代であれば、夢の中で出会った素晴らしい新…",
+      "summary_basis_type": "opening",
+      "tags": [
+        "doomsday2018",
+        "en",
+        "goi-format",
+        "ファンタジー",
+        "宗教フィクション",
+        "蛇の手",
+        "_蛇の手"
+      ],
+      "rating": 3,
+      "vote_count": 3,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:6eb876fa2c21e6c281cbe67e5d1f65cc73113cdef2785560e624a92d5ac59103",
+      "has_text_content": true,
+      "text_content_length": 6262,
+      "first_seen_at_jst": "2026-12-30T10:51:17.707377+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470418194"
+    },
     {
       "wikidot_id": "1470412575",
       "page_name": "scp-l404",
@@ -50,8 +508,8 @@
         "シリーズ0",
         "ミステリー"
       ],
-      "rating": 8,
-      "vote_count": 8,
+      "rating": 11,
+      "vote_count": 13,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:a1f92ebbffc2c629fb53c0ef5a95a343bce88f916f9e9654a3d3c5c450e8ea94",
@@ -59,7 +517,7 @@
       "text_content_length": 4180,
       "first_seen_at_jst": "2026-12-29T12:40:31.835509+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470412575"
     },
     {
@@ -102,8 +560,8 @@
         "温度",
         "空想科学部門"
       ],
-      "rating": 18,
-      "vote_count": 30,
+      "rating": 26,
+      "vote_count": 42,
       "revision_count": 4,
       "comment_count": 1,
       "content_hash": "sha256:274f174ebec5c6f2f475dbb516e547d62d2e324ba3e2716b0170b613b40fcc93",
@@ -111,7 +569,7 @@
       "text_content_length": 1445,
       "first_seen_at_jst": "2026-12-29T12:40:31.835509+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470412339"
     },
     {
@@ -164,8 +622,8 @@
         "集団意識",
         "crom:series-2"
       ],
-      "rating": 2,
-      "vote_count": 2,
+      "rating": 3,
+      "vote_count": 3,
       "revision_count": 1,
       "comment_count": 0,
       "content_hash": "sha256:855f5645be54af50dee57b441c1a53e2832f2837d825d874530d0f1ffe736a1f",
@@ -173,7 +631,7 @@
       "text_content_length": 5563,
       "first_seen_at_jst": "2026-12-29T12:40:31.835509+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470412263"
     },
     {
@@ -238,7 +696,7 @@
       "text_content_length": 6168,
       "first_seen_at_jst": "2026-12-29T12:40:31.835509+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470412197"
     },
     {
@@ -285,8 +743,8 @@
         "ノー・ウェイヴ",
         "_are-we-cool-yet"
       ],
-      "rating": 8,
-      "vote_count": 8,
+      "rating": 7,
+      "vote_count": 11,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:4308952c3741932a3e45d187f98f4ebf88f307ef2c6c80ab9464078bff7cb6d0",
@@ -294,7 +752,7 @@
       "text_content_length": 1230,
       "first_seen_at_jst": "2026-12-29T12:40:31.835509+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470412123"
     },
     {
@@ -334,7 +792,7 @@
         "ジョーク"
       ],
       "rating": 7,
-      "vote_count": 13,
+      "vote_count": 15,
       "revision_count": 1,
       "comment_count": 0,
       "content_hash": "sha256:620f1cd4f18d2a2211fb849da40a4475da7c1d4c059465174ceb4d56821e1d44",
@@ -342,7 +800,7 @@
       "text_content_length": 3320,
       "first_seen_at_jst": "2026-12-29T12:40:31.835509+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470411244"
     },
     {
@@ -381,8 +839,8 @@
         "scp",
         "削除通知"
       ],
-      "rating": -25,
-      "vote_count": 27,
+      "rating": -27,
+      "vote_count": 29,
       "revision_count": 5,
       "comment_count": 2,
       "content_hash": "sha256:73a94c957dd5e848731c884716c3261b5eb681556e1ae7e055989385cc2199bb",
@@ -390,7 +848,7 @@
       "text_content_length": 3897,
       "first_seen_at_jst": "2026-12-29T12:40:31.835509+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470410850"
     },
     {
@@ -441,7 +899,7 @@
       "text_content_length": 3901,
       "first_seen_at_jst": "2026-12-29T12:40:31.835509+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470410514"
     },
     {
@@ -472,7 +930,7 @@
       "created_at_jst": "2026-12-28T10:12:37+09:00",
       "created_by": "Niz-dev",
       "content_warnings": [],
-      "summary_basis": "説明: SCP-2143-JPは、製造元および製造年が不明な黒色の業務用印刷機です。\nSCP-2143-JPを用いて刑事事件、またはそれに準ずる不祥事・規定違反に関する調書や報告書を印刷した場合、記載された内容に従って、当該事案における責任の所在が遡及的に再構成されます。\n事案に伴う死亡や物理的損傷は改変されません。ただし、出力内容と矛盾する人物の経歴、所属、人間関係、および関連する記録・記憶は改変されます。指定されたRAISA管理下の印刷原稿および改変差分記録は、この影響を受けません。\n印刷原稿の責任者欄を空白のまま出力した場合、SCP-2143-JPは未知の規則に基づき架空の氏名を補完します。同時に、当該氏名を持つヒト型実体（以下、生成人員）が排紙トレイ付近に出現します。\n生成人員の体表温は出力直後の用紙に近く、独立した人格、虚構の経歴、および調書に記載された行為を実行した記憶を有しています。\n実在する人物の氏名を記入して出力した場合、生成人員は出現せず、指定された人物を責任主体とした事実関係の再構成が発生します。\nSCP-2143-JPは現在、財団の活動に伴う法的・社会的・組織的責任の調整を目的として運用されています。",
+      "summary_basis": "説明: SCP-2143-JPは、製造元および製造年が不明な黒色の業務用レーザープリンターです。通常の印刷機としての使用に際して、特筆すべき異常性は確認されていません。\nSCP-2143-JPを用いて、既に発生した刑事事件、不祥事、規定違反等に関する調書や報告書を印刷した場合、当該事案における責任の所在が、文書の責任者欄に記載された内容に従って遡及的に再構成されます。\nこの際、指定された人物が当該責任を負うために必要な範囲で、人物の経歴、所属、人間関係、および関連する記録・記憶が改変されます。\n事案の発生そのもの、行為の内容、死亡および物理的損傷は改変されません。責任主体を消滅させる内容の文書を用いた場合、異常性は発現しません。\n責任者欄を空白のまま出力した場合、SCP-2143-JPは未知の規則に基づき架空の氏名を補完します。同時に、当該氏名を持つヒト型実体（以下、生成人員）が排紙トレイ付近に出現します。\n生成人員の体表温は出力直後の用紙に近く、独立した人格、虚構の経歴、および調書に記載された行為を実行した記憶を有しています。\n実在する人物の氏名を記入した場合、生成人員は出現しません。指定された人物が初回出力時点で既に死亡している場合、または当該人物への責任の移転が改変不可能な事実と矛盾する場合、異常性は発現しません。\n改変の持続期間は最後の出力から365日間です。同一内容の再印刷により持続期間を更新できます。更新時には、指定された人物の生死は問われません。この際、旧正本は非異常化し、新たな生成人員は出現しません。\n持続期間の満了または正本の破棄に伴い、改変された事実関係は復元されます。当該改変を成立条件として作成された他の正本も、残存期間にかかわらず失効します。\nSCP-2143-JPは異常性の発現時、指定された文書に加えて、改変前後の事実関係を記載した文書を1部出力します。以下、これを改変差分記録と呼称します。\n印刷原稿および改変差分記録は、SCP-2143-JPによる改変の影響を受けません。",
       "summary_basis_type": "description",
       "tags": [
         "jp",
@@ -484,16 +942,16 @@
         "現実改変",
         "記憶影響"
       ],
-      "rating": -4,
-      "vote_count": 16,
-      "revision_count": 2,
+      "rating": -5,
+      "vote_count": 17,
+      "revision_count": 3,
       "comment_count": 1,
-      "content_hash": "sha256:5e5f685453379f9519ddd8953d550b661ba44760addda77c10bb0f4b15177a5b",
+      "content_hash": "sha256:b3fefba8f8009aeddbf19d5a3421fe1da7cd0f482219c1f29695cd0aeb7fa98a",
       "has_text_content": true,
-      "text_content_length": 2746,
+      "text_content_length": 8070,
       "first_seen_at_jst": "2026-12-29T12:40:31.835509+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470409484"
     },
     {
@@ -606,8 +1064,8 @@
         "軍事",
         "crom:series-7"
       ],
-      "rating": 3,
-      "vote_count": 3,
+      "rating": 4,
+      "vote_count": 4,
       "revision_count": 3,
       "comment_count": 1,
       "content_hash": "sha256:4b162ff85fb58c1ea5adc95898ece252f7f7cc5f6d619495080a4bee83ff4bcb",
@@ -771,8 +1229,8 @@
         "jp",
         "tale"
       ],
-      "rating": 13,
-      "vote_count": 13,
+      "rating": 15,
+      "vote_count": 15,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:40f02e09dc41779ebf9541fe93e0bc5c33fe0e8d5c75be3ce649a86238c21260",
@@ -822,8 +1280,8 @@
         "忘年会2013",
         "_イベント1"
       ],
-      "rating": 23,
-      "vote_count": 23,
+      "rating": 24,
+      "vote_count": 24,
       "revision_count": 9,
       "comment_count": 1,
       "content_hash": "sha256:2d97213d06a9b821c48af1c7a2c8a4dd871cc59bba8a6a8fc440c5c73942d8f7",
@@ -943,10 +1401,10 @@
         "記憶障害",
         "認識災害"
       ],
-      "rating": -18,
-      "vote_count": 18,
+      "rating": -19,
+      "vote_count": 19,
       "revision_count": 2,
-      "comment_count": 5,
+      "comment_count": 11,
       "content_hash": "sha256:3100552795b627d5d15abca5af2c55e0f84866fd0629e304a350faa90b26bbb5",
       "has_text_content": true,
       "text_content_length": 5262,
@@ -1187,8 +1645,8 @@
         "宗教",
         "悪魔"
       ],
-      "rating": 6,
-      "vote_count": 10,
+      "rating": 5,
+      "vote_count": 11,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:479b2b7bc1c48b0dcdc248554431a6a78ab8a622476904ade51f2629e95e04d3",
@@ -1792,8 +2250,8 @@
         "_イベント2",
         "_イベント3"
       ],
-      "rating": 43,
-      "vote_count": 49,
+      "rating": 44,
+      "vote_count": 50,
       "revision_count": 1,
       "comment_count": 3,
       "content_hash": "sha256:081f8eb25d0174a2f2f52a9603245efbcedd6730b29cbd3ad33f79ce4aa5a105",
@@ -5572,8 +6030,8 @@
         "概念",
         "法律"
       ],
-      "rating": 38,
-      "vote_count": 48,
+      "rating": 39,
+      "vote_count": 49,
       "revision_count": 2,
       "comment_count": 3,
       "content_hash": "sha256:7016891e334af0ce7a6dc610de5feccfeaa6a586a4cf52a7d3fa7c9fea2204d0",
@@ -6828,396 +7286,6 @@
       "baseline": false,
       "is_new_this_run": false,
       "notification_id": "1470141093"
-    },
-    {
-      "wikidot_id": "1470128153",
-      "page_name": "art:miku-106-sketch",
-      "url": "https://scp-jp.wikidot.com/art:miku-106-sketch",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "アートワーク",
-      "article_title": "ミク106(スケッチ)",
-      "subtitle": null,
-      "authors": [],
-      "original_title": "Miku 106 (sketch)",
-      "original_url": "https://scp-wiki.wikidot.com/art:miku-106-sketch",
-      "original_authors": [
-        "MasonFlores"
-      ],
-      "original_year": "2025",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "Dr Pochi"
-      ],
-      "translators": [
-        "Dr Pochi"
-      ],
-      "created_at_utc": "2026-11-29T15:14:09.000Z",
-      "created_at_jst": "2026-11-30T00:14:09+09:00",
-      "created_by": "Dr Pochi",
-      "content_warnings": [],
-      "summary_basis": "ミク2、これはスケッチだよ。急に姿を消してごめん、ちょっと休憩してただけ（笑）\n\n→ 私のアートページでさらに見てください。←",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "scpアート",
-        "アートワーク",
-        "オールドマン",
-        "セルシェーディング"
-      ],
-      "rating": -23,
-      "vote_count": 25,
-      "revision_count": 3,
-      "comment_count": 2,
-      "content_hash": "sha256:1f583fd87df77dc4ab16bfc87f3fdac8bfe801500a61e2859e38d6d1eb562e7f",
-      "has_text_content": true,
-      "text_content_length": 260,
-      "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470128153"
-    },
-    {
-      "wikidot_id": "1470127890",
-      "page_name": "art:one-man-two-lives",
-      "url": "https://scp-jp.wikidot.com/art:one-man-two-lives",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "アートワーク",
-      "article_title": "一人の男、二つの生活",
-      "subtitle": null,
-      "authors": [],
-      "original_title": "One Man, Two Lives",
-      "original_url": "https://scp-wiki.wikidot.com/art:one-man-two-lives",
-      "original_authors": [
-        "TheSoapster"
-      ],
-      "original_year": "2025",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "Dr Pochi"
-      ],
-      "translators": [
-        "Dr Pochi"
-      ],
-      "created_at_utc": "2026-11-29T14:12:06.000Z",
-      "created_at_jst": "2026-11-29T23:12:06+09:00",
-      "created_by": "Dr Pochi",
-      "content_warnings": [],
-      "summary_basis": "誰もが仕事とプライベートを分けようとするもので、ケイドも精一杯がんばったけれど、財団はいつも嗅ぎつける。",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "アートワーク",
-        "塗彩色",
-        "職員アート"
-      ],
-      "rating": 6,
-      "vote_count": 12,
-      "revision_count": 3,
-      "comment_count": 1,
-      "content_hash": "sha256:476e2208e4f9a76021faf1d205912831dfc4bedba9b133dfa766300234334c73",
-      "has_text_content": true,
-      "text_content_length": 247,
-      "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470127890"
-    },
-    {
-      "wikidot_id": "1470127728",
-      "page_name": "art:scp-7601-fanart",
-      "url": "https://scp-jp.wikidot.com/art:scp-7601-fanart",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "アートワーク",
-      "article_title": "SCP-7601のファンアート",
-      "subtitle": null,
-      "authors": [],
-      "original_title": "SCP-7601 fanart",
-      "original_url": "https://scp-wiki.wikidot.com/art:scp-7601-fanart",
-      "original_authors": [
-        "DappledDaspletosaur"
-      ],
-      "original_year": "2025",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "Dr Pochi"
-      ],
-      "translators": [
-        "Dr Pochi"
-      ],
-      "created_at_utc": "2026-11-29T13:46:13.000Z",
-      "created_at_jst": "2026-11-29T22:46:13+09:00",
-      "created_by": "Dr Pochi",
-      "content_warnings": [],
-      "summary_basis": "魚に関する豆知識その2: 肺魚は、他の魚類よりも、このアヒルや、おそらくあなたを含む四足動物とのほうが関係が近い。\n\nお車の延長保証について、何度もご連絡を差し上げております。",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "scpアート",
-        "アートワーク",
-        "セルシェーディング"
-      ],
-      "rating": 6,
-      "vote_count": 8,
-      "revision_count": 3,
-      "comment_count": 1,
-      "content_hash": "sha256:e8b1c145a8e25ae5bdf85043c8ccc4e93821e32ccdc45509a481fcb0256f04de",
-      "has_text_content": true,
-      "text_content_length": 293,
-      "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470127728"
-    },
-    {
-      "wikidot_id": "1470127552",
-      "page_name": "art:art-rowa",
-      "url": "https://scp-jp.wikidot.com/art:art-rowa",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "アートワーク",
-      "article_title": "SCP-096のアートワーク",
-      "subtitle": null,
-      "authors": [],
-      "original_title": "SCP-096",
-      "original_url": "https://scp-wiki.wikidot.com/art:art-rowa",
-      "original_authors": [
-        "8for8"
-      ],
-      "original_year": "2026",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "Dr Pochi"
-      ],
-      "translators": [
-        "Dr Pochi"
-      ],
-      "created_at_utc": "2026-11-29T12:08:32.000Z",
-      "created_at_jst": "2026-11-29T21:08:32+09:00",
-      "created_by": "Dr Pochi",
-      "content_warnings": [],
-      "summary_basis": "+ show block\n\n– hide block\n\nシャイガイ",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "scpアート",
-        "アートワーク",
-        "塗彩色"
-      ],
-      "rating": 14,
-      "vote_count": 18,
-      "revision_count": 2,
-      "comment_count": 1,
-      "content_hash": "sha256:b76bc1f6e65ee1e139c43b09090c594d84a89c71c886679f41d31345ab009e18",
-      "has_text_content": true,
-      "text_content_length": 207,
-      "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470127552"
-    },
-    {
-      "wikidot_id": "1470127540",
-      "page_name": "art:scp-2845",
-      "url": "https://scp-jp.wikidot.com/art:scp-2845",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "アートワーク",
-      "article_title": "SCP-2845のアートワーク",
-      "subtitle": null,
-      "authors": [],
-      "original_title": "SCP-2845",
-      "original_url": "https://scp-wiki.wikidot.com/art:scp-2845",
-      "original_authors": [
-        "8for8"
-      ],
-      "original_year": "2026",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "Dr Pochi"
-      ],
-      "translators": [
-        "Dr Pochi"
-      ],
-      "created_at_utc": "2026-11-29T11:56:05.000Z",
-      "created_at_jst": "2026-11-29T20:56:05+09:00",
-      "created_by": "Dr Pochi",
-      "content_warnings": [],
-      "summary_basis": "+ show block\n\n– hide block",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "scpアート",
-        "アートワーク",
-        "セルシェーディング",
-        "画像編集"
-      ],
-      "rating": -2,
-      "vote_count": 12,
-      "revision_count": 3,
-      "comment_count": 1,
-      "content_hash": "sha256:c7157519802a72361e45112ec42630fc85e6069fca6773549eac41332fa7f171",
-      "has_text_content": true,
-      "text_content_length": 201,
-      "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470127540"
-    },
-    {
-      "wikidot_id": "1470127529",
-      "page_name": "art:scp-3008-2",
-      "url": "https://scp-jp.wikidot.com/art:scp-3008-2",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "アートワーク",
-      "article_title": "SCP-3008-2個体",
-      "subtitle": null,
-      "authors": [],
-      "original_title": "SCP 3008-2 instance",
-      "original_url": "https://scp-wiki.wikidot.com/art:scp-3008-2",
-      "original_authors": [
-        "8for8"
-      ],
-      "original_year": "2026",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "Dr Pochi"
-      ],
-      "translators": [
-        "Dr Pochi"
-      ],
-      "created_at_utc": "2026-11-29T11:46:19.000Z",
-      "created_at_jst": "2026-11-29T20:46:19+09:00",
-      "created_by": "Dr Pochi",
-      "content_warnings": [],
-      "summary_basis": "+ show block\n\n– hide block\n\nたぶん、私の作品の中で最悪のものの一つかもしれない",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "scpアート",
-        "アートワーク",
-        "セルシェーディング",
-        "ポスター",
-        "無限の家具店"
-      ],
-      "rating": 3,
-      "vote_count": 11,
-      "revision_count": 3,
-      "comment_count": 1,
-      "content_hash": "sha256:e7f08ece845b716efffdb0f343531545dc53c0344e2cc7d855acf560a6b7d6a5",
-      "has_text_content": true,
-      "text_content_length": 238,
-      "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470127529"
-    },
-    {
-      "wikidot_id": "1470126612",
-      "page_name": "s-r-3473",
-      "url": "https://scp-jp.wikidot.com/s-r-3473",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "CN",
-      "source_branch_basis": "original_url",
-      "genre": "GoIフォーマット",
-      "article_title": "シ-R-3473 \"毛生やしクリーム\"販売カタログ",
-      "subtitle": null,
-      "authors": [],
-      "original_title": "シ-R-3473 “生发乳霜”贩卖信息",
-      "original_url": "https://scp-wiki-cn.wikidot.com/s-r-3473",
-      "original_authors": [
-        "NiaGba"
-      ],
-      "original_year": "2025",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "kudorei"
-      ],
-      "translators": [
-        "kudorei"
-      ],
-      "created_at_utc": "2026-11-29T07:38:43.000Z",
-      "created_at_jst": "2026-11-29T16:38:43+09:00",
-      "created_by": "kudorei",
-      "content_warnings": [],
-      "summary_basis": "抜け毛に希望！薄毛に朗報！\n\n写真1はL-01α（黒髪ショートタイプ）1個。\n\n毛生やしクリーム\n\n品番\n型番\n個数\n価格\n\nシ-R-3473\nL-01α\n1個\n¥ 799\n\nシ-R-3473\nL-01β\n1個\n¥ 1299\n\nシ-R-3473\nL-01ω\n1個\n¥ 2099 ~\n\n特徴\n\n塗るだけ簡単、効き目は神速！\n一度使えば、一生美髪！\n多様なタイプに、オーダーメイドも！\nアフター保証で、処理もラクラク！\n\n仕様\n\n本製品は1個だけで、一般的な成人の全頭脱毛患者の発毛に必要な量を満たします。\n最新のバイオテクノロジーを採用。天然素材100%で、化学的毒性や環境への悪影響はありません。\nお好みに応じて、生える髪の長さをお選びいただけます。\nさらに個別のご要望がある場合は、オーダーメイドタイプもご購入いただけます。当社がお客様のために特別に調製いたします。\n\n説明書: シ-R-3473 \"毛生やしクリーム\"は、当社が最新のバイオテクノロジーを駆使して開発した発毛製品です。円形脱毛症や全頭脱毛症にお悩みの方々の問題を解決します。\n規格: 20mL入り樹脂製小瓶（外装は型番によって異なります）。\n性状: 白色または淡桃色のクリーム状。スクラブ粒子を含み、ほのかな香り付きです。\n保存方法: 乾燥した涼しい場所で、直射日光を避けて保存してください（重要！）。\n使用方法: 頭皮を清潔に洗浄した後、本製品を脱毛部位に均一に塗布し、自然に吸収されるまでお待ちください。毛髪が完全に生え揃うまでは、洗髪や直射日光への曝露を避け、できる限り頭皮を涼しい日陰に保ってください。\n効果: 型番によって異なりますが、本製品の使用後1～3日以内に新しい毛髪が完全に生え揃います。光が弱いほど成長速度は速くなります。一度生えた毛髪は、不測の事態がない限り、生涯にわたって抜け落ちることはありません。\n副作用: 使用者の体質によっては、毛髪の成長過程でかゆみ、頭皮の発赤、フケの増加などが生じる場合があります。これらは正常な反応ですので、できる限り頭皮を強く掻かないようにしてください。重度のアレルギー反応が現れた場合は、速やかに当社までご連絡ください。\n\nL-01α: 黒髪ショートタイプ。使用後、長さ約2～3cmの黒い短髪が生え揃います。\nL-01β: 黒髪ロングタイプ。使用後、長さ約50～70cmの黒い長髪が生え揃います。\nL-01ω: オーダーメイドタイプ。色、長さ、髪質、香りを自由に指定できます。詳細はカスタマーサービスまでお問い合わせください。\n\n切断禁止\n本製品の使用後は、絶対にご自身の判断で新しい毛髪を切らないでください。新しい毛髪にご満足いただけない場合は、当社までご連絡ください。重ねて警告いたします。絶対にご自身で処理しないでください！不要なトラブルを避けるため、L-01ω型番のご注文を強く推奨いたします。\n\n高温洗浄禁止\n新たに生えた毛髪を熱いお湯で洗わないでください。新しい毛髪が乾燥し、失活する原因となります。誤って熱傷や物理的損傷が生じた場合も、当社までご連絡ください。\n\n研究者コメント\n今日、世界中で十数億人もの人々が脱毛症に悩まされています。私もその一人でした。遺伝子編集技術を駆使し、私たちはついにシ-R-3473の開発に成功しました。これにより、脱毛症によって様々な恥ずかしい思いをすることはなくなるでしょう。実は製品の第0号被験者でもある私自身が、自らイメージキャラクターを務めさせていただきます。かつての私は20代にして頭頂部の見晴らしがよくなる一方でしたが、今では黒々とした豊かな短髪を手に入れています。これは私の最高傑作です。\n\n――海外部門中国区 昆虫研究室主任 白峰\n\n≪白峰研究員の経歴紹介≫\n2017年 - 中山大学博士課程を修了し、日本生類創研中国区に入所。\n2019年 - シ-R-3473プロトタイプを開発。第0号被験者として、自ら人体実験を実施。\n2020年 - 中国区昆虫研究室主任に就任。\n2023年 - シ-R-3473の本格生産を開始。\nお客様の声:\n\n以前うちの課にいた若造どもは、表向きは愛想良くしてきたくせに、裏では私の頭頂部を何度笑いものにしてきたやら！これで陰口を叩かれずに済みます。ニッソに感謝です。――45歳 男性 会社員\n使ってみたら、髪がドゥア〜ンッ！2真っ黒で、ツヤツヤで、柔らかくて、まるで特殊効果を加えたみたいです。――38歳 男性 俳優\n皆さん聞いてください！これ頭皮以外の場所に塗っても毛が生えてきますよ！うちの女房はいつも、私に毛が生えていないことを笑いものにしていました。女房が私の濃密な森林を見たときのあの表情は、皆さんには全く想像できないでしょうね(笑)――33歳 男性 商人\nママは病院で病気をなおしてて、かみの毛が全部ぬけちゃいました。わたしはためたお小づかいでママにこれを買ってあげました。ママのかみの毛がもどってくるといいなと思います。黒くて長いかみの毛のママはとてもきれいです。 ――8歳 女性 学生\n\n+ 訳注を開く\n\n- 訳注を閉じる\n\nFootnotes\n1. 訳注: 翻訳責任者の判断によりトップ画像の差し替えを行っている。\n2. 訳注: 原文では「duang」。ジャッキー…",
-      "summary_basis_type": "opening",
-      "tags": [
-        "cn",
-        "goi-format",
-        "日本生類創研",
-        "画像差し止め",
-        "_日本生類創研"
-      ],
-      "rating": 8,
-      "vote_count": 18,
-      "revision_count": 4,
-      "comment_count": 1,
-      "content_hash": "sha256:a69a6e7c4efd147d54edeab5b4a2bacf8e0ba7a29ab83a52d3da4439f3dee8d4",
-      "has_text_content": true,
-      "text_content_length": 2684,
-      "first_seen_at_jst": "2026-11-30T11:40:52.253807+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470126612"
     }
   ]
 }
