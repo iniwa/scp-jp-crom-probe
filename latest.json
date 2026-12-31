@@ -1,13 +1,269 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-30T01:51:17.707377+00:00",
-  "generated_at_jst": "2026-12-30T10:51:17.707377+09:00",
+  "generated_at_utc": "2026-12-31T01:41:05.392085+00:00",
+  "generated_at_jst": "2026-12-31T10:41:05.392085+09:00",
   "window_days": 30,
   "articles": [
     {
-      "wikidot_id": "1470421168",
-      "page_name": "scp-4629-jp",
-      "url": "https://scp-jp.wikidot.com/scp-4629-jp",
+      "wikidot_id": "1470426120",
+      "page_name": "scp-8771",
+      "url": "https://scp-jp.wikidot.com/scp-8771",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "SCP報告書",
+      "article_title": "SCP-8771",
+      "subtitle": "クジラ",
+      "authors": [],
+      "original_title": "Whale",
+      "original_url": "https://scp-wiki.wikidot.com/scp-8771",
+      "original_authors": [
+        "syuzhet"
+      ],
+      "original_year": "2025",
+      "translation_year": null,
+      "translation_responsible": [
+        "Yukth"
+      ],
+      "translators": [
+        "Yukth"
+      ],
+      "created_at_utc": "2026-12-30T15:03:24.000Z",
+      "created_at_jst": "2026-12-31T00:03:24+09:00",
+      "created_by": "Yukth",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-8771はBalaenohema ebrius、通称ディオニュソス・ブラッド=ホエールの1個体です。排血量は100,000メートルトンであり、全長は最大400バーチャルメートルに達します。\n当該生物種としては珍しいことにSCP-8771は悪意を宿しています。他の血棲野生生物に対して積極的に害意を示し、日常的に娯楽目的で狩猟を行います。血液生態系では通常の栄養動態が見られず、その大部分が非報復行動性自己充足生物で構成されているため、血洋を渡る生物の間でもこの暴力行動は例外的なものとなっています。これまでのところ、人間の血流内に存在した捕食性生物はSCP-8771のみです。\nSCP-8771が獲物を殺して周囲環境に大量の非血液を生じさせると、超内在崩壊 と呼ばれる現象が発生します。血中生命は血液であると自認する能力があって初めて存在でき、生きている限りはその自認を能動的に維持しなければなりません。血棲生物は死亡して非血液と化すと例外なく天蓋から激しく排出されることとなり、人間の血管系の塞栓子として物理世界に現実化します。死んだ魚1尾の体積は人間1人の血管の容積を遥かに上回るため、生じた死骸物質は常に複数の人体にまたがることとなり、複数人の静脈内に出現して当該人物群を即死させます。\nこの作用のおかげで、SCP-8771は世界中で数百万人の犠牲者を間接的に生じさせており、生存する限り死者数は増加し続けます。\n発見: ポルトガル厄災区域の外縁に位置する残骸漁りの町であるヴィラ・レアルの住民たちの体内に人体が1つ顕現した際に、SCP-8771は初めて発見されました。SCP警備職員から成る回収部隊が当該地域に派遣され、死体を断片ごとに速やかに確保し、再構成のためにガロ=イベリアの研究所へと輸送しました。意識を回復してまもなく、その人体はスーパー=グロリア・エヴァンジェリスタと名乗りました。死亡する以前の彼女は血の天蓋に配属されていた世界オカルト連合のエージェントの1人でした。\n医師たちはスーパー=グロリア・エヴァンジェリスタと会話を15分間続けることができましたが、その後、彼女の悲哀の壁1に突き当たりました。この壁は暗黒療法の技法を用いても貫通不可能でした。他に手段がなかったため、1発の9mm弾が彼女の額を貫通するように強制され、彼女は自発的協力をそれほど要しない情報抽出手法の適用が可能な静止状態へと戻されました。SCP-8771に関する知識は彼女の遺骸の記憶から取り出されました。",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "keter",
+        "neutralized",
+        "scp",
+        "クジラ",
+        "動物",
+        "敵対的",
+        "未収容",
+        "生命",
+        "血液",
+        "crom:series-9"
+      ],
+      "rating": 5,
+      "vote_count": 7,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:43eff54a8f93d3d51761f5a7e538cb1bf243cab65b5a8765fd8f35be0c39997b",
+      "has_text_content": true,
+      "text_content_length": 2542,
+      "first_seen_at_jst": "2026-12-31T10:41:05.392085+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470426120"
+    },
+    {
+      "wikidot_id": "1470426118",
+      "page_name": "scp-9771",
+      "url": "https://scp-jp.wikidot.com/scp-9771",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "SCP報告書",
+      "article_title": "SCP-9771",
+      "subtitle": "白鳥の歌",
+      "authors": [],
+      "original_title": "Swan Song",
+      "original_url": "https://scp-wiki.wikidot.com/scp-9771",
+      "original_authors": [
+        "KaiChainsaws"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Yukth"
+      ],
+      "translators": [
+        "Yukth"
+      ],
+      "created_at_utc": "2026-12-30T15:02:43.000Z",
+      "created_at_jst": "2026-12-31T00:02:43+09:00",
+      "created_by": "Yukth",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-9771は88鍵電子ピアノである Casio Privia PX-55 です。SCP-9771は外部電源も内部電源もない状態で演奏が可能ですが、その機序は明らかとなっていません。また、音響機器へ接続せずとも音を発することが可能であり、接続した場合には通常どおりに音響システムから音が発せられます。SCP-9771はそれ以外に異常性を示さず、演奏時の挙動は通常パラメータ内に留まります。\n発見: SCP-9771は、現在は存在しない保管サイト-41の低優先度収容ロッカーに保管されていました。サイト-41の解体に際して05-1が引き取り、その異常性が判明しました。SCP-9771の正確な出自は明らかとなっていません。",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "neutralized",
+        "safe",
+        "scp",
+        "ダーク",
+        "ローゼン研究員",
+        "世界は廻り続けた",
+        "外部エントロピー",
+        "音声添付",
+        "音楽",
+        "音波",
+        "crom:series-10"
+      ],
+      "rating": 4,
+      "vote_count": 4,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:a8e2e239105701c064a4d8dda776484f47602c7f6943b2c0ff9270177c210df3",
+      "has_text_content": true,
+      "text_content_length": 7451,
+      "first_seen_at_jst": "2026-12-31T10:41:05.392085+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470426118"
+    },
+    {
+      "wikidot_id": "1470426049",
+      "page_name": "scp-6170",
+      "url": "https://scp-jp.wikidot.com/scp-6170",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "SCP報告書",
+      "article_title": "SCP-6170",
+      "subtitle": "とある神、そしてその死を取り巻く混沌のお話",
+      "authors": [],
+      "original_title": "A Tale of a God, and the Chaos Surrounding His Demise",
+      "original_url": "https://scp-wiki.wikidot.com/scp-6170",
+      "original_authors": [
+        "Cole 13",
+        "TopDownUnder"
+      ],
+      "original_year": "2021",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Yukth"
+      ],
+      "translators": [
+        "Yukth"
+      ],
+      "created_at_utc": "2026-12-30T14:48:55.000Z",
+      "created_at_jst": "2026-12-30T23:48:55+09:00",
+      "created_by": "Yukth",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-6170は知覚を有する実体であり、2016年半ばに発生した事案まではオハイオ州██████に存在していました。SCP-6170は異常現象を安定化させる作用を示しており、その作用は実体の周辺のみならず現実世界全体に及んでいました。これにより、異常性を有するオブジェクトをSCP-6170に近づけると、その性質は弱まり、場合によっては完全に無効化されました。\n2016年半ば、財団による制御の及ばない事情により、SCP-6170は銃撃を受けて致命傷を負いました。当初、SCP-6170の死亡による悪影響は記録されず、当該実体はNeutralizedに分類されました。しかしながら、この事案を受けて異常活動が増加したことが近年の分析により示されています。.補足として、1976年にSCPとして分類された件数は3,406件でした。2010年は5,231件、2015年は5,754件、2017年は19,233件でした。 一部の既存アノマリーでは性質が大幅に変化し、正常性からの更なる乖離が生じています。進行中のこの事象はSCP-6170-Aに分類されています。\n上述の異常の急激な増加に加え、現実にも劣化・崩壊の兆候が現れ始めています。地球とその周辺宇宙空間における平均ヒューム値は2016年から2017年にかけて0.02Hm低下しており、それ以前の年間低下量である5-12Hmとは顕著な差が認められています。",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "esoteric-class",
+        "memecon2021-unofficial",
+        "scp",
+        "silicon-nornir",
+        "サル",
+        "セレヴン博士",
+        "ラッツネスト",
+        "世界オカルト連合",
+        "共著",
+        "動物",
+        "死体",
+        "生物学",
+        "蘇生",
+        "crom:series-7"
+      ],
+      "rating": 2,
+      "vote_count": 2,
+      "revision_count": 4,
+      "comment_count": 1,
+      "content_hash": "sha256:cd74b727dc0de5634b146241d36ba8d104b2ff5d403895aa6ca101528de96c21",
+      "has_text_content": true,
+      "text_content_length": 12287,
+      "first_seen_at_jst": "2026-12-31T10:41:05.392085+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470426049"
+    },
+    {
+      "wikidot_id": "1470426035",
+      "page_name": "scp-8170",
+      "url": "https://scp-jp.wikidot.com/scp-8170",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "SCP報告書",
+      "article_title": "SCP-8170",
+      "subtitle": "東アンデス哺乳動物",
+      "authors": [],
+      "original_title": "East Andes Mammal",
+      "original_url": "https://scp-wiki.wikidot.com/scp-8170",
+      "original_authors": [
+        "HominiLupus"
+      ],
+      "original_year": "2025",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "Yukth"
+      ],
+      "translators": [
+        "Yukth"
+      ],
+      "created_at_utc": "2026-12-30T14:46:07.000Z",
+      "created_at_jst": "2026-12-30T23:46:07+09:00",
+      "created_by": "Yukth",
+      "content_warnings": [],
+      "summary_basis": "説明:\n\nSCP-8170について許可されている記述。いかなる状況においてもこれ以上の具体的な記述は許可されません。\n\n一般名\n東アンデス哺乳動物 (East Andes Mammal)\n\n学名\nなし1\n\n体重\n5kg未満\n\n肢の数\n4\n\n足1本あたりの趾の数\n2～6\n\n体色\n自然界の哺乳類に見られる範囲内2\n\n尾の長さ\n5～200cm\n\n分布\nボリビアおよびアルゼンチン北部\n\nSCP-8170は人間に認識災害的な影響を及ぼす異常な小型哺乳類の1種です。1人であれば安全にSCP-8170を観察することができますが、2名以上の人間がSCP-8170の形態的・行動的・分類学的な特徴についてごく大まかな範囲を超えて話し合った際、必ず口論に発展します。話題となるSCP-8170の特徴が具体的であるほど、口論はより暴力的なものとなります。\n発見と収容の試み: 1933年にハイデルベルク大学のヴェルナー・リプシュルツ博士が南米の哺乳類に関する文献でごく短く言及して以来、SCP-8170は現代科学において1つの生物種として知られていました。1965年に死去するまで、リプシュルツはSCP-8170について何らかの研究を行っていた唯一の研究者でした。\nSCP-8170の異常な影響は、1998年3月12日にアメリカ合衆国オハイオ州コロンバスで開催された『アメリカ新熱帯区哺乳類学会大会』まで知られていませんでした。その場において、SCP-8170の解剖学的特徴・生活史・行動を初めて正式に記載することを目指し、女子大学院生1名が同種に関する学位論文の研究を発表しました。コロンバス警察が現場に到着した時点で、集団暴力により既に哺乳類研究者4名が死亡し、16名が重傷を負っていました。警察の動向を監視していた財団は直ちに当該事件の異常性に気付き、機動部隊を派遣して目撃者全員に記憶処理を施しました。\n1999年7月7日、SCP-8170の自然分布域で暮らすアイマラ族の文化的認識を記述するという明確な目的を以て、財団の人類学者がボリビアに派遣されました。一部が編集処理されたSCP-8170の画像を見せられて「口論を引き起こす動物」について尋ねられると、聞き取りを受けたアイマラ族の誰もが即座に口を閉ざし、その話題を避けるよう研究員に告げるほかはそれ以上の話し合いを拒否しました。\n2000年8月10日、致死的な暴力を誘発し財団の機密保持の脅威となる可能性があるとして、SCP-8170の人為的な絶滅を主張する提言が倫理委員会へと正式に提出されました。賛成10票・反対4票で提言は可決されました。機動部隊デルタ-18 (\"ビッグ・アイアンズ\") 第3分隊に作戦の遂行が命じられました。以下は第一回作戦説明会の書き起こしです。\n\n表示 映像書き起こし記録8170.1\n\n非表示 映像書き起こし記録8170.1\n\n機動部隊デルタ-18 第3分隊 作戦説明会の映像書き起こし\n\n日時: 2001/12/4 13:02\n場所: ボリビア、スクレから道路沿いに南へ16.5 kmの地点にある野外サイト-991\nエージェント: M. ロラヴァン (指揮官)、V. シャーペット、G. フンメル\n\n[本題と無関係な雑談8分間を削除。シャーペットとフンメルは野外サイト-991までの移動について話し、それぞれの家族も交えて一緒に南米旅行に行く計画を立てていた。]\nロラヴァン: よし、諸君。話し合いを始めよう。手順はこうだ。私が「口論の兆候あり」と言ったなら、話している者も書いている者も即座にやめること。私が再び話し始めるまでは発言してはならない。\nシャーペット: 了解。\nフンメル: 承知しました。\nロラヴァン: 編集処理された写真以外に、このネズミについては私たちの誰も何も知らない、それには相応の理由がある。さて——\nフンメル: ネズミかどうかはわかりません。トガリネズミかもしれませんよ。\nロラヴァン: 口論の兆候あり。私の話に割り込むのは控えてくれ、エージェント・フンメル。\nフンメル: 承知しました。失礼しました。\nロラヴァン: さて、対象を絞っての発病手法と毒餌を仕掛けた罠とを組み合わせるのが最適な戦略だと私は考えている。サイト-55の研究員1名を完全隔離の状態にしていて、SCP-8170を標的として…",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "euclid",
+        "scp",
+        "コメディ",
+        "ブラックコメディ",
+        "動物",
+        "情報災害",
+        "未収容",
+        "生命",
+        "種族",
+        "精神影響",
+        "視覚",
+        "認識災害",
+        "crom:series-9"
+      ],
+      "rating": 4,
+      "vote_count": 4,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:7e62f47170770a7b55eb308edf3bfdaec7c8de7f17ee042d2d1cafda5b8bd136",
+      "has_text_content": true,
+      "text_content_length": 6432,
+      "first_seen_at_jst": "2026-12-31T10:41:05.392085+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470426035"
+    },
+    {
+      "wikidot_id": "1470425761",
+      "page_name": "however-you-are",
+      "url": "https://scp-jp.wikidot.com/however-you-are",
       "edition": "jp_original",
       "classification_confidence": "confirmed",
       "classification_reasons": [
@@ -15,11 +271,11 @@
       ],
       "source_branch": "JP",
       "source_branch_basis": "jp_tag",
-      "genre": "SCP報告書",
-      "article_title": "SCP-4629-JP",
-      "subtitle": "収容するなと言ったのに",
+      "genre": "Tale",
+      "article_title": "Nobody, but you.",
+      "subtitle": null,
       "authors": [
-        "wavekey"
+        "SCPopepape"
       ],
       "original_title": null,
       "original_url": null,
@@ -28,33 +284,199 @@
       "translation_year": null,
       "translation_responsible": [],
       "translators": [],
-      "created_at_utc": "2026-12-29T15:00:03.000Z",
-      "created_at_jst": "2026-12-30T00:00:03+09:00",
-      "created_by": "wavekey",
+      "created_at_utc": "2026-12-30T14:02:31.000Z",
+      "created_at_jst": "2026-12-30T23:02:31+09:00",
+      "created_by": "SCPopepape",
       "content_warnings": [],
-      "summary_basis": "説明: SCP-4629-JPは41cm×35cm×36cmのダイヤル式金庫です。SCP-4629-JPは標準的破壊耐性を有しています。\nSCP-4629-JPは、██駅のコインロッカー内で駅員によって発見されました。防犯カメラの映像からは、SCP-4629-JPをロッカー内に収容した人物は確認されませんでした。このことと異常性の関連が指摘され、財団によって回収されました。\nSCP-4629-JPからは、異常・非異常問わず、いかなる有意な信号も確認できません。すなわち、SCP-4629-JPの内部には、いかなる物理学的/化学的/生物学的/認識災害的/ミーム的な危険性を有した物質も入っていないと推定可能です。",
-      "summary_basis_type": "description",
+      "summary_basis": "線路を行く車窓から見晴らした西方の空は遠く、橙の光と紫の影とが雲を染め上げる夕まぐれ。散りばめられた家々も、彼方に聳える山々も、すべてが夕焼け色に染まっては後ろに流れてゆくばかり。目まぐるしく変わってゆくうつくしい景色が何だか淋しかったので、私はそっと目を伏せた。過ぎ去ったすべての情景は、脳髄の中に保存してある。\nある書物に曰く、ひとは記憶を忘れ去るからこそ人間であるのですって。まるで私のような完全記憶者は人間でないかのような言い回し！　また別のフィクションが語ることには、「ひとかけらの忘却もなくすべてを覚え続けられる存在は、その生涯を一睡もせずに起き続けるに等しい」のだとか。まあ確かに私も、頭が煩すぎて眠れないこともあるものですから、睡眠薬を常用してはいるけれど。そもそもが眠らないと頭が働かない種類の人間です、まったく眠っていないわけではないのです。喩えにしたってそこまで上手くありませんよね、だって世界から心を逸らすことはできますから、ほら、こうやって──と漠然とした思考を走らせてみたら、平素から隈の濃かったあのひとのことを考えてしまった。居なくなってしまったひとのことを。\n\n「貴方は俺が舞台で踊るさまを、唯一覚えていてくれる変な人だよ」\n\nなんて、呪いを私に残しておいてご自分は勝手に舞台を去るなら、せめてカーテンコールくらいしてくださったらよかったのに。そうしたなら或いは、花束くらい贈って差し上げたかもしれないのに。ほんとうのところはその花束をあなたの頭に向けて振りかぶりたいのだけれど、身長差的にも身体能力差的にも困難ですね、腹立たしいこと。胴を狙えばよいのでしょうか、\nなどと思いを巡らせているうちに、いつの間にやら空を塗りつぶしていたのは深い藍色、夜の色。やがて天へと昇りゆく月は満ち満ちてゆく小望月、まだ欠けていても輝かしくて。\nあなたのいない世界でも、月は変わらず綺麗です。\n\nつまり、過程のすべては穴に落下して暗闇に飲み込まれたものだから、男は何も覚えていなかった。ふと気がついたときには雪の降る街を歩いていたのだが、それより前に自分がどこにいたか、どうしていたかが分からない。\n他にすることもないものだから、街灯のない夜道を歩いている。\n何かがおかしい、ような。しかし、何が？\n考えてみても、分かることはひとつもない。名前、職業、住所、誕生日、自分自身のことを何ひとつとして知らない。知っている人間の顔だって誰ひとりとして浮かばない。頭の中には色も形もないような空白だけが鎮座していて、思い出せないという感覚の手触りすらも曖昧に不確かでしかない。\n所持品検査をしてみた結果は黒いスーツに白いシャツ、左の手首に腕時計。そこそこに紙幣の入った財布、身分証サイズの真っ白なカード。首元にしていたネクタイは彩度が高めの翠色、何か思い入れがあったかもしれない、と思ったものの心当たりはどこにもなかった。\n\n何も分からないままに歩けば、やがて明かりの灯る酒場へと辿り着く。席に座って一息吐いて、自分がひどく疲れていたことに気がついた。\n\n「何か、やるべきことがあったような気がするんすけどねえ」\n「気がするだけなんだろ、考えても仕方がないじゃないか」\n\n酔うと身体が重たくなる。思考も重く、口数が減り、僅かな言葉が零れるばかり。\n\n「何処かへ行くべきだったような……」\n「忘れたんなら丁度いいじゃないか」\n\n酩酊と忘却はやさしくて、燃えさしみたいな焦燥さえも緩やかに解けてゆくようだった。\n\n「あんたはさ、もう歩かなくてもいいんじゃないのかい」\n\n男は酒を嫌いではなかった。とりわけ強いというわけでは決してなく、むしろ弱い部類ですらあったが、それは酒を嫌いになる理由にはならないらしかった。安居酒屋の安い料理もそれなりに好んでよく食べて、酒場の隅で客たちを眺めて、降り積もる雪を眺めて。\n居心地がよく暖かく、いつまでも続く夜だった。\nどこまでも穏やかな日々だった。\n\n「ジョークを言い慣れてないなりに頑張ったのかもしれないけれど、藤波ふじなみさん、もうすこしリアリティラインを気にすべきだよ」\n\n冗談ではないと食い下がってみても無駄でした。そのような職員は在籍していない、のだそうです。人事記録にも存在しないし、過去の異常性行使に関する通告も残っていないし、そもそも『ドロッ…",
+      "summary_basis_type": "opening",
       "tags": [
         "jp",
-        "safe",
-        "scp",
-        "削除通知",
-        "容器",
-        "文書",
-        "破壊不可能",
-        "道具"
+        "tale",
+        "何者でもない",
+        "酩酊街"
       ],
-      "rating": -13,
-      "vote_count": 17,
+      "rating": 9,
+      "vote_count": 9,
       "revision_count": 2,
       "comment_count": 1,
-      "content_hash": "sha256:c34096719ec0657d4ee7c21104bfaedabb960adc793cc04c53dc61c03d1d58b8",
+      "content_hash": "sha256:a1a11beab362865628e1cafce9dc8e3d3d7f046e8315f039f4527ade7c5df55f",
       "has_text_content": true,
-      "text_content_length": 1333,
-      "first_seen_at_jst": "2026-12-30T10:51:17.707377+09:00",
+      "text_content_length": 10386,
+      "first_seen_at_jst": "2026-12-31T10:41:05.392085+09:00",
       "baseline": false,
       "is_new_this_run": true,
-      "notification_id": "1470421168"
+      "notification_id": "1470425761"
+    },
+    {
+      "wikidot_id": "1470424738",
+      "page_name": "art:scp-012-ex-artex26",
+      "url": "https://scp-jp.wikidot.com/art:scp-012-ex-artex26",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title",
+        "credit_original_url"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "original_url",
+      "genre": "アートワーク",
+      "article_title": "エウリュディケ (nova_breakへのArtExギフト)",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "Eurydice (ArtEx gift for nova_break)",
+      "original_url": "https://scp-wiki.wikidot.com/art:scp-012-ex-artex26",
+      "original_authors": [
+        "flembus"
+      ],
+      "original_year": "2026",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "HYR9999"
+      ],
+      "translators": [
+        "HYR9999"
+      ],
+      "created_at_utc": "2026-12-30T11:02:57.000Z",
+      "created_at_jst": "2026-12-30T20:02:57+09:00",
+      "created_by": "HYR9999",
+      "content_warnings": [],
+      "summary_basis": "SCP-012-EX: “エウリュディケ”",
+      "summary_basis_type": "description",
+      "tags": [
+        "art-exchange",
+        "en",
+        "scpアート",
+        "アートワーク",
+        "スケッチ"
+      ],
+      "rating": 3,
+      "vote_count": 9,
+      "revision_count": 1,
+      "comment_count": 1,
+      "content_hash": "sha256:537c718b4e3188ddebd70157d83f28c6c7b3f3485bf513241adef538e0274df4",
+      "has_text_content": true,
+      "text_content_length": 21,
+      "first_seen_at_jst": "2026-12-31T10:41:05.392085+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470424738"
+    },
+    {
+      "wikidot_id": "1470424202",
+      "page_name": "scp-7336",
+      "url": "https://scp-jp.wikidot.com/scp-7336",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translation_responsible",
+        "credit_translation_year",
+        "credit_original_title"
+      ],
+      "source_branch": "EN",
+      "source_branch_basis": "tag",
+      "genre": "SCP報告書",
+      "article_title": "SCP-7336",
+      "subtitle": "最終定理",
+      "authors": [],
+      "original_title": "SCP-7336 - The Last Theorem",
+      "original_url": null,
+      "original_authors": [
+        "towwl"
+      ],
+      "original_year": "2023",
+      "translation_year": "2026",
+      "translation_responsible": [
+        "poshirona"
+      ],
+      "translators": [
+        "poshirona"
+      ],
+      "created_at_utc": "2026-12-30T09:20:26.000Z",
+      "created_at_jst": "2026-12-30T18:20:26+09:00",
+      "created_by": "poshirona",
+      "content_warnings": [],
+      "summary_basis": "説明: SCP-7336はZFC公理系4から論理的に独立した公理系です。\n​SCP-7336およびSCP-7336から導出される理論を伝達する際には一定の制約が発生します。伝達にあたっては、声のトーン、声量、タイミング、非標準的な音素を含む音声言語を使わなければならないほか、さらに、ボディランゲージ、身体接触、その場限りの小道具の使用、微弱な近距離/無意識下のサイオニック伝達が必要であると見られています。そのため、遠隔での書面、音声通話、ビデオ通話では、個人間でのSCP-7336に関する着想のコミュニケーションに不十分です。SCP-7336を議論するために必要とされるコミュニケーション手段は一見極めて複雑であるにもかかわらず、MX資格保持者の報告によれば、2〜4名で行うSCP-7336についての議論は参加者全員にとって容易です。ただし議論の参加人数が増えるにつれて、議論の難易度は著しく上昇します。\n​個人間におけるSCP-7336の書面コミュニケーションは機能しないものの、MX資格保持者は「執筆者本人にのみ整合的に理解可能な証明」を手書きで記すことが可能です。そのため、SCP-7336を用いて共同研究を行う場合、ほぼ常に共同研究者全員が並行して各自のメモを作成・保持する必要があります。\n​完全にSCP-7336の内部にとどまる単純な事実、あるいはSCP-7336自体に関する単純な事実が、通常の言語で明示されることはほとんどありません。ここで指す事実の例として「SCP-7336を構成する公理の正確な個数」が挙げられます。この個数は明らかになっておらず、MX資格保持者に質問した場合には、同一の研究者であっても、直近で使用したSCP-7336論理の応用例に応じて異なる数値を挙げることがあり、最終的には「SCP-7336に関して公理の『個数』という概念は意味をなさない」と述べる傾向にあります。\nSCP-7336の応用は、数多くの重要な成果をもたらしてきました。例えば、従来の数学における未解決問題がSCP-7336を用いて証明されることは珍しくありません。そのような証明はその後、従来の数学のみが残るまで論理構造からSCP-7336の使用箇所を取り除く作業へと進められます。ミレニアム懸賞問題全7問のうち4問については、SCP-7336による証明と、そこからSCP-7336を取り除いたZFCのみの証明が構築されており5 2問についてはZFCとSCP-7336の組み合わせによる証明が存在します6。 ミレニアム懸賞問題の中で、ZFCとSCP-7336の双方において未解決のまま残されているのはリーマン予想のみです。またフェルマーの最終定理について、ZFCとSCP-7336の組み合わせによる、3〜5ページ程度の証明が存在します7。 SCP-7336は特に量子力学、アルゴリズム、夢学の分野で有用性を発揮してきました。さらにSCP-7336はSCP-033やSCP-5921といった他の数学的アノマリーに対する財団の理解を直接的に深めることにも寄与しています。正確な結論やその正当化根拠を他者に伝達することは困難であるものの、SCP-7336から導き出された手順は有効であることが実証されています。\nSCP-7336-1は、月面で発見される小型の物体(直径22〜25 cm)です。SCP-7336-1は、それぞれ太さ約8 mmの滑らかな金属ワイヤーが複雑に絡み合った塊のような概形をしていますが、各SCP-7336-1実体はそれぞれ異なる形状をしています。分光分析および化学分析の結果、SCP-7336-1はバイタリウム8で構成されていることが示されていますが、これは融点6,500 K、密度2.4 g/cm³という測定値と矛盾します。また、SCP-7336-1はコルモゴロフ複雑性約41.6%の微弱な電磁信号を約62.2 GHz9で発信しています。この信号の解読の試みはいずれも成功していません。\n数学的素養を持つ職員がSCP-7336-1実体を手にすると、その物体に著しいインスピレーションを感じると主張します。SCP-7336-1に関心を示した人物の大半は、興味を失うかSCP-7336に対する十分な理解を得るまで、1〜3週間にわたり実体の研究を続けます。SCP-7336を習…",
+      "summary_basis_type": "description",
+      "tags": [
+        "en",
+        "scp",
+        "thaumiel",
+        "反ミーム",
+        "数学",
+        "数学部門",
+        "月",
+        "概念",
+        "熱力学",
+        "crom:series-8"
+      ],
+      "rating": 3,
+      "vote_count": 5,
+      "revision_count": 2,
+      "comment_count": 1,
+      "content_hash": "sha256:51624d38b63a38570e6553a1d288fd3159d8abb5e4431776ce4f08c965a23b7f",
+      "has_text_content": true,
+      "text_content_length": 5528,
+      "first_seen_at_jst": "2026-12-31T10:41:05.392085+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470424202"
+    },
+    {
+      "wikidot_id": "1470422674",
+      "page_name": "specialita-podniku",
+      "url": "https://scp-jp.wikidot.com/specialita-podniku",
+      "edition": "translation",
+      "classification_confidence": "confirmed",
+      "classification_reasons": [
+        "credit_translator",
+        "credit_translation_year",
+        "credit_original_title"
+      ],
+      "source_branch": "CS",
+      "source_branch_basis": "tag",
+      "genre": "Tale",
+      "article_title": "当店の名物料理",
+      "subtitle": null,
+      "authors": [],
+      "original_title": "Specialita podniku",
+      "original_url": null,
+      "original_authors": [
+        "DrCheems"
+      ],
+      "original_year": "2023",
+      "translation_year": "2026",
+      "translation_responsible": [],
+      "translators": [
+        "shiraha_yxo"
+      ],
+      "created_at_utc": "2026-12-30T01:30:46.000Z",
+      "created_at_jst": "2026-12-30T10:30:46+09:00",
+      "created_by": "shiraha_yxo",
+      "content_warnings": [],
+      "summary_basis": "原語版記事: https://scp-cs.wikidot.com/specialita-podniku\n\n午前2時54分、お気に入りの店から出た。ビールにレモネード、食事にドラッグを手にした浮浪者たちが座るテーブルの間を縫うように抜けた、僕の視線は部屋の隅にある湿ったシミだけに留まらなかった。その夜、僕は誰とも言葉を交わさなかったし、そのままでいたかったから、床に落ちていたレンガに躓いて、頭から壁に突っ込んだ。\n意外にも、僕は平和広場1の公園から現実世界に戻ってきた。何でおおわれているかわからない枝や葉を払いつつ、なぜ目的地が入射角のように簡単にコントロールできないかを考えていた。\n夜行バスの乗り場へ向かう道中、二人の若者がベンチで話しているのを耳にし、その外見から、芸術家だと確信した。そのうち一人が、プッシュボタン式の携帯電話と決済端末を組み合わせたような機械を手に持っていた。\n「マジで信じてくれって！人工知能を搭載したスーツがあって、世界中の通話を全部盗聴してるんだ。そして、ポータルの近くで待ち伏せて、お前を捕まえて、鼻っ柱を砕いて、脳を消すんだ。ボジェクを覚えているか？実をいうと、あいつはやられたのさ。その時から、あいつからの連絡は全くない。これか？誰とでも話せて、誰にも盗み聞きされないんだってよ。いかれたやつから買ったけど、アスペクト放射やら、いくつかのロブスターが使われてるらしい。俺はよく知らないし、詳しくもないけどな。」\n一瞬その理論に考えを巡らせていると、乗ろうとしていたバスがすでに出発しているのを目にした。日中のバスと違って、夜行バスは30秒遅れた乗客に対して本当に容赦がない。ため息をつき、窓越しにバスの後部座席に目を合わせ、左手をコートのポケットに突っ込み、２つの特別なジェスチャーをする。\n瞬きをすると、バスの中にいた。いつもと違い、座席が柔らかかった。たぶん、すでに金髪の、口がきけない若い女性が傘を持って座っていたからだろう。恐怖に満ちた顔で叫ばれた。\n「あんた、正気？私の上に座るだなんて！ 変態！ クソ野郎！ ここから 失せろ！」\n立ち上がると同時に、彼女の罵声が遠ざかっていくように感じ、ついには全く聞こえなくなった。バスのエンジンの唸り声や、酔っ払いたちが４人席でしていた騒々しい議論も、静まり返っていた。\n\n何が起きた？\n\n券売機の画面が点滅した後、消えた。ルートを表示していた画面が消えた。バスの照明が消えた。\n\n何が起きた？\n\n街灯が消えた。携帯電をの画面が消えた。窓の外で歩道が崩れ始めた。バスの乗客はすでに身動きを取らず、まるで博物館の蝋人形のようにその場で凍りついている。運転席には何もなかった。\n\nクソッ、何が起きているんだ？\n\n蝋人形が溶け、席が消えた。バスが消えた。残ったのは自分と、自分を囲う闇から吊り下がったポールだけだ。口の中に血の味がしはじめる。これはまずい。\n\n助けて。\n\nもし虚無の中心に何かあるとしたら、自分が真ん中に立っているだろう。しかし今のところ、僕は現実から数メートルの縁のどこかに立っているかもしれない。だが、それで不安に感じないわけじゃない。目の前に赤い置き電話の受話器が浮かんでいた。\n\nどうすればいい？\n\n自分に問いかける。そして、僕自身に答えた。「115 255」。どういうことなのか尋ねたが、もうすでに反応しなくなっていた。その数字は、なんとなく馴染みのあるものだった。その番号を黄ばんだプラスチックのキーパッドに打ち込み、受話器を取った。\n\n「ミーム災害ホットラインです。何か困っていることはありますか？」\n\n今、自分がどんな目にあっていようとも、礼儀正しさはまだ残っているから、挨拶する。少なくとも、僕はそう思っていた。口から出てきた言葉は、音節すら言葉とは言えず、むしろ致死量のケタミン2をやったセックスの感嘆詞のようだった。\n\n「もし話すことのできない状態であれば、1を押してください。」\n\n明らかにそうではないが、ボタンを押そうとすると、電話があった場所に何もないことに気づいた。納得できなかった。\n突然、自分の足が地面から離れた。まるで誰かにロープを結ばれて、引っ張られているようだった。意識を失う前に気づいたのは、鼻が折れた痛みだった。\nゆっくりと目を開ける。光がある。これで…",
+      "summary_basis_type": "opening",
+      "tags": [
+        "cs",
+        "tale",
+        "ジシュコフの穴蔵",
+        "一人称",
+        "壊された虚構",
+        "日常系"
+      ],
+      "rating": 2,
+      "vote_count": 2,
+      "revision_count": 2,
+      "comment_count": 0,
+      "content_hash": "sha256:ea899547ccf840d3b84aebb14ce65b4a2504c7b3eb557030fdfdc85883575279",
+      "has_text_content": true,
+      "text_content_length": 2838,
+      "first_seen_at_jst": "2026-12-31T10:41:05.392085+09:00",
+      "baseline": false,
+      "is_new_this_run": true,
+      "notification_id": "1470422674"
     },
     {
       "wikidot_id": "1470421031",
@@ -104,8 +526,8 @@
         "移動不可能",
         "crom:series-10"
       ],
-      "rating": 1,
-      "vote_count": 1,
+      "rating": 3,
+      "vote_count": 3,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:20b7b2aae4daf563b838da03670966a10be4c10dd6a30f04f65aa794cfe60a45",
@@ -113,7 +535,7 @@
       "text_content_length": 2430,
       "first_seen_at_jst": "2026-12-30T10:51:17.707377+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470421031"
     },
     {
@@ -167,8 +589,8 @@
         "非実体",
         "crom:series-9"
       ],
-      "rating": 7,
-      "vote_count": 7,
+      "rating": 8,
+      "vote_count": 8,
       "revision_count": 2,
       "comment_count": 2,
       "content_hash": "sha256:8e267a3bebcb133bfe4cc3c290cea75e52c9106ea98c525c62bed6820b7720e8",
@@ -176,7 +598,7 @@
       "text_content_length": 2516,
       "first_seen_at_jst": "2026-12-30T10:51:17.707377+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470420205"
     },
     {
@@ -222,16 +644,16 @@
         "_イベント3",
         "_イベント4"
       ],
-      "rating": 18,
-      "vote_count": 28,
-      "revision_count": 3,
-      "comment_count": 1,
-      "content_hash": "sha256:f812a851ea0c23fce47053ccbafee36d41440d32d0944781cddd92b054f7f36b",
+      "rating": 24,
+      "vote_count": 36,
+      "revision_count": 4,
+      "comment_count": 2,
+      "content_hash": "sha256:bd4300f623803dc51ac4ee4031cbe5f2415110a443ebafc96bf54133d67a16e9",
       "has_text_content": true,
-      "text_content_length": 1557,
+      "text_content_length": 1553,
       "first_seen_at_jst": "2026-12-30T10:51:17.707377+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470419538"
     },
     {
@@ -278,8 +700,8 @@
         "腐食",
         "蒐集院"
       ],
-      "rating": -10,
-      "vote_count": 14,
+      "rating": -11,
+      "vote_count": 15,
       "revision_count": 2,
       "comment_count": 2,
       "content_hash": "sha256:60a629247057fcde78fb56ca7eadf14a66d32a3875fef1202eb0d46ab0bcbb4f",
@@ -287,7 +709,7 @@
       "text_content_length": 2818,
       "first_seen_at_jst": "2026-12-30T10:51:17.707377+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470419024"
     },
     {
@@ -334,8 +756,8 @@
         "_イベント2",
         "_イベント3"
       ],
-      "rating": 5,
-      "vote_count": 7,
+      "rating": 7,
+      "vote_count": 9,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:4e93bf60deba6aae6c03108e230bb7ea08945add9d7ff42e182c68076844566a",
@@ -343,7 +765,7 @@
       "text_content_length": 5220,
       "first_seen_at_jst": "2026-12-30T10:51:17.707377+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470418754"
     },
     {
@@ -401,7 +823,7 @@
       "text_content_length": 5256,
       "first_seen_at_jst": "2026-12-30T10:51:17.707377+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470418240"
     },
     {
@@ -459,7 +881,7 @@
       "text_content_length": 6262,
       "first_seen_at_jst": "2026-12-30T10:51:17.707377+09:00",
       "baseline": false,
-      "is_new_this_run": true,
+      "is_new_this_run": false,
       "notification_id": "1470418194"
     },
     {
@@ -560,8 +982,8 @@
         "温度",
         "空想科学部門"
       ],
-      "rating": 26,
-      "vote_count": 42,
+      "rating": 27,
+      "vote_count": 43,
       "revision_count": 4,
       "comment_count": 1,
       "content_hash": "sha256:274f174ebec5c6f2f475dbb516e547d62d2e324ba3e2716b0170b613b40fcc93",
@@ -839,8 +1261,8 @@
         "scp",
         "削除通知"
       ],
-      "rating": -27,
-      "vote_count": 29,
+      "rating": -28,
+      "vote_count": 30,
       "revision_count": 5,
       "comment_count": 2,
       "content_hash": "sha256:73a94c957dd5e848731c884716c3261b5eb681556e1ae7e055989385cc2199bb",
@@ -1123,8 +1545,8 @@
         "植物",
         "crom:series-4"
       ],
-      "rating": 1,
-      "vote_count": 1,
+      "rating": 2,
+      "vote_count": 2,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:f5d4709c44287b1c1b158db8ca76687c3bdffe0954508f25856db9492057c2cf",
@@ -1183,8 +1605,8 @@
         "種族",
         "crom:series-5"
       ],
-      "rating": 1,
-      "vote_count": 1,
+      "rating": 2,
+      "vote_count": 2,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:ad0879f5356c793f0215efc29c9f30d1b3d92b7ffbb8f4d189b0602a97b49c97",
@@ -1229,8 +1651,8 @@
         "jp",
         "tale"
       ],
-      "rating": 15,
-      "vote_count": 15,
+      "rating": 16,
+      "vote_count": 16,
       "revision_count": 1,
       "comment_count": 1,
       "content_hash": "sha256:40f02e09dc41779ebf9541fe93e0bc5c33fe0e8d5c75be3ce649a86238c21260",
@@ -1360,60 +1782,6 @@
       "notification_id": "1470405848"
     },
     {
-      "wikidot_id": "1470405736",
-      "page_name": "scp-3370-jp",
-      "url": "https://scp-jp.wikidot.com/scp-3370-jp",
-      "edition": "jp_original",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "jp_tag"
-      ],
-      "source_branch": "JP",
-      "source_branch_basis": "jp_tag",
-      "genre": "SCP報告書",
-      "article_title": "SCP-3370-JP",
-      "subtitle": "テセウスの猫",
-      "authors": [
-        "Tukumo101"
-      ],
-      "original_title": null,
-      "original_url": null,
-      "original_authors": [],
-      "original_year": null,
-      "translation_year": null,
-      "translation_responsible": [],
-      "translators": [],
-      "created_at_utc": "2026-12-27T06:46:39.000Z",
-      "created_at_jst": "2026-12-27T15:46:39+09:00",
-      "created_by": "Tukumo101",
-      "content_warnings": [],
-      "summary_basis": "説明：SCP-3370-JPは、イエネコを飼育している住宅において発生する現象です。イエネコの飼育数や品種に関係なく発生する事例が確認されています。SCP-3370-JPが発生した場合、住宅にて飼育されている不規則な個体数のイエネコが住宅より脱走します。脱走したイエネコは住宅の敷地外に出た瞬間に消滅します。消滅したイエネコに関する記録1は消滅後も残存していますが、捜索活動により当該固体を発見する事はできていません。イエネコが脱走してから数日2後、脱走した個体数と同数のイエネコではないネコ科生物実体(以下、SCP-3370-JP-A)が住宅の敷地内に出現します。SCP-3370-JP-Aは、現在までに以下の種の出現が確認されています。\n\nサーバル\nトラ\nライオン\nオセロット\nマヌルネコ\nチーター\nスミロドン\nマカイロドゥス\n\n上記内容からSCP-3370-JPとして出現するネコ科生物実体には、現在絶滅種として認識されている種も含まれることが判明しています。SCP-3370-JP-Aがどの種で出現するかの規則性は判明していませんが、いずれの種にせよ逃走したイエネコと挙動・嗜好が同一であることが確認されています。しかしながら、SCP-3370-JP-Aの解剖結果および過去の事案から、挙動・嗜好を除く生物学的特徴は、出現時の外見に対応する種と一致している3ことが確認されています。SCP-3370-JP-Aを認識した住民は、当初その外見に驚く様子を見せます。しかし、SCP-3370-JP-Aが脱走したイエネコと同じ挙動・嗜好4を示すことで、最終的に当該個体の事を「脱走したイエネコである」と認識するようになります。当該住宅で居住している住民全員が同じ認識阻害を受けますが、住民ではない人物はこの認識阻害の影響を受けることはありません。住民に対し、他の人物が「SCP-3370-JP-Aは脱走したイエネコではない」といった主旨の発言、あるいは質問を行った場合、住民は頑なにその発言・質問を否定します。最終的には攻撃的な行動を取るようになり、当該人物を住宅から排除しようとします。\n発見経緯：2020年8月██日、██県██市の住宅敷地内にてサーバル1頭が確認されました。当該個体を目撃した近隣住民により警察へ通報が行われ、警察官が現場に到着しました。現場に居住している人物(以下、飼い主)は当該個体について、自身が以前から飼育しているイエネコであるとの主張を行いました。しかし、当該個体がサーバルであること、また2020年6月1日以降、サーバルを含む特定動物の愛玩目的での新規飼養が禁止されていたことから、飼養許可等の確認を含む調査が実施されました。警察内部に潜入していた財団職員が当該調査に同行しており、その過程で飼い主の主張と実際に確認されている個体の外見が一致しないことに疑問を抱きました。住宅周辺の防犯カメラ映像を確認したところ、2020年8月██日に飼育されていたイエネコが脱走し、住宅の敷地外へ出た瞬間に消滅する様子、およびその2日後にサーバルが当該住宅の敷地内に出現する様子が記録されていました。これを受け、財団エージェントによる飼い主へのインタビューが実施されました。以下はそのインタビュー記録です。\n\n+ 飼い主へのインタビュー\n\n- 隠す\n\n対象: 下田氏(30代男性/当該住宅住民)\n\nインタビュアー: エージェント香箱",
-      "summary_basis_type": "description",
-      "tags": [
-        "jp",
-        "keter",
-        "scp",
-        "削除通知",
-        "動物",
-        "精神影響",
-        "視覚",
-        "観察",
-        "記憶障害",
-        "認識災害"
-      ],
-      "rating": -19,
-      "vote_count": 19,
-      "revision_count": 2,
-      "comment_count": 11,
-      "content_hash": "sha256:3100552795b627d5d15abca5af2c55e0f84866fd0629e304a350faa90b26bbb5",
-      "has_text_content": true,
-      "text_content_length": 5262,
-      "first_seen_at_jst": "2026-12-28T09:59:54.186368+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470405736"
-    },
-    {
       "wikidot_id": "1470405572",
       "page_name": "christmas-dinner",
       "url": "https://scp-jp.wikidot.com/christmas-dinner",
@@ -1519,8 +1887,8 @@
         "集団意識",
         "crom:series-10"
       ],
-      "rating": 5,
-      "vote_count": 7,
+      "rating": 6,
+      "vote_count": 8,
       "revision_count": 2,
       "comment_count": 2,
       "content_hash": "sha256:226414d85c68a3cd39f4aada939b111fe5152d7ebf9048e2672b019b2c39bc6c",
@@ -2250,8 +2618,8 @@
         "_イベント2",
         "_イベント3"
       ],
-      "rating": 44,
-      "vote_count": 50,
+      "rating": 45,
+      "vote_count": 51,
       "revision_count": 1,
       "comment_count": 3,
       "content_hash": "sha256:081f8eb25d0174a2f2f52a9603245efbcedd6730b29cbd3ad33f79ce4aa5a105",
@@ -2412,8 +2780,8 @@
         "_イベント2",
         "_イベント3"
       ],
-      "rating": 16,
-      "vote_count": 22,
+      "rating": 17,
+      "vote_count": 23,
       "revision_count": 2,
       "comment_count": 1,
       "content_hash": "sha256:451bce36cfa0995e141f1b36e364e71bc416377b8018a56427b6b25f35ee7062",
@@ -2423,60 +2791,6 @@
       "baseline": false,
       "is_new_this_run": false,
       "notification_id": "1470393259"
-    },
-    {
-      "wikidot_id": "1470392912",
-      "page_name": "scp-2239-jp",
-      "url": "https://scp-jp.wikidot.com/scp-2239-jp",
-      "edition": "jp_original",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "jp_tag"
-      ],
-      "source_branch": "JP",
-      "source_branch_basis": "jp_tag",
-      "genre": "SCP報告書",
-      "article_title": "SCP-2239-JP",
-      "subtitle": "どんなカタチになっても……だからね？",
-      "authors": [
-        "kinnikuno-yousei11"
-      ],
-      "original_title": null,
-      "original_url": null,
-      "original_authors": [],
-      "original_year": null,
-      "translation_year": null,
-      "translation_responsible": [],
-      "translators": [],
-      "created_at_utc": "2026-12-24T23:05:33.000Z",
-      "created_at_jst": "2026-12-25T08:05:33+09:00",
-      "created_by": "kinnikuno-yousei11",
-      "content_warnings": [
-        "コンテンツ警告",
-        "⚠️コンテンツ警告"
-      ],
-      "summary_basis": "説明: SCP-2239-JPは、陰茎の先端同士の距離が3cm以内である際に低確率で発生する肉体の変化です。SCP-2239-JPの対象となった2人(以下、対象)の陰茎の先端同士は強く引き寄せられ、衣服を突き破って接触します。この時陰茎の接触面は液状に融解し、接着されます。\n接着した陰茎内ではcGMP1の活動が一定の水準に固定されます。これによって、接着した陰茎は常に勃起状態と同様の形状を維持します。\nSCP-2239-JP発生から10〜20分が経過すると、対象の陰茎からは人間の腕に酷似した付属肢が形成されます。付属肢内には骨組織・筋肉組織・神経組織・血管が存在し、対象の身体の一部として生体活動を行います。付属肢は意思があるように振舞うものの、形成からまもなくして他の付属肢と結合してしまう為、正確な意思疎通は困難であると考えられています。\n付属肢は結合時、「指を絡み合わせる」と形容される状態で固定されます。これは一般的に愛情表現の一種とされていますが、付属肢同士の結合に同様の意味合いが含まれるのかは不明です。また結合された付属肢からは時折、筋肉の収縮・拍動が速くなる・多量の発汗・痙攣・脱力等の変化が複合的に確認されます。これらの変化は一時的なものであり、そのほとんどが1〜2時間程で治まります。\nSCP-2239-JPの対象となった2人は大抵の場合、互いに信頼や安心感等のポジティブな感情を抱きます。これはSCP-2239-JPによる影響ではなく、非日常的な体験を共有し互いの境遇へ共感することで発生する自然な感情変化であると考えらています。またSCP-2239-JPはその性質から満員電車等の混雑時に発生しやすく、互いに面識の無い2人を対象にする事例が多数ありますが、この場合においても上記の感情変化は発生します。\n発見経緯: 2026/12/25未明にサイト-81██の職員寮において、「袴田博士の部屋から助けを呼ぶ声が継続的に聴こえる」という旨の通報がなされました。該当の部屋にエージェントが向かったところ、陰茎が接着された状態の袴田博士及び真白研究員2が確認され、SCP-2239-JPの発見に至りました。\n後のインタビューから、以前より真白研究員は袴田博士に対して一方的な恋愛感情を抱いており、袴田博士はその事実を認識しているものの自身の性的指向は同性愛的では無かった為、真白研究員に対して後ろめたさを感じていたことが判明しました。これらの情報から、袴田博士は真白研究員へせめてもの罪滅ぼしとして性行為を許容したのではないかと考えられています。また、これらの事実がSCP-2239-JPの発生に関連しているかは不明です。\nSCP-2239-JPの異常性を解明する為、袴田博士及び真白研究員は医療的な保護の元サイト-81██の人型収用房へ一時的に収容されています。\n収容後に明確に確認された変化として、袴田博士の陰嚢が徐々に膨張していることが挙げられます。2027/4/30の時点で、袴田博士の陰嚢は服越しでも確認できる程度まで大きくなっており、弾力性を持っています。これらの変化はSCP-2239-JPに起因するものだと考えられていますが、詳細は不明です。",
-      "summary_basis_type": "description",
-      "tags": [
-        "jp",
-        "keter",
-        "scp",
-        "削除通知",
-        "性的",
-        "生命",
-        "生殖"
-      ],
-      "rating": -3,
-      "vote_count": 29,
-      "revision_count": 11,
-      "comment_count": 10,
-      "content_hash": "sha256:025aabd918a4dcbdc65912ad243a3bb710b1ac66bd37fb67305e4b8118a43338",
-      "has_text_content": true,
-      "text_content_length": 2572,
-      "first_seen_at_jst": "2026-12-25T10:16:19.592377+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470392912"
     },
     {
       "wikidot_id": "1470392329",
@@ -3727,8 +4041,8 @@
         "戦術求解部門",
         "_イベント2"
       ],
-      "rating": 56,
-      "vote_count": 58,
+      "rating": 58,
+      "vote_count": 60,
       "revision_count": 3,
       "comment_count": 1,
       "content_hash": "sha256:a356e4794486e0235f935fbf6bc02d83e8c23a427072071a8940031f3036c569",
@@ -4464,8 +4778,8 @@
         "感覚",
         "精神影響"
       ],
-      "rating": 16,
-      "vote_count": 38,
+      "rating": 15,
+      "vote_count": 39,
       "revision_count": 2,
       "comment_count": 3,
       "content_hash": "sha256:1537eefe42d3708d9784286ebfcd7d80895fc578b4c7829b139e6a667e5ed35f",
@@ -4638,8 +4952,8 @@
         "貨幣",
         "金属"
       ],
-      "rating": 81,
-      "vote_count": 93,
+      "rating": 82,
+      "vote_count": 94,
       "revision_count": 5,
       "comment_count": 11,
       "content_hash": "sha256:b10508a04e8f51467846f9622030a5506b36aad44a542a96f0571d79346b1f2f",
@@ -6183,7 +6497,7 @@
       "created_at_jst": "2026-12-03T21:00:14+09:00",
       "created_by": "renerd",
       "content_warnings": [],
-      "summary_basis": "サイドボックスを開く\n\nサイドボックスを閉じる\n\nテーマを切り替える\n\n折り畳む表示\n目次\n\nエントリーチーム\nイベント日程\nイベント概要\nコンテストへの参加\nテーマ条件\nチームエントリー\n作品参加\nメタタイトル併記について\nシェアボタンについて\n投稿クイックガイド\nルール / 推奨事項 / 免責事項\n部門と表彰\n総合得点算出方法\n総合部門\nサブ部門\n読者の方へ\nQ & A\n運営 & 連絡先\nイメージイラスト\n\n再び興せ、我らが礎\n\nテーマを切り替える\n\n併催キャンペーン: 裏チーム杯2026\n\nエントリー申請\n自己アピール\nアイデア開示 / 設定紹介\n設定レポート集\n\nエントリーチーム\n\nチーム表示順を変更\n\nチーム名: ソクラテスは必ず死ぬ\nメンバー: (長おさ) mememe_meme, akasakajirou, shiyon484, wavekey\nひとこと: 初心者ばかり(ソクラテスを除く)\nテーマ\n\n演繹部門\n\n作品\n関連作品\n\nチームをシェア\n\n(編集)\n\nチーム名: ゆりかごから墓場まで\nメンバー: Urikun_1729(窒息死) ,shinono_shino(凍死),tukano_ jellyfish(衰弱死)\nひとこと: あなたの死因はどこから？\nテーマ\n\n墓碑部門 (タグ登録済み)\n\n作品",
+      "summary_basis": "サイドボックスを開く\n\nサイドボックスを閉じる\n\nテーマを切り替える\n\nFoldUnfold\nTable of Contents\n\nエントリーチーム\nイベント日程\nイベント概要\nコンテストへの参加\nテーマ条件\nチームエントリー\n作品参加\nメタタイトル併記について\nシェアボタンについて\n投稿クイックガイド\nルール / 推奨事項 / 免責事項\n部門と表彰\n総合得点算出方法\n総合部門\nサブ部門\n読者の方へ\nQ & A\n運営 & 連絡先\nイメージイラスト\n\n再び興せ、我らが礎\n\nテーマを切り替える\n\n併催キャンペーン: 裏チーム杯2026\n\nエントリー申請\n自己アピール\nアイデア開示 / 設定紹介\n設定レポート集\n\nエントリーチーム\n\nチーム表示順を変更\n\nチーム名: トゲトゲトゲトゲトゲトゲ\nメンバー:\n\nキャプテン：トゲトゲ(モフトゲ)Come_Dream\nトゲトゲ(アチアチ) taiyousun\nトゲトゲ(有毒)mC shrimp\nトゲトゲ(トゲモク)Ryokusourui\n\nひとこと: トゲトゲ！\nテーマ\n\nKnowledge Laboナレッジ・ラボ\n\n作品",
       "summary_basis_type": "overview",
       "tags": [
         "jp",
@@ -6193,11 +6507,11 @@
       ],
       "rating": 62,
       "vote_count": 62,
-      "revision_count": 35,
-      "comment_count": 4,
-      "content_hash": "sha256:d8c8337b0031d7a58e162bcd30c472dca26214a7c2a33d09c596b148a6540039",
+      "revision_count": 36,
+      "comment_count": 5,
+      "content_hash": "sha256:de3c496208f99fd53e4d3a7540ad60a9eba6f13afd1d7229b8810b90a726b717",
       "has_text_content": true,
-      "text_content_length": 33460,
+      "text_content_length": 33539,
       "first_seen_at_jst": "2026-12-04T05:58:40.481229+09:00",
       "baseline": false,
       "is_new_this_run": false,
@@ -6882,410 +7196,6 @@
       "baseline": false,
       "is_new_this_run": false,
       "notification_id": "1470150209"
-    },
-    {
-      "wikidot_id": "1470142617",
-      "page_name": "scp-7489",
-      "url": "https://scp-jp.wikidot.com/scp-7489",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "SCP報告書",
-      "article_title": "SCP-7489",
-      "subtitle": "ACE記録管理ガイドラインに準拠するための文書改訂",
-      "authors": [],
-      "original_title": "SCP-7489 - Document Updated to Follow ACE Archival Guidelines",
-      "original_url": "https://scp-wiki.wikidot.com/scp-7489",
-      "original_authors": [
-        "Mew-ltiverse",
-        "RuraScarlet"
-      ],
-      "original_year": "2023",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "AyuMashi"
-      ],
-      "translators": [
-        "AyuMashi"
-      ],
-      "created_at_utc": "2026-12-01T00:04:49.000Z",
-      "created_at_jst": "2026-12-01T09:04:49+09:00",
-      "created_by": "AyuMashi",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-7489は、テレンスT・ジョヴィアルJ・ハッチャーと特定された10歳の子供です。赤い巻き毛と青い目をしています。身体に負傷のある人間、または人間と共通する特徴を有するあらゆる生物と皮膚同士が接触すると、当該生物の身体に存在するあらゆる傷が治癒し、その代わりにSCP-7489がそれらの傷を負います。\n発見: SCP-7489は、エージェント・バックによって財団の管理下に置かれました。バックが以前の任務で負った傷をSCP-7489が誤って引き受けた結果、SCP-7489は重篤な状態に陥っていました。TJと呼ばれるこの対象は10歳であり、アメリカ合衆国テネシー州コスビーの農村部にある農場で暮らしていたため、それまで正規の学校教育を受けた経験がありませんでした。エージェント・バックは以前この町に住んでおり、親族の集まりに出席するために訪れていた際、SCP-7489と遭遇しました。このときバックが異常性を発動させました。\n\nインタビュー記録\n\n日付: 1995年12月10日\nインタビュアー: テレサ・ミルナ博士（心理学博士）\nインタビュー対象: TJ・ハッチャー（SCP-7489）\n立会人: エージェント・バック（監督代理）\n\nミルナ博士: こんにちは、SCP-7489。\nSCP-7489: ……。\nミルナ博士: お名前は？\nSCP-7489: TJ。\nミルナ博士: TJね。はじめまして。私はミルナ博士。これからいくつか質問をするわね。いいかな？\nSCP-7489: （うなずく）\nミルナ博士: よし。まずは簡単なところから始めましょう。あなた自身について教えてくれる？ 私のほうを見ても大丈夫よ。怖がらなくていいからね。\nSCP-7489: ……それって質問なの？\nミルナ博士: もちろんよ。私が何かを知りたいと思ったら、あなたがそれについて教えてくれる。それが質問よ。\nSCP-7489: ミッキーがね、僕に何か聞くときは、JJもクレアもみんな「ちゃんとした」質問をするようにって言ってたよ。\nミルナ博士: あら、ミッキーっていうのはエージェント・バックのこと？\nSCP-7489: エージェント・バックなんて僕知らないよ。\nミルナ博士: 背が高くて、あなたにちょっと似ていて、いつも白いスーツを着ている人。白い帽子もかぶっているでしょう？\nSCP-7489: ああ！ うん。うんうん。ミッキーは宇宙牛を相手にするカウボーイなんだよ。だから銃を二丁持ってるの。\nミルナ博士: 宇宙牛？\nSCP-7489: 今、お絵描きしたい。紙、ある？ ミルナ博士？\nミルナ博士: この紙の裏に描いていいわよ。ごめんなさいね、クレヨンじゃなくてペンしかないの。\nSCP-7489: 大丈夫。何かを描けるものなら、何でも好きだよ。\nミルナ博士: ……傷の具合はどう？\nSCP-7489: 傷？\nミルナ博士: 出血しているところよ。その……お腹の。\nSCP-7489: 痛いよ。外側が。お腹が痛いわけじゃないよ。\nミルナ博士はこの時点で、SCP-7489には自身の異常性によって負った傷を治癒する、別個の異常な治癒能力が備わっていないと記録している。この所見は、医療部門の調査結果とも一致する。\nSCP-7489: でも、ミッキーは痛くなくなったよ。前に鳥さんに触ったことがあってね、そのとき腕をひねっちゃったけど、鳥さんは飛んでいけたんだ。それから猫ちゃんにも触って、そしたらここに傷あとができたけどね、あれも消えたよ。それにね、うちの牛のココも……。\nミルナ博士: ほとんどの子どもには、そんなことはできないって知っている？\nSCP-7489: JJとクレアにはできないと思う。他の子どものことはあんまり知らないんだ。隣の家の子なら、ときどき見かけるよ。でも、知らない人に家族のことを話しちゃいけないんだ。\nミルナ博士: 私は知らない人じゃないの？\nSCP-7489: 僕は博士の名前を知ってる。博士も僕の名前を知ってる。だから知らない人じゃないよ。JJが、名前は大事なんだって言ってた。\nミルナ博士: JJのことを教えてくれる？ あなたの……きょうだいよね？ いっそのこと、ご家族全員について聞かせてくれるかしら。どんなお話でもいいわよ。\nSCP-7489: うーん……。えっとね、パ…",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "euclid",
-        "remixcon2023",
-        "scp",
-        "人間型",
-        "医療",
-        "変容",
-        "批評者スポットライト",
-        "挿絵添付",
-        "生命",
-        "知性",
-        "crom:series-8"
-      ],
-      "rating": 4,
-      "vote_count": 4,
-      "revision_count": 5,
-      "comment_count": 2,
-      "content_hash": "sha256:d559e10804829cd0020d477a019cafd289e78ee6df936880cd21ac51780a9bf8",
-      "has_text_content": true,
-      "text_content_length": 17055,
-      "first_seen_at_jst": "2026-12-01T18:54:15.748636+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470142617"
-    },
-    {
-      "wikidot_id": "1470141533",
-      "page_name": "scp-5081",
-      "url": "https://scp-jp.wikidot.com/scp-5081",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "SCP報告書",
-      "article_title": "SCP-5081",
-      "subtitle": "Snacko™のおいしい食品",
-      "authors": [],
-      "original_title": "Snacko™ Brand Delectable Edibles",
-      "original_url": "https://scp-wiki.wikidot.com/scp-5081",
-      "original_authors": [
-        "Attila the Pun",
-        "LifeBot"
-      ],
-      "original_year": "2020",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "Tetsu1"
-      ],
-      "translators": [
-        "Tetsu1"
-      ],
-      "created_at_utc": "2026-11-30T15:28:54.000Z",
-      "created_at_jst": "2026-12-01T00:28:54+09:00",
-      "created_by": "Tetsu1",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-5081はアメリカ合衆国本土内で流通しているスナック食品 - 主にキャンディー - のブランドです。パッケージの情報によると、SCP-5081は\"Snacko™ Foods LLC\"[原文ママ]で製造され、イリノイ州ニューマを拠点に流通しているとされていますが、当該企業、商標、自治体の記録は存在しません。SCP-5081にパッケージされているウェブドメイン名は未登録であり、フリーダイヤル番号はサスカチュワン州のコインランドリーが使用しています。Snacko™は創業者ジェラルド・スナッコ™がダンウィッチ通りに初めて小さなお菓子屋さんを開いた町、イリノイ州ニューマで完全に存在、運営されていることを誇りに思っています。創業以来、私たちは「その一口で、世界をもう少し甘く」という彼のビジョンを実現するためにたゆまぬ努力を続けてきました！\nSCP-5081のパッケージのデザインには、周辺視野で見た際に閲覧者の注意を引くような認識災害が含まれています。2019年12月16日時点で、SCP-5081は4種類が記録されています。\n\n#\n商品名\n説明\n分析\n\n5081-A\nファジーチョコレートグロバーナッツ\nアーモンド入りのチョコレートファッジボール\n一部のサンプルの表面に奇跡術的アイコンが刻印されているのが発見された。これらのシンボルの機能は現状不明。\n\n5081-B\nチェリー味キャンディーフィズルボム\n中に液体の入った柔らかなチェリー味のキャンディー\n試験を行ったサンプルの1.6%に火薬の痕跡が含まれていた。汚染されていた実例は「少し焦げた」味がすると説明された。\n\n5081-C\nクランチーシーソルトキャラメルワンダーバー\nキャラメルと砕いたプレッツェルをチョコレートでコーティングしたバー\n極度の高温や低温に曝されても実例は20.1°Cの温度を維持する。\n\n5081-D\nゼスティハバネロポテトクリスプ\nハバネロ味のポテトチップス\n「人工香料不使用」と虚偽の宣伝がされている。このハバネロ味は [裁判所命令により企業秘密を削除]\n\nSCP-5081を50グラム以上摂取した人物はSCP-5081-1実例となります。SCP-5081-1実例はSCP-5081のみからなる食事を追求しようとし、必要となった場合のみその他の形態の栄養を頼り、SCP-5081を長期間接種できなくなると強い苦痛を感じるようになります。この食事によって予想されるような衰弱症状は現れないものの、対象の体内化学は大きく影響を受けているようです。ある実例の骨格構造は、発見時完全に結晶化した砂糖で構成されており、別の実例の皮膚はポテトチップスに類似した構造をしていました。SCP-5081-1にこの振る舞いについて質問しても、一貫した回答が得られることは稀です。Snacko™のお客様の中には大変わが社の商品を気に入ってくださり、日常の一部に取り入れてくださる方もいらっしゃいます。多大なるご支援、永久に感謝いたします！",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "euclid",
-        "explained",
-        "exquisite-corpse2020",
-        "scp",
-        "メタ",
-        "共著",
-        "精神影響",
-        "認識災害",
-        "食物",
-        "crom:series-6"
-      ],
-      "rating": 8,
-      "vote_count": 12,
-      "revision_count": 1,
-      "comment_count": 1,
-      "content_hash": "sha256:232c057a786f97744c6216f217d3710bcd71e324c5825c1cf1370d6c0d39da08",
-      "has_text_content": true,
-      "text_content_length": 2883,
-      "first_seen_at_jst": "2026-12-01T18:54:15.748636+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470141533"
-    },
-    {
-      "wikidot_id": "1470141529",
-      "page_name": "art:scp-1273-jp-artwork",
-      "url": "https://scp-jp.wikidot.com/art:scp-1273-jp-artwork",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "tag",
-      "genre": "アートワーク",
-      "article_title": "SCP-1273-JPのアートワーク",
-      "subtitle": null,
-      "authors": [],
-      "original_title": "SCP-1273-JP Artwork",
-      "original_url": "https://scp-jp.wikidot.com/art:scp-1273-jp-artwork",
-      "original_authors": [
-        "DianaBerry"
-      ],
-      "original_year": "2024",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "Dr Pochi"
-      ],
-      "translators": [
-        "Dr Pochi"
-      ],
-      "created_at_utc": "2026-11-30T15:20:01.000Z",
-      "created_at_jst": "2026-12-01T00:20:01+09:00",
-      "created_by": "Dr Pochi",
-      "content_warnings": [],
-      "summary_basis": "最近、(Google翻訳を使って)SCP-1273-JPという、gokiso氏による素晴らしい日本語版SCP報告書を読みました！ぜひチェックしてみてください！公式の翻訳はありませんが、私はGoogle翻訳を使ってみました。コードは圧巻ですし、イラストも信じられないほど素晴らしいです。ぜひチェックしてみてください！",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "scpアート",
-        "アートワーク",
-        "セルシェーディング"
-      ],
-      "rating": 12,
-      "vote_count": 14,
-      "revision_count": 5,
-      "comment_count": 1,
-      "content_hash": "sha256:b1a5c6a05382aac4a5ec771526797413fddd5dc24c4edfe77d4aab865ea15747",
-      "has_text_content": true,
-      "text_content_length": 359,
-      "first_seen_at_jst": "2026-12-01T18:54:15.748636+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470141529"
-    },
-    {
-      "wikidot_id": "1470141466",
-      "page_name": "art:106-doing-106-things",
-      "url": "https://scp-jp.wikidot.com/art:106-doing-106-things",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "tag",
-      "genre": "アートワーク",
-      "article_title": "106は106のことをする",
-      "subtitle": null,
-      "authors": [],
-      "original_title": "106 doing 106 things",
-      "original_url": "https://scp-jp.wikidot.com/art:106-doing-106-things",
-      "original_authors": [
-        "MasonFlores"
-      ],
-      "original_year": "2024",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "Dr Pochi"
-      ],
-      "translators": [
-        "Dr Pochi"
-      ],
-      "created_at_utc": "2026-11-30T15:08:39.000Z",
-      "created_at_jst": "2026-12-01T00:08:39+09:00",
-      "created_by": "Dr Pochi",
-      "content_warnings": [],
-      "summary_basis": "今月、私が制作したSCP-106の作品のうちの1つ\n\n‎→ 私のアートページでさらに見てください。←",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "scpアート",
-        "アートワーク",
-        "オールドマン",
-        "塗彩色"
-      ],
-      "rating": 3,
-      "vote_count": 9,
-      "revision_count": 2,
-      "comment_count": 1,
-      "content_hash": "sha256:4374a84a73c1f5209f402636fe37ac64a1af22cc730a754bbb15d3605f3b15b3",
-      "has_text_content": true,
-      "text_content_length": 252,
-      "first_seen_at_jst": "2026-12-01T18:54:15.748636+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470141466"
-    },
-    {
-      "wikidot_id": "1470141323",
-      "page_name": "art:yaldabaoth",
-      "url": "https://scp-jp.wikidot.com/art:yaldabaoth",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "アートワーク",
-      "article_title": "ヤルダバオート",
-      "subtitle": null,
-      "authors": [],
-      "original_title": "Yaldabaoth",
-      "original_url": "https://scp-wiki.wikidot.com/art:yaldabaoth",
-      "original_authors": [
-        "SpaghettiFP"
-      ],
-      "original_year": "2024",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "Dr Pochi"
-      ],
-      "translators": [
-        "Dr Pochi"
-      ],
-      "created_at_utc": "2026-11-30T14:15:08.000Z",
-      "created_at_jst": "2026-11-30T23:15:08+09:00",
-      "created_by": "Dr Pochi",
-      "content_warnings": [],
-      "summary_basis": "この作品は、主にSunnyClockwork氏によるさまざまなヤルダバオートのデザインに着想を得ています。2023年に描き始めたものの途中で諦めていましたが、思い立って再開し、ようやく完成させました。黒ずんだ右手は壊死した死んだ肉のように、「マント」は筋肉から剥がされて後ろにめくれた皮膚の一片にすぎないように見せるつもりで描いています。",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "goiアート",
-        "アートワーク",
-        "サーキック",
-        "ヤルダバオート",
-        "塗彩色"
-      ],
-      "rating": 10,
-      "vote_count": 14,
-      "revision_count": 3,
-      "comment_count": 1,
-      "content_hash": "sha256:8816da4715311936a4bb23bd4ce71b381636dae0a7dcf09f6e0168fe5f7c2ddf",
-      "has_text_content": true,
-      "text_content_length": 347,
-      "first_seen_at_jst": "2026-12-01T18:54:15.748636+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470141323"
-    },
-    {
-      "wikidot_id": "1470141114",
-      "page_name": "sian628artwork27",
-      "url": "https://scp-jp.wikidot.com/sian628artwork27",
-      "edition": "jp_original",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "jp_tag"
-      ],
-      "source_branch": "JP",
-      "source_branch_basis": "jp_tag",
-      "genre": "アートワーク",
-      "article_title": "Kiss me, my silent angel.",
-      "subtitle": null,
-      "authors": [
-        "sian628"
-      ],
-      "original_title": null,
-      "original_url": null,
-      "original_authors": [],
-      "original_year": null,
-      "translation_year": null,
-      "translation_responsible": [],
-      "translators": [],
-      "created_at_utc": "2026-11-30T13:07:15.000Z",
-      "created_at_jst": "2026-11-30T22:07:15+09:00",
-      "created_by": "sian628",
-      "content_warnings": [],
-      "summary_basis": "密やかな死骸、わたしだけの美しい天使。\n\n密やかな死骸\nby. sian628\nCC BY-SA 3.0",
-      "summary_basis_type": "description",
-      "tags": [
-        "jp",
-        "taleアート",
-        "アートワーク",
-        "塗彩色",
-        "職員アート"
-      ],
-      "rating": 45,
-      "vote_count": 47,
-      "revision_count": 2,
-      "comment_count": 1,
-      "content_hash": "sha256:c55d2bc34135d433e7ef62c9249db5db36551efd1c08ffb3266c87e9c24b531b",
-      "has_text_content": true,
-      "text_content_length": 137,
-      "first_seen_at_jst": "2026-12-01T18:54:15.748636+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470141114"
-    },
-    {
-      "wikidot_id": "1470141093",
-      "page_name": "scp-4321-j",
-      "url": "https://scp-jp.wikidot.com/scp-4321-j",
-      "edition": "translation",
-      "classification_confidence": "confirmed",
-      "classification_reasons": [
-        "credit_translation_responsible",
-        "credit_translation_year",
-        "credit_original_title",
-        "credit_original_url"
-      ],
-      "source_branch": "EN",
-      "source_branch_basis": "original_url",
-      "genre": "SCP報告書",
-      "article_title": "SCP-4321-J",
-      "subtitle": "このSCPはTemuTMの提供でお送りします",
-      "authors": [],
-      "original_title": "SCP-4321-J - This SCP is proudly brought to you by Temu^^TM^^",
-      "original_url": "https://scp-wiki.wikidot.com/scp-4321-j",
-      "original_authors": [
-        "Krossbow"
-      ],
-      "original_year": "2026",
-      "translation_year": "2026",
-      "translation_responsible": [
-        "radian462"
-      ],
-      "translators": [
-        "radian462"
-      ],
-      "created_at_utc": "2026-11-30T12:48:46.000Z",
-      "created_at_jst": "2026-11-30T21:48:46+09:00",
-      "created_by": "radian462",
-      "content_warnings": [],
-      "summary_basis": "説明: SCP-4321-Jは人骨で構成された、敵対的かつ知性を有する人型実体です。SCP-4321-Jは全ての生物に敵対的です。\nしかしながら、第3四半期の財団予算赤字を受けて、実体の収容セルの壁は石膏ボードに格下げされました。収容違反を防ぐために、SquareSpace®との間に契約が交わされました。その詳細は、メモリ価格高騰のため編集済となっています。",
-      "summary_basis_type": "description",
-      "tags": [
-        "en",
-        "keter",
-        "scp",
-        "まずしいざいだん",
-        "ジョーク",
-        "人間型",
-        "官僚主義",
-        "敵対的",
-        "知性"
-      ],
-      "rating": -4,
-      "vote_count": 12,
-      "revision_count": 1,
-      "comment_count": 1,
-      "content_hash": "sha256:0db08a1e922fa77700ca63e7b4f80654fbf21920b6aec2c7d8de80387a4e11ad",
-      "has_text_content": true,
-      "text_content_length": 1251,
-      "first_seen_at_jst": "2026-12-01T18:54:15.748636+09:00",
-      "baseline": false,
-      "is_new_this_run": false,
-      "notification_id": "1470141093"
     }
   ]
 }
